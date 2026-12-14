@@ -12,12 +12,12 @@ npm run dev
 
 The snapshot files live in `public/`; Astro copies them unchanged to `dist/` during the build.
 
-## Cloudflare Pages
+## Cloudflare Workers
 
-- Framework preset: **Astro**
-- Root directory: `site`
 - Build command: `npm run build`
-- Output directory: `dist`
+- Deploy command: `npx wrangler deploy`
+- Preview command: `npx wrangler dev`
+- Assets directory: `dist/` (configured in `wrangler.toml`)
 - Node.js: 22 or newer
 
-The contact form and other WordPress-backed behavior are intentionally not included in this static phase. They must be connected to a separate form endpoint before launch.
+The contact form and videos are intentionally excluded from this static deployment. The contact email is shown directly; videos should be hosted later on Cloudflare Stream, R2, or another CDN if they are needed.
