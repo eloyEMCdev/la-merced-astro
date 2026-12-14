@@ -10,7 +10,7 @@ npm run build
 npm run dev
 ```
 
-The snapshot files live in `public/`; Astro copies them unchanged to `dist/` during the build.
+The HTML snapshots live in `src/snapshot/`. The Astro endpoint `src/pages/[...page].html.ts` generates each route as a static `index.html` in `dist/`. Images, styles and other assets are served from `public/`.
 
 ## Cloudflare Pages
 
