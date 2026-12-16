@@ -1,0 +1,205 @@
+{
+  "route": "ortodoncia/consejos-para-cuidar-tus-brackets",
+  "title": "Consejos para cuidar tus brackets. - Clínica la Merced",
+  "seoTitle": "Consejos para cuidar tus brackets. - Clínica la Merced",
+  "description": "Es importante cuidar bien los brackets durante el tratamiento para garantizar que el proceso sea efectivo y se logren los resultados deseados. A continuación,",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Consejos para cuidar tus brackets."
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Es importante cuidar bien los brackets durante el tratamiento para garantizar que el proceso sea efectivo y se logren los resultados deseados. A continuación, te presento algunos consejos para cuidar tus brackets:"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/53a6405a7001a2c495938e134cf8a5c7b0c7a51041ecef061df724846e5404c1.webp",
+      "alt": "Cuidado de brackets",
+      "width": 819,
+      "height": 1024
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        [
+          {
+            "text": "Cepilla tus dientes con regularidad: Debes cepillar tus dientes después de cada comida y usar hilo dental diariamente para eliminar la placa y los restos de comida que se acumulan alrededor de los brackets y debajo del alambre."
+          }
+        ],
+        [
+          {
+            "text": "Evita alimentos duros o pegajosos: Los alimentos duros o pegajosos, como los caramelos duros, las nueces o el chicle, pueden dañar los brackets y el alambre. Trata de evitar estos alimentos durante el tratamiento."
+          }
+        ],
+        [
+          {
+            "text": "Usa protector bucal para deportes de contacto: Si practicas deportes de contacto, como el fútbol o el baloncesto, es importante que uses un protector bucal para proteger tus dientes y brackets de lesiones."
+          }
+        ],
+        [
+          {
+            "text": "Evita morder objetos extraños: No muerdas lápices, bolígrafos o cualquier otro objeto extraño. Esto puede dañar los brackets y el alambre."
+          }
+        ],
+        [
+          {
+            "text": " Visita al ortodoncista con regularidad: Es importante visitar a tu ortodoncista regularmente para realizar ajustes en los brackets y asegurarse de que el tratamiento está progresando adecuadamente."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "6. Además, cada 6 meses en conveniente revisar si es necesario una limpieza dental."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Siguiendo estos consejos, podrás cuidar tus brackets y asegurarte de que el tratamiento sea lo más efectivo posible."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si tienes cualquier duda, ¡consúltanos!",
+          "href": "/contacto/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nuestro equipo"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Somos un"
+        },
+        {
+          "text": " equipo",
+          "bold": true
+        },
+        {
+          "text": " con una "
+        },
+        {
+          "text": "dilatada experiencia",
+          "bold": true
+        },
+        {
+          "text": " profesional en las últimas tendencias y técnicas odontológicas. Un patrón continuo de ocupación y devoción a la profesión. Un compromiso de por vida para brindar el tratamiento dental más avanzado y efectivo permite a nuestros pacientes confiar en nuestro profesionalismo y experiencia en un ambiente cómodo y familiar."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "DRA. MAR TORRELLA",
+          "bold": true
+        },
+        {
+          "text": " – Especialista en ortodoncia."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "DRA. MARTINA TRIDUO",
+          "bold": true
+        },
+        {
+          "text": " – Especialista en odontopediatría."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "DRA. LAURA GARCÍA",
+          "bold": true
+        },
+        {
+          "text": " – Especialista en estética dental y diseño de la sonrisa."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "INMA MARTÍNEZ",
+          "bold": true
+        },
+        {
+          "text": " – Higienista bucodental."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "LOLA RAMÓN",
+          "bold": true
+        },
+        {
+          "text": " – Directora de administración."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/398e19d14e7eea954ff0392287d9f8f8ea08174ccad608142b0a41e7f71406e8.webp",
+      "alt": "",
+      "width": 819,
+      "height": 1024
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2023-04-03T06:19:48+00:00",
+  "cover": "/media/2bee0ca747fc251350aa1c2e71325c62686df8d46b32c558a422b6161c5a9f7c.webp"
+}

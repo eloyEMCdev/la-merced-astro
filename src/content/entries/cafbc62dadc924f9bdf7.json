@@ -1,0 +1,142 @@
+{
+  "route": "salud-dental/cuando-usar-el-hilo-dental",
+  "title": "¿Cuándo usar el hilo dental? - Clínica la Merced",
+  "seoTitle": "¿Cuándo usar el hilo dental? - Clínica la Merced",
+  "description": "¿Sabías que cepillarte los dientes no es suficiente para mantener una sonrisa realmente saludable? El uso del hilo dental es una parte esencial de tu rutina",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Hilo dental."
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "¿Sabías que cepillarte los dientes no es suficiente para mantener una sonrisa realmente saludable? El uso del hilo dental es una parte esencial de tu rutina de higiene oral y puede marcar una gran diferencia en la salud de tus dientes y encías. En "
+        },
+        {
+          "text": "La Merced Clínica Dental,",
+          "bold": true
+        },
+        {
+          "text": " queremos compartir contigo cuándo es mejor usar el hilo dental y cómo puede mejorar tu bienestar bucal."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/34ec1a24664f5239c4f96d58714679654f3c99cc1e799d7a9f646a6c7e574153.webp",
+      "alt": "",
+      "width": 819,
+      "height": 1024,
+      "caption": "LA MERCED clínica dental"
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Cuándo es mejor usarlo?"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Después del cepillado:",
+            "bold": true
+          },
+          {
+            "text": " El hilo dental debe usarse preferiblemente después de cepillarte los dientes. Esto ayuda a eliminar la placa y los restos de alimentos que el cepillo no puede alcanzar entre los dientes y a lo largo de la línea de las encías."
+          }
+        ],
+        [
+          {
+            "text": "Antes de dormir:",
+            "bold": true
+          },
+          {
+            "text": " Pasar el hilo dental antes de ir a dormir es especialmente importante. Durante la noche, la producción de saliva disminuye, lo que crea un ambiente propicio para que las bacterias causantes de caries y problemas de encías proliferen. Limpiar los espacios interdentales antes de dormir ayuda a evitar estos problemas."
+          }
+        ],
+        [
+          {
+            "text": "Después de comidas pegajosas o fibrosas:",
+            "bold": true
+          },
+          {
+            "text": " Algunos alimentos, como el caramelo pegajoso o las fibras de carne, tienden a quedarse atrapados entre los dientes. El uso del hilo dental después de consumir estos alimentos ayuda a prevenir la acumulación de restos y reduce el riesgo de caries."
+          }
+        ],
+        [
+          {
+            "text": "Al sentir incomodidad entre los dientes:",
+            "bold": true
+          },
+          {
+            "text": " Si sientes incomodidad, hinchazón o notas que algo está atrapado entre tus dientes, el hilo dental puede ser tu mejor aliado para eliminar cualquier residuo y aliviar la molestia."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Recuerda que una técnica adecuada es esencial para obtener todos los beneficios del hilo dental. Si tienes dudas sobre cómo usarlo correctamente, no dudes en consultarnos en "
+        },
+        {
+          "text": "La Merced Clínica Dental.",
+          "bold": true
+        },
+        {
+          "text": " "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "¡Estamos aquí para ayudarte a lograr una sonrisa más saludable y radiante!"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si tienes cualquier duda, ¡consúltanos!",
+          "href": "/contacto/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2023-07-25T07:37:07+00:00",
+  "cover": "/media/f2a6839ed1b78831b79e12436f3219c641c1d6a236f22c9f2e388b81e7eb791e.webp"
+}

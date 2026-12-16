@@ -1,0 +1,104 @@
+{
+  "route": "salud-dental/las-mascarillas-obligatorias-en-las-clinicas-dentales",
+  "title": "Las mascarillas obligatorias en las clínicas dentales - Clínica la Merced",
+  "seoTitle": "Las mascarillas obligatorias en las clínicas dentales - Clínica la Merced",
+  "description": "La Ministra Carolina Arias, en comparecencia a la prensa, ha hecho saber que a partir de hoy, 7 de febrero, dejan de ser obligatorias las mascarillas en el",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Las mascarillas siguen siendo obligatorias en las clínicas dentales."
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "image",
+      "src": "/media/4b288eca0334bc221a55302193133234e0e4c891b9961a13f4d62699b0b5fe29.webp",
+      "alt": "",
+      "width": 819,
+      "height": 1024,
+      "caption": "LA MERCED clínica dental"
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "La Ministra Carolina Arias, en comparecencia a la prensa, ha hecho saber que "
+        },
+        {
+          "text": "a partir de hoy, 7 de febrero, dejan de ser obligatorias las mascarillas en el transporte público",
+          "bold": true
+        },
+        {
+          "text": ". "
+        },
+        {
+          "text": "Uno de los pocos lugares en los que se mantenía la "
+        },
+        {
+          "text": "obligatoriedad, junto con los centros de salud o la consulta del dentista.",
+          "bold": true
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": " Al igual que sucedía "
+        },
+        {
+          "text": "en abril, cuando se anunciaba el fin de la obligatoriedad en interiores, salvo excepciones"
+        },
+        {
+          "text": ", o con la fijación de una temperatura máxima en la calefacción o aire acondicionado "
+        },
+        {
+          "text": "como medida de ahorro energético"
+        },
+        {
+          "text": ", que tampoco se aplicaba a las consultas dentales, esta vez seguirán quedando fuera de la regla, en pos de exponer lo menos posible a profesionales y pacientes de la salud al COVID."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Recuerda llevar tu mascarilla en tu cita con el dentista, al llegar e incluso en la sala de espera.",
+          "bold": true
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si tienes cualquier duda, ¡consúltanos!",
+          "href": "/contacto/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2023-02-06T17:49:05+00:00",
+  "cover": "/media/203313865618f17e528722f2506059dd826dcf726fe3443f193a4b7944b15ee4.webp"
+}

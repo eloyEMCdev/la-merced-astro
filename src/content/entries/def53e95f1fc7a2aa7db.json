@@ -1,0 +1,2198 @@
+{
+  "route": "blog",
+  "title": "Blog - Clínica la Merced",
+  "seoTitle": "Blog - Clínica la Merced",
+  "description": "AllSalud dental",
+  "kind": "blog",
+  "blocks": [
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": " "
+          },
+          {
+            "text": "La Importancia de las Revisiones Dentales.",
+            "href": "/salud-dental/la-importancia-de-las-revisiones-dentales/"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "La importancia de las revisiones periódicas. En esta ocasión, queremos destacar la relevancia de las revisiones dentales periódicas para mantener una sonrisa sana y radiante. Sabemos que la salud bucal es fundamental para el bienestar general, y en nuestro centro nos enorgullecemos de brindarte la atención más cuidadosa y profesional para que luzcas una sonrisa…"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "31 de julio de 2023"
+          },
+          {
+            "text": " "
+          }
+        ],
+        [
+          {
+            "text": " "
+          },
+          {
+            "text": "¿Cuándo usar el hilo dental?",
+            "href": "/salud-dental/cuando-usar-el-hilo-dental/"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "Hilo dental. ¿Sabías que cepillarte los dientes no es suficiente para mantener una sonrisa realmente saludable? El uso del hilo dental es una parte esencial de tu rutina de higiene oral y puede marcar una gran diferencia en la salud de tus dientes y encías. En La Merced Clínica Dental, queremos compartir contigo cuándo es…"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "25 de julio de 2023"
+          },
+          {
+            "text": " "
+          }
+        ],
+        [
+          {
+            "text": " "
+          },
+          {
+            "text": "Evitar la erosión dental es posible.",
+            "href": "/salud-dental/evitar-la-erosion-dental-es-posible/"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "Evitar la erosión dental es posible. En La Merced Clínica Dental, nos preocupamos por tu salud bucal y queremos brindarte algunos consejos para evitar la erosión dental. ¡Sigue leyendo y descubre cómo proteger tu sonrisa! LA MERCED clínica dental ¿Qué es la erosión dental? La erosión dental es un proceso gradual de desgaste del esmalte…"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "13 de julio de 2023"
+          },
+          {
+            "text": " "
+          }
+        ]
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/849896ddcfdddd528e0c22d31711c8c0d4139d9d9d059bf52e7a0ec9cbb6e35c.webp",
+      "alt": "La Importancia de las Revisiones Dentales.",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "type": "image",
+      "src": "/media/f2a6839ed1b78831b79e12436f3219c641c1d6a236f22c9f2e388b81e7eb791e.webp",
+      "alt": "¿Cuándo usar el hilo dental?",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "type": "image",
+      "src": "/media/65a9d1163b56a88d481e16a5c442de4b05e21c34331aa6a566b19f478ccb5e9b.webp",
+      "alt": "Evitar la erosión dental es posible.",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": " "
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "La Importancia de las Revisiones Dentales.",
+            "href": "/salud-dental/la-importancia-de-las-revisiones-dentales/"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "La importancia de las revisiones periódicas. En esta ocasión, queremos destacar la relevancia de las revisiones dentales periódicas para mantener una sonrisa sana y radiante. Sabemos que la salud bucal es fundamental para el bienestar general, y en nuestro centro nos enorgullecemos de brindarte la atención más cuidadosa y profesional para que luzcas una sonrisa…"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": " "
+          }
+        ],
+        [
+          {
+            "text": " "
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "¿Cuándo usar el hilo dental?",
+            "href": "/salud-dental/cuando-usar-el-hilo-dental/"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "Hilo dental. ¿Sabías que cepillarte los dientes no es suficiente para mantener una sonrisa realmente saludable? El uso del hilo dental es una parte esencial de tu rutina de higiene oral y puede marcar una gran diferencia en la salud de tus dientes y encías. En La Merced Clínica Dental, queremos compartir contigo cuándo es…"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": " "
+          }
+        ],
+        [
+          {
+            "text": " "
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "Evitar la erosión dental es posible.",
+            "href": "/salud-dental/evitar-la-erosion-dental-es-posible/"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "Evitar la erosión dental es posible. En La Merced Clínica Dental, nos preocupamos por tu salud bucal y queremos brindarte algunos consejos para evitar la erosión dental. ¡Sigue leyendo y descubre cómo proteger tu sonrisa! LA MERCED clínica dental ¿Qué es la erosión dental? La erosión dental es un proceso gradual de desgaste del esmalte…"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": " "
+          }
+        ]
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/849896ddcfdddd528e0c22d31711c8c0d4139d9d9d059bf52e7a0ec9cbb6e35c.webp",
+      "alt": "La Importancia de las Revisiones Dentales.",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "type": "image",
+      "src": "/media/f2a6839ed1b78831b79e12436f3219c641c1d6a236f22c9f2e388b81e7eb791e.webp",
+      "alt": "¿Cuándo usar el hilo dental?",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "type": "image",
+      "src": "/media/65a9d1163b56a88d481e16a5c442de4b05e21c34331aa6a566b19f478ccb5e9b.webp",
+      "alt": "Evitar la erosión dental es posible.",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Noticias La Merced Clinica Dental"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "All"
+        },
+        {
+          "text": "Salud dental"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/7a82c55209616fca3bd90addd475cc54d829e0dc41cfa9c59186636ca8265b2e.webp",
+      "alt": "embarazo",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Tratamientos y embarazo",
+          "href": "/salud-dental/tratamientos-y-embarazo/"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "By "
+        },
+        {
+          "text": "Ana"
+        },
+        {
+          "text": "28 de agosto de 2022"
+        },
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        },
+        {
+          "text": "Tratamientos y embarazo ¿Se pueden realizar tratamientos dentales durante el embarazo? Lo habitual es que a las 𝐦𝐮𝐣𝐞𝐫𝐞𝐬 𝐞𝐦𝐛𝐚𝐫𝐚𝐳𝐚𝐝𝐚𝐬 en algún momento les 𝐬𝐚𝐧𝐠𝐫𝐞𝐧 𝐥𝐚𝐬 𝐞𝐧𝐜í𝐚𝐬 ya que se inflaman y tienden a sangrar con facilidad debido al las hormonas. Si a esto 𝐥𝐞 𝐬𝐮𝐦𝐚𝐦𝐨𝐬 𝐞𝐧𝐫𝐨𝐣𝐞𝐜𝐢𝐦𝐢𝐞𝐧𝐭𝐨, 𝐬𝐞𝐧𝐬𝐢𝐛𝐢𝐥𝐢𝐝𝐚𝐝, 𝐢𝐧𝐟𝐥𝐚𝐦𝐚𝐜𝐢ó𝐧… 𝐩𝐨𝐝𝐞𝐦𝐨𝐬 𝐞𝐬𝐭𝐚𝐫 𝐡𝐚𝐛𝐥𝐚𝐧𝐝𝐨 𝐝𝐞 𝐚𝐥𝐠𝐨 𝐦á𝐬 𝐬𝐞𝐫𝐢𝐨. En …"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/7a418ddcc54753901da3c4a6fd2b82c92f398c19bd653c352b7e6606338c467d.webp",
+      "alt": "El mejor momento cuando no te duele",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "El mejor momento para visitar a un dentista es cuando no te duele nada.",
+          "href": "/salud-dental/el-mejor-momento-para-visitar-a-un-dentista-es-cuando-no-te-duele-nada/"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "By "
+        },
+        {
+          "text": "Ana"
+        },
+        {
+          "text": "28 de agosto de 2022"
+        },
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        },
+        {
+          "text": "El mejor momento para visitarnos es cuando no te duele nada. Una revisión dental regular es importante porque ayuda a mantener los dientes y las encías saludables. Lo ideal es realizar una visita dental al menos una vez al año o incluso una cada 6 meses. Aun así es recomendable seguir el criterio del profesional …"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/2d3dda5d40a82146f497cfa32efaa05b3e33c8a42dd4060e8a301960fccc07b3.webp",
+      "alt": "otoño",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¡Bienvenido otoño!",
+          "href": "/salud-dental/bienvenido-otono/"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "By "
+        },
+        {
+          "text": "Ana"
+        },
+        {
+          "text": "28 de agosto de 2022"
+        },
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        },
+        {
+          "text": "¡Bienvenido otoño! La entrada en la nueva estación, el otoño, trae consigo una bajada de temperaturas y también una bajada en nuestras defensas. La época de resfriados y gripes puede ocasionar también problemas en nuestros dientes. En LA MERCED clínica dental lo sabemos y es por ello que os traemos algunos consejos para cuidar nuestra salud bucodental en otoño. …"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/2a5dd643f8bd64ecd27ffada8636302ca9c0588ed9ea1114ebfdef6fa845989c.webp",
+      "alt": "Día Mundial sin coche",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Día Mundia Sin Coche",
+          "href": "/salud-dental/dia-mundia-sin-coche/"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "By "
+        },
+        {
+          "text": "Ana"
+        },
+        {
+          "text": "28 de agosto de 2022"
+        },
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        },
+        {
+          "text": "¡Día Mundial Del Sin Coche! El 22 de septiembre se celebra el Día Mundial Sin Coche y pretende promover una conciencia ecológica en los ciudadanos del mundo, contribuyendo al cuidado de la salud de las personas y del medio ambiente. El uso del coche nos facilita la vida al poder trasladarnos con comodidad de un …"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/a18f0bc39248807c58a81192ada5249b1fbf66987ce326fc8d677ae01b81d942.webp",
+      "alt": "hueco diente",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Por qué te aconsejamos recuperar el hueco de un diente.",
+          "href": "/salud-dental/por-que-te-aconsejamos-recuperar-el-hueco-de-un-diente/"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "By "
+        },
+        {
+          "text": "Ana"
+        },
+        {
+          "text": "28 de agosto de 2022"
+        },
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        },
+        {
+          "text": "Recupera tus dientes y tu felicidad. Son muchos los pacientes con problemas de 𝐬𝐚𝐥𝐮𝐝 𝐛𝐮𝐜𝐚𝐥 que llegan a nuestra consulta dental en Valencia por no haber repuesto, a tiempo, sus dientes naturales perdidos. La pérdida de un diente o muela es un problema más grave de lo que piensas, sin tener en cuenta la parte …"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/7f7cef02388ea576f8ce9a44de54bf7ef63e11fcd29319bc1eb5fd33785faec6.webp",
+      "alt": "carbónactivado1",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Blanquear dientes con carbono activado",
+          "href": "/salud-dental/blanquear-dientes-con-carbono-activado/"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "By "
+        },
+        {
+          "text": "Ana"
+        },
+        {
+          "text": "28 de agosto de 2022"
+        },
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        },
+        {
+          "text": "Blanquear dientes con carbono activado No paramos de ver en las redes tendencias que pueden ser nocivas para nuestros dientes y para nuestra salud. Anterior Siguiente Como profesionales de la salud, desaconsejamos el uso del carbón activado ya que es un material altamente abrasivo que produce desgaste en los dientes, como bien advierte la OCU. Es …"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/ee5270264f91e75e797769ffc08989c82132f3ab5089c1e9745b4909b4a4bd05.webp",
+      "alt": "INT. chocolate",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Día Internacional Del Chocolate",
+          "href": "/salud-dental/dia-internacional-del-chocolate/"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "By "
+        },
+        {
+          "text": "Ana"
+        },
+        {
+          "text": "28 de agosto de 2022"
+        },
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        },
+        {
+          "text": "Día Internacional Del Chocolate Entre los amantes de lo dulce siempre surge la constante duda sobre esta dulce tentación: ¿𝐄𝐬 𝐬𝐚𝐧𝐨 𝐞𝐥 𝐜𝐡𝐨𝐜𝐨𝐥𝐚𝐭𝐞 𝐧𝐞𝐠𝐫𝐨? LA MERCED clínica dental ¡𝐏𝐨𝐫 𝐬𝐮𝐩𝐮𝐞𝐬𝐭𝐨! Es un superalimento rico en antioxidantes que mejora nuestro humor, reduce el riesgo de infarto y ayuda a prevenir ciertos tipos de cáncer. El chocolate negro destaca …"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/f83a91cf94a04977c6a34f3e550c600ced283987dc3e609841ed9b11e4d003a9.webp",
+      "alt": "La Merced sonrisa",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Una buena foto siempre se inicia con una sonrisa.",
+          "href": "/salud-dental/una-buena-foto-siempre-se-inicia-con-una-sonrisa/"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "By "
+        },
+        {
+          "text": "Ana"
+        },
+        {
+          "text": "28 de agosto de 2022"
+        },
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        },
+        {
+          "text": "Hoy es un buen día para sonreir. Para completar una buena salud bucal es inevitable que nuestra sonrisa se vuelva armoniosa y admirada ¿Cuántos selfies te tomas al día? ¿En una semana? ¿Te gusta tu sonrisa o piensas que podría mejorar? Tal vez con ortodoncia ( brackets, invisalign, carillas, blanqueamiento dental o rejuvenecimiento facial sin …"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/2719b50deb4d174c889a977696eacab340ef27a9e208eae1344d6d2fbd42dc2e.webp",
+      "alt": "niños_cómodos_dentista",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Tips para llevar a tu hijo al dentista",
+          "href": "/salud-dental/tips-para-llevar-a-tu-hijo-al-dentista/"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "By "
+        },
+        {
+          "text": "Ana"
+        },
+        {
+          "text": "28 de agosto de 2022"
+        },
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        },
+        {
+          "text": "Tips para llevar a tu hijo al dentista. Llevar por primera vez a los peques al dentista no suele ser una tarea fácil. Anterior Siguiente Por ello, queremos daros unas pequeñas recomendaciones para ayudar a los chiquitines a empezar a familiarizarse con el dentista e inculcarles la importancia del cuidado de la salud bucal. Háblale de …"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/cd517da6d3591b5af9a537d5d62ec1e299d1b17bfb1eef81e9e4a1112e1ff411.webp",
+      "alt": "Vuelta al cole",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¡Vuelta al cole!",
+          "href": "/salud-dental/vuelta-al-cole/"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "By "
+        },
+        {
+          "text": "Ana"
+        },
+        {
+          "text": "28 de agosto de 2022"
+        },
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        },
+        {
+          "text": "¡Vuelta al Cole! Hemos empezado la cuenta atrás para la vuelta al cole… LA MERCED clínica dental Vuelve a clase presumiendo de una nueva sonrisa. Visita La Merced clínica dental para realizar el mejor tratamiento para tus dientes. Primera visita. Fluorización a partir de los 6 años. Es una capa de flúor en forma …"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/f8d8e5f94eebb13cc1502a464e90c871341b23235e92570023d90749abc2b521.webp",
+      "alt": "La Merced Internacional Taekwondo",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Día Internacional del Taekwondo",
+          "href": "/salud-dental/dia-internacional-del-taekwondo/"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "By "
+        },
+        {
+          "text": "Ana"
+        },
+        {
+          "text": "28 de agosto de 2022"
+        },
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        },
+        {
+          "text": "¡Día Internacional Del Taekwondo! Hoy es el «𝗗í𝗮 𝗜𝗻𝘁𝗲𝗿𝗻𝗮𝗰𝗶𝗼𝗻𝗮𝗹 𝗱𝗲𝗹 𝗧𝗮𝗲𝗸𝘄𝗼𝗻𝗱𝗼». Cuenta con más de 200 años de historia reconocida y surgió en Corea. LA MERCED clínica dental ¿Qué beneficios da este deporte?El taekwondo ayuda a sus practicantes a ser personas mucho más saludables y centradas. Su filosofía se basa en los principios del taoísmo …"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/2df31792ce1685f73961431f62b217c28fe91fc3cc19b014c64abf0eb05d8b63.webp",
+      "alt": "SOLICITAR CITA POST",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Hoy es un buen día para sonreir.",
+          "href": "/salud-dental/hoy-es-un-buen-dia-para-sonreir/"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "By "
+        },
+        {
+          "text": "Ana"
+        },
+        {
+          "text": "28 de agosto de 2022"
+        },
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        },
+        {
+          "text": "Hoy es un buen día para sonreir. Volvemos llenas de energía y con una sonrisa aún más grande. Toca retomar de nuevo el ritmo, y lo hacemos recordándote que 𝐪𝐮𝐞𝐫𝐞𝐦𝐨𝐬 𝐪𝐮𝐞 𝐭𝐞 𝐞𝐧𝐨𝐫𝐠𝐮𝐥𝐥𝐞𝐳𝐜𝐚𝐬 𝐝𝐞 𝐭𝐮 𝐛𝐨𝐜𝐚. El 𝟏 𝐝𝐞 𝐬𝐞𝐩𝐭𝐢𝐞𝐦𝐛𝐫𝐞 𝐞𝐬𝐭𝐚𝐦𝐨𝐬 𝐚 𝐭𝐮 𝐝𝐢𝐬𝐩𝐨𝐬𝐢𝐜𝐢ó𝐧 en el horario habitual para que puedas solicitar tu cita. Anterior …"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/c778e2bbcdfbc30c11da8a8d4958d352a9ca1328430d84d4289180e43ed8e6a0.webp",
+      "alt": "La Merced tarjeta",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Tu salud bucodental en buenas manos.",
+          "href": "/salud-dental/tu_salud_bucodental_en_buenas_manos/"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "By "
+        },
+        {
+          "text": "Ana"
+        },
+        {
+          "text": "28 de agosto de 2022"
+        },
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        },
+        {
+          "text": "Tu salud bucodental en buenas manos. ¡Luce tu nueva sonrisa! Cada boca es diferente y tiene una necesidades específicas en lo referido a 𝐨𝐜𝐥𝐮𝐬𝐢ó𝐧 -𝐦𝐨𝐫𝐝𝐢𝐝𝐚- 𝐲 𝐚𝐥𝐢𝐧𝐞𝐚𝐦𝐢𝐞𝐧𝐭𝐨 𝐝𝐞𝐧𝐭𝐚𝐥.Gracias a la 𝐢𝐧𝐯𝐞𝐫𝐬𝐢ó𝐧 𝐭𝐞𝐜𝐧𝐨𝐥ó𝐠𝐢𝐜𝐚 que realizamos en 𝐋𝐚 𝐌𝐞𝐫𝐜𝐞𝐝 𝐂𝐥𝐢𝐧𝐢𝐜𝐚 𝐃𝐞𝐧𝐭𝐚𝐥, la realización del 𝐞𝐬𝐭𝐮𝐝𝐢𝐨 de ortodoncia es muy cómodo para la persona, pues 𝐬𝐞 𝐫𝐞𝐚𝐥𝐢𝐳𝐚 í𝐧𝐭𝐞𝐠𝐫𝐚𝐦𝐞𝐧𝐭𝐞 …"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/f0d89360e536db53f6ceba1c1c5fbaaec9331a50259673859a98cdc89c4c74d3.webp",
+      "alt": "Requisitos pacientes.",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¡VOLVEMOS DE VACACIONES!",
+          "href": "/salud-dental/volvemos-de-vacaciones-2/"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "By "
+        },
+        {
+          "text": "Ana"
+        },
+        {
+          "text": "28 de agosto de 2022"
+        },
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        },
+        {
+          "text": "¡Volvemos de vacaciones! Volvemos llenas de energía y con una sonrisa aún más grande. Toca retomar de nuevo el ritmo, y lo hacemos recordándote que 𝐪𝐮𝐞𝐫𝐞𝐦𝐨𝐬 𝐪𝐮𝐞 𝐭𝐞 𝐞𝐧𝐨𝐫𝐠𝐮𝐥𝐥𝐞𝐳𝐜𝐚𝐬 𝐝𝐞 𝐭𝐮 𝐛𝐨𝐜𝐚. El 𝟏 𝐝𝐞 𝐬𝐞𝐩𝐭𝐢𝐞𝐦𝐛𝐫𝐞 𝐞𝐬𝐭𝐚𝐦𝐨𝐬 𝐚 𝐭𝐮 𝐝𝐢𝐬𝐩𝐨𝐬𝐢𝐜𝐢ó𝐧 en el horario habitual para que puedas solicitar tu cita. Anterior Siguiente ¡Luce tu nueva …"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/db202bd7f00fb49a6a86247c023a1e7c5e41c34cff59820b827b6312540b39b8.webp",
+      "alt": "La Merced hábitos",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Hábitos de higiene bucodental",
+          "href": "/salud-dental/habitos-de-higiene-bucodental/"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "By "
+        },
+        {
+          "text": "Ana"
+        },
+        {
+          "text": "26 de agosto de 2022"
+        },
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        },
+        {
+          "text": "Hábitos de higiene bucodental. La mayoría de nuestros pacientes suelen tener malos hábitos que desgastan su salud dental. Anterior Siguiente Seguramente ya conoces los hábitos pero, ¿Sabes cómo están afectándote? Cepillarte muy fuerte No hará que tus dientes queden más limpios. Tener disciplina con tu higiene bucal es mejor que endeudarte para corregir consecuencias. Humedecer …"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/40852f53d49e671fee7d8ecbab3b67920466d0095efaf49db2cbf0dba81918cb.webp",
+      "alt": "Tips La Merced bacterias",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Sabías que…",
+          "href": "/salud-dental/sabias-que/"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "By "
+        },
+        {
+          "text": "Ana"
+        },
+        {
+          "text": "23 de agosto de 2022"
+        },
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        },
+        {
+          "text": "Sabías que… La mayoría de las bacterias se encuentran en la encía, en las mejillas y en la lengua. LA MERCED clínica dental Por eso debes tener una buena rutina:-Lávate los dientes después de comer.-Usa hilo dental al menos una vez al día.-Cepíllate la lengua. -Limpia la dentadura postiza o los aparatos de ortodoncia.-Evita la …"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/c12f00be989e74459d66afaa94883bfdf2326132ecdd5f9223e6e8d1681e62ec.webp",
+      "alt": "La Merced diseño de sonrisa",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Diseño de la sonrisa",
+          "href": "/salud-dental/diseno-de-la-sonrisa/"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "By "
+        },
+        {
+          "text": "Ana"
+        },
+        {
+          "text": "22 de agosto de 2022"
+        },
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        },
+        {
+          "text": "Diseñamos tu sonrisa ¡Luce tu nueva sonrisa! Cada boca es diferente y tiene una necesidades específicas en lo referido a 𝐨𝐜𝐥𝐮𝐬𝐢ó𝐧 -𝐦𝐨𝐫𝐝𝐢𝐝𝐚- 𝐲 𝐚𝐥𝐢𝐧𝐞𝐚𝐦𝐢𝐞𝐧𝐭𝐨 𝐝𝐞𝐧𝐭𝐚𝐥.Gracias a la 𝐢𝐧𝐯𝐞𝐫𝐬𝐢ó𝐧 𝐭𝐞𝐜𝐧𝐨𝐥ó𝐠𝐢𝐜𝐚 que realizamos en 𝐋𝐚 𝐌𝐞𝐫𝐜𝐞𝐝 𝐂𝐥𝐢𝐧𝐢𝐜𝐚 𝐃𝐞𝐧𝐭𝐚𝐥, la realización del 𝐞𝐬𝐭𝐮𝐝𝐢𝐨 de ortodoncia es muy cómodo para la persona, pues 𝐬𝐞 𝐫𝐞𝐚𝐥𝐢𝐳𝐚 í𝐧𝐭𝐞𝐠𝐫𝐚𝐦𝐞𝐧𝐭𝐞 𝐞𝐧 𝐧𝐮𝐞𝐬𝐭𝐫𝐚𝐬 𝐢𝐧𝐬𝐭𝐚𝐥𝐚𝐜𝐢𝐨𝐧𝐞𝐬.. …"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/a943f7a746a0e4d0db8c8d92008921784300e39982d4f27824438b5ecebcb639.webp",
+      "alt": "Tips La Merced flemón",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Flemón dental",
+          "href": "/salud-dental/flemon-dental/"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "By "
+        },
+        {
+          "text": "Ana"
+        },
+        {
+          "text": "19 de agosto de 2022"
+        },
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        },
+        {
+          "text": "FLEMÓN DENTAL ¿Por qué aparece y cómo podemos curarlo? LA MERCED clínica dental Se trata de una patología que suele provocar un dolor muy intenso. El flemón dental es una constante consulta en la clínica y la mayoría llega a ser motivo de urgencia. ¿por qué se producen? El flemón es una infección del diente o de los …"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/de1bf01a9b8e253e7118ede6879c4096b9502809d64b4c48723785945e4738b8.webp",
+      "alt": "azúcar",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "El azúcar.",
+          "href": "/salud-dental/el-azucar/"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "By "
+        },
+        {
+          "text": "Ana"
+        },
+        {
+          "text": "18 de agosto de 2022"
+        },
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        },
+        {
+          "text": "El azúcar ¿Bueno o malo? LA MERCED clínica dental El azúcar en los dientes eleva la acidez en la boca aumentando la formación de placa y perjudicando el esmalte de los dientes y las encías.Mantén un consumo moderado, una buena higiene y visítanos cada seis meses para evitar sorpresas. Si tienes cualquier duda, ¡consúltanos! 📍Localización …"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/e1cfd839d98721b74d6e85b088dc1f0c408ec38291d0cda0818138868c63ceab.webp",
+      "alt": "saliva",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "La saliva.",
+          "href": "/salud-dental/la-saliva/"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "By "
+        },
+        {
+          "text": "Ana"
+        },
+        {
+          "text": "18 de agosto de 2022"
+        },
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        },
+        {
+          "text": "La saliva. La saliva es fundamental para mantener los tejidos húmedos y favorecer la limpieza bucal. LA MERCED clínica dental La falta de saliva conlleva a una mayor propensión de desarrollar caries, dificultad para saborear los alimentos, tragar o incluso hablar, boca pastosa, sequedad de garganta, labios agrietados, lengua áspera y mal aliento.Si bien la …"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/2007aac6a22934a42e00dee95e3f55e3f855ef0b869ad4a3e3f4d291bead9309.webp",
+      "alt": "calor y salud bucodental",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Cómo afecta el calor a la salud bucodental?",
+          "href": "/salud-dental/como-afecta-el-calor-a-la-salud-bucodental/"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "By "
+        },
+        {
+          "text": "Ana"
+        },
+        {
+          "text": "18 de agosto de 2022"
+        },
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        },
+        {
+          "text": "Calor y la salud bucodental. El 𝐝í𝐚 𝐦á𝐬 𝐜á𝐥𝐢𝐝𝐨 𝐝𝐞𝐥 𝐯𝐞𝐫𝐚𝐧𝐨 llega, ¡prepárate! LA MERCED clínica dental Una 𝐧𝐮𝐞𝐯𝐚 𝐨𝐥𝐚 𝐝𝐞 𝐜𝐚𝐥𝐨𝐫 va a provocar que los termómetros se 𝐞𝐥𝐞𝐯𝐞𝐧 𝐬𝐢𝐧 𝐜𝐨𝐧𝐭𝐫𝐨𝐥 𝐡𝐚𝐬𝐭𝐚 𝐬𝐮𝐩𝐞𝐫𝐚𝐫 𝐝𝐞 𝐟𝐨𝐫𝐦𝐚 𝐝𝐞𝐬𝐭𝐚𝐜𝐚𝐝𝐚 𝐥𝐨𝐬 𝟒𝟎 𝐠𝐫𝐚𝐝𝐨𝐬 durante las horas centrales del día en la 𝐂𝐨𝐦𝐮𝐧𝐢𝐭𝐚𝐭 𝐕𝐚𝐥𝐞𝐧𝐜𝐢𝐚𝐧𝐚. La 𝐩𝐞𝐨𝐫 𝐩𝐚𝐫𝐭𝐞 𝐬𝐞𝐫á 𝐩𝐚𝐫𝐚 …"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/c7d2c4d33e0a2aab8e557f9ac101602de796070663d22fd0def188c05df7cb89.webp",
+      "alt": "hipersensibilidad",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "La hipersensibilidad dental en verano",
+          "href": "/salud-dental/la-hipersensibilidad-dental-en-verano/"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "By "
+        },
+        {
+          "text": "Ana"
+        },
+        {
+          "text": "18 de agosto de 2022"
+        },
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        },
+        {
+          "text": "La hipersensibilidad dental en verano LA MERCED clínica dental Es esa sensación molesta y dolorosa que tenemos cuando tomamos determinados alimentos o bebidas. Ahora en verano aumentamos la toma de de alimentos fríos lo que puede aumentar nuestra sensibilidad dentaria. Para disminuir la sensibilidad dental hay que utilizar una pastay colutorio específicos que nos ayuden con …"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/e7860de44fedc8b8ae346b75307121b39efc14b9b3384395201ed95d26a59072.webp",
+      "alt": "Nueva imagen1",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nueva imagen de La Merced clínica dental",
+          "href": "/salud-dental/nueva-imagen-de-la-merced-clinica-dental/"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "By "
+        },
+        {
+          "text": "Ana"
+        },
+        {
+          "text": "18 de agosto de 2022"
+        },
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        },
+        {
+          "text": "Nueva imagen de La Merced clínica dental Pensando en ti… Anterior Siguiente Siempre pensando en mejoras para hacer más agradable vuestra visita. En nuestra sala infantil hemos instalado 𝐮𝐧𝐚 𝐦𝐞𝐬𝐚 𝐭á𝐜𝐭𝐢𝐥 𝐝𝐞 𝐣𝐮𝐞𝐠𝐨𝐬, en la que pueden participar hasta cuatro usuarios simultáneos, con juegos didácticos y divertidos para diferentes edades. Una solución interactiva que nos ha permitido …"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/aeebeebca6e4a4c1d1d603fb9a7ff294edd25fff1f871699a7877af62aba53ce.webp",
+      "alt": "Implantes",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Recupera tus dientes y tu felicidad.",
+          "href": "/salud-dental/recupera-tus-dientes-y-tu-felicidad/"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "By "
+        },
+        {
+          "text": "Ana"
+        },
+        {
+          "text": "18 de agosto de 2022"
+        },
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        },
+        {
+          "text": "Recupera tus dientes y tu felicidad. Son muchos los pacientes con problemas de 𝐬𝐚𝐥𝐮𝐝 𝐛𝐮𝐜𝐚𝐥 que llegan a nuestra consulta dental en Valencia por no haber repuesto, a tiempo, sus dientes naturales perdidos. LA MERCED clínica dental Más allá de la cuestión estética que implica la pérdida de piezas dentales, es muy importante valorar cómo …"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/016cbc4ee40fd9d1463769bafc1c05a37ed7633d2f0abadaeeaf76e0cbe94fbd.webp",
+      "alt": "encias",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "No olvides cuidar tus encías tanto como tus dientes.",
+          "href": "/salud-dental/no-olvides-cuidar-tus-encias-tanto-como-tus-dientes/"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "By "
+        },
+        {
+          "text": "Ana"
+        },
+        {
+          "text": "18 de agosto de 2022"
+        },
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        },
+        {
+          "text": "No olvides cuidar tus encías tanto como tus dients. Aunque cuides al máximo la salud de tus dientes, es fundamental que también pongas el foco de 𝐚𝐭𝐞𝐧𝐜𝐢ó𝐧 𝐞𝐧 𝐭𝐮𝐬 𝐞𝐧𝐜í𝐚𝐬. LA MERCED clínica dental El tejido blando que cubre la raíz de tus piezas es bastante delicado, por lo que es fundamental no descuidarlo. Por …"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/ec0fcd2b0c086c7b1214ff3dafb28c3921189b9548f1156e1301813214e757f5.webp",
+      "alt": "Higienevacaciones",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Sabes cómo disfrutar de una buena salud bucodental en verano?",
+          "href": "/salud-dental/sabes-como-disfrutar-de-una-buena-salud-bucodental-en-vacaciones/"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "By "
+        },
+        {
+          "text": "Ana"
+        },
+        {
+          "text": "18 de agosto de 2022"
+        },
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        },
+        {
+          "text": "¿Sabes cómo disfrutar de una buena salud bucodental en verano? Han llegado las vacaciones y además del merecido descanso, las vacaciones de verano suponen cambios en los hábitos alimenticios, en los horarios y en las rutinas de higiene bucodental, ya que pasamos muchas horas fuera de casa. Anterior Siguiente Aquí te damos algunos consejos para …"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/1e8ecaca8364dbb1c2238281a80cacf439d0ead969379eb6a7880f9e208860c7.webp",
+      "alt": "Diseño sonrisa verano",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¡Llegó el verano!",
+          "href": "/salud-dental/llego-el-verano/"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "By "
+        },
+        {
+          "text": "Ana"
+        },
+        {
+          "text": "18 de agosto de 2022"
+        },
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        },
+        {
+          "text": "Diseñamos tu sonrisa ¡Luce tu nueva sonrisa! Ortodoncistas especializados. Somos un equipo con amplia experiencia profesional en las últimas tendencias y tecnologías en la odontología. Una muestra continua de vocación y entrega a la profesión.Toda una vida dedicada a los tratamientos dentales más modernos y efectivos que da como resultado que nuestros pacientes confíen en …"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/623a649b11903d3cd5cead0e37cfeef577d6bd05af2554956ddb2c56ca8e40c1.webp",
+      "alt": "dia higienista",
+      "width": 526,
+      "height": 526
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Feliz Día Mundial Del Higienista.",
+          "href": "/salud-dental/feliz-dia-mundial-del-higienista/"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "By "
+        },
+        {
+          "text": "Ana"
+        },
+        {
+          "text": "18 de agosto de 2022"
+        },
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        },
+        {
+          "text": "¡Felíz Día Mundial Del Higienista! El 17 de junio se celebra el «𝐃í𝐚 𝐌𝐮𝐧𝐝𝐢𝐚𝐥 𝐝𝐞𝐥 𝐇𝐢𝐠𝐢𝐞𝐧𝐢𝐬𝐭𝐚» fecha del nacimiento del 𝐃𝐫. 𝐅𝐨𝐧𝐞𝐬 que fue el primero en acuñar el término para referirse al profesional asistente que se especializa en la limpieza y el tratamiento preventivo. LA MERCED clínica dental Este día se lleva celebrando desde …"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/c4232db5a9410a7d5019d93f5f2c814c68d5167e364dfd248c02cc17a1f66a68.webp",
+      "alt": "carillas lumineers",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Carillas Lumineers",
+          "href": "/salud-dental/carillas-lumineers/"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "By "
+        },
+        {
+          "text": "Ana"
+        },
+        {
+          "text": "18 de agosto de 2022"
+        },
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        },
+        {
+          "text": "Carillas Lumineers ¡𝐏𝐨𝐝𝐫á𝐬 𝐩𝐫𝐞𝐬𝐮𝐦𝐢𝐫 𝐝𝐞 𝐝𝐢𝐞𝐧𝐭𝐞𝐬 𝐛𝐥𝐚𝐧𝐜𝐨𝐬 𝐲 𝐮𝐧𝐚 𝐬𝐨𝐧𝐫𝐢𝐬𝐚 𝐩𝐞𝐫𝐟𝐞𝐜𝐭𝐚! Son 𝐜𝐚𝐫𝐢𝐥𝐥𝐚𝐬 𝐝𝐞 𝐩𝐨𝐫𝐜𝐞𝐥𝐚𝐧𝐚 𝐦𝐮𝐲 𝐟𝐢𝐧𝐚𝐬 𝐪𝐮𝐞 𝐬𝐞 𝐚𝐝𝐡𝐢𝐞𝐫𝐞𝐧 𝐚 𝐥𝐨𝐬 𝐝𝐢𝐞𝐧𝐭𝐞𝐬, 𝐬𝐨𝐧 𝐫𝐞𝐬𝐢𝐬𝐭𝐞𝐧𝐭𝐞𝐬 𝐲 𝐡𝐞𝐜𝐡𝐚𝐬 𝐚 𝐦𝐞𝐝𝐢𝐝𝐚. Utilizando una técnica muy avanzada 𝐩𝐮𝐞𝐝𝐞𝐧 𝐜𝐨𝐥𝐨𝐜𝐚𝐫𝐬𝐞 𝐞𝐧 𝐝𝐨𝐬 𝐨 𝐭𝐫𝐞𝐬 𝐯𝐢𝐬𝐢𝐭𝐚𝐬 𝐬𝐢𝐧 𝐩𝐢𝐧𝐜𝐡𝐚𝐳𝐨𝐬, 𝐧𝐢 𝐭𝐚𝐥𝐥𝐚𝐝𝐨 𝐝𝐞 𝐥𝐚 𝐞𝐬𝐭𝐫𝐮𝐜𝐭𝐮𝐫𝐚 sensible del diente. Están 𝐟𝐚𝐛𝐫𝐢𝐜𝐚𝐝𝐚𝐬 𝐜𝐨𝐧 𝐂𝐄𝐑𝐈𝐍𝐀𝐓𝐄, …"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/b005d7fd4b9a8827cd361e97391527af0767676df6d48d6eb9c1b319e617fb00.webp",
+      "alt": "Myobrace",
+      "width": 526,
+      "height": 526
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Proveedor certificado del sistema «Myobrace».",
+          "href": "/salud-dental/proveedor-certificado-del-sistema-myobrace/"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "By "
+        },
+        {
+          "text": "Ana"
+        },
+        {
+          "text": "18 de agosto de 2022"
+        },
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        },
+        {
+          "text": "𝗟𝗮 𝗠𝗲𝗿𝗰𝗲𝗱 𝗖𝗹í𝗻𝗶𝗰𝗮 𝗗𝗲𝗻𝘁𝗮𝗹 es 𝐏𝐑𝐎𝐕𝐄𝐄𝐃𝐎𝐑 𝐂𝐄𝐑𝐓𝐈𝐅𝐈𝐂𝐀𝐃𝐎 𝐃𝐄𝐋 𝐒𝐈𝐒𝐓𝐄𝐌𝐀 𝐌𝐘𝐎𝐁𝐑𝐀𝐂𝐄. LA MERCED clínica dental Un nuevo sistema para los más pequeños de la casa.Así de contenta está nuestra paciente 𝐋𝐚𝐢𝐚 tras enseñarle a colocarse el «𝐒𝐢𝐬𝐭𝐞𝐦𝐚 𝐌𝐲𝐨𝐛𝐫𝐚𝐜𝐞». El «𝐒𝐢𝐬𝐭𝐞𝐦𝐚 𝐌𝐲𝐨𝐛𝐫𝐚𝐜𝐞» es para corregir los hábitos que no dejan desarrollar el crecimiento correcto tanto del maxilar como …"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/3ead888f3aa4a1e38f4fb9261cec3d0407cd8a5a4ea03d8aa1c01d13255f8749.webp",
+      "alt": "día mundial sin tabaco",
+      "width": 526,
+      "height": 526
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Día Mundial Sin Tabaco",
+          "href": "/salud-dental/dia-mundial-sin-tabaco/"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "By "
+        },
+        {
+          "text": "Ana"
+        },
+        {
+          "text": "18 de agosto de 2022"
+        },
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        },
+        {
+          "text": "Día Mundial Sin Tabaco El 31 de mayo se celebra el 𝐃í𝐚 𝐌𝐮𝐧𝐝𝐢𝐚𝐥 𝐒𝐢𝐧 𝐓𝐚𝐛𝐚𝐜𝐨, promulgada por la Organización Mundial de la Salud (OMS). LA MERCED clínica dental Con el objetivo de informar y concienciar a las personas sobre los efectos nocivos y letales del consumo de tabaco y de la exposición pasiva al humo …"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/4b98b2fa242b2e05002be50b07c658f144fd9d70820d6952f2eb997958fa7dfc.webp",
+      "alt": "Higiene boca1",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Mantener la higiene de tu boca",
+          "href": "/salud-dental/mantener-la-higiene-de-tu-boca/"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "By "
+        },
+        {
+          "text": "Ana"
+        },
+        {
+          "text": "18 de agosto de 2022"
+        },
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        },
+        {
+          "text": "¿Cómo mantener la higiene de tu boca? Tips de La Merced Clínica Dental. Cepillarte muy fuerte NO hará que tus dientes queden más limpios. Tener disciplina con tu higiene bucal es mejor que endeudarte para corregir consecuencias. Humedecer tu cepillo antes de cepillarte es tan eficiente como mojar la escoba para barrer. Cepillarte sin …"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/bbb97643d997c6441bd5eaf9bfbf70bbc96b5881c5a4f1c84f356a605e7550be.webp",
+      "alt": "vaper",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "L𝐚 𝐧𝐮𝐞𝐯𝐚 𝐞𝐧𝐟𝐞𝐫𝐦𝐞𝐝𝐚𝐝 𝐝𝐞𝐥 𝐯𝐚𝐩𝐞𝐚𝐝𝐨𝐫.",
+          "href": "/salud-dental/l𝐚-𝐧𝐮𝐞𝐯𝐚-𝐞𝐧𝐟𝐞𝐫𝐦𝐞𝐝𝐚𝐝/"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "By "
+        },
+        {
+          "text": "Ana"
+        },
+        {
+          "text": "18 de agosto de 2022"
+        },
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        },
+        {
+          "text": "La nueva enfermedad del vapeador, el daño a las encías. La nueva enfermedad del vapeador, el daño a las encías. LA MERCED clínica dental El uso de cigarrillos electrónicos se presenta como una opción a las tradicionales fórmulas del tabaco y que sirviría para dejar de fumar. Y no hay más alejado de la realidad.Carlos …"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/2fa78eda5e0251463110b45a8f9be89337c06cf1c05b97287eaccffb8d35d9d6.webp",
+      "alt": "diseñamos tu sonrisa",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Diseñamos tu sonrisa",
+          "href": "/salud-dental/disenamos-tu-sonrisa/"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "By "
+        },
+        {
+          "text": "Ana"
+        },
+        {
+          "text": "18 de agosto de 2022"
+        },
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        },
+        {
+          "text": "Diseñamos tu sonrisa ¡Luce tu nueva sonrisa! Ortodoncistas especializados. Somos un equipo con amplia experiencia profesional en las últimas tendencias y tecnologías en la odontología. Una muestra continua de vocación y entrega a la profesión.Toda una vida dedicada a los tratamientos dentales más modernos y efectivos que da como resultado que nuestros pacientes confíen en …"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/2bd3feeddba8e9f1aa7ec4d20d2a9c98bb05687e803d78519c56ca79413e7e95.webp",
+      "alt": "Ácido Hialurónico 1",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Rejuvenecimiento con ácido hialurónico",
+          "href": "/salud-dental/rejuvenecimiento-con-acido-hialuronico/"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "By "
+        },
+        {
+          "text": "Ana"
+        },
+        {
+          "text": "22 de abril de 2022"
+        },
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        },
+        {
+          "text": "REJUVENECIMIENTO. Ahora en LA MERCED clínica dental tratamientos con ácido hialurónico. ¿Has finalizado tu ortodoncia o blanqueamiento dental? Ahora puedes completarlo con los tratamientos con ácido hialurónico. En LA MERCED clínica dental estamos cualificados para mejorar tu estética bucofacial. LA MERCED clínica dental ¿Es un tratamiento seguro? El ácido hialurónico es un producto natural presente …"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/bcef58f0298c951eda7459c16cd824fc29f5097126cc61e58e28bb1210e9904f.webp",
+      "alt": "FLUORIZACIÓN",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "FLUORIZACIÓN",
+          "href": "/salud-dental/fluorizacion/"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "By "
+        },
+        {
+          "text": "Ana"
+        },
+        {
+          "text": "5 de abril de 2022"
+        },
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        },
+        {
+          "text": "𝔽𝕃𝕌𝕆ℝ𝕀ℤ𝔸ℂ𝕀Óℕ La 𝐟𝐥𝐮𝐨𝐫𝐢𝐳𝐚𝐜𝐢ó𝐧 𝐢𝐧𝐟𝐚𝐧𝐭𝐢𝐥 es una parte muy importante de la higiene dental de los niños y 𝐟𝐮𝐧𝐝𝐚𝐦𝐞𝐧𝐭𝐚𝐥 𝐩𝐚𝐫𝐚 𝐪𝐮𝐞 𝐞𝐬𝐭é𝐧 𝐩𝐫𝐨𝐭𝐞𝐠𝐢𝐝𝐨𝐬 𝐝𝐞𝐥 𝐜𝐨𝐧𝐭𝐚𝐜𝐭𝐨 𝐜𝐨𝐧 á𝐜𝐢𝐝𝐨𝐬 𝐲 𝐚𝐳ú𝐜𝐚𝐫𝐞𝐬. ¿Tienes dudas? En 𝐋𝐀 𝐌𝐄𝐑𝐂𝐄𝐃 𝐜𝐥í𝐧𝐢𝐜𝐚 𝐝𝐞𝐧𝐭𝐚𝐥 te las resolvemos y te recomendamos lo mejor para la salud dental de tus hijos. LA MERCED clínica dental ¿Qué …"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/b63bcefa2a6565da5bff37eb969844e5ff947773970b62f84f7a2ce23b61367a.webp",
+      "alt": "ortodoncia-removible-personalizada",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Ortodoncia removible",
+          "href": "/salud-dental/ortodoncia-removible/"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "By "
+        },
+        {
+          "text": "Ana"
+        },
+        {
+          "text": "5 de abril de 2022"
+        },
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        },
+        {
+          "text": "Ortodoncia removible La ortodoncia removible es un sistema más cómodo e higiénico en comparación con los aparatos fijos. Por este motivo, son muchas las personas que optan por ellos para obtener una sonrisa estética y funcional. Estos tipos de aparatos dentales removibles están pensados para niños, pero también para personas adultas. Todos ellos corrigen la oclusión y las malposiciones dentales, …"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/2b488df7a6d8e3525eb83b725363b9210cc886c37ec6d8889f009ad3028f0720.webp",
+      "alt": "LA Merced embarazo",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "La salud dental en el embarazo",
+          "href": "/salud-dental/la-salud-dental-en-el-embarazo/"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "By "
+        },
+        {
+          "text": "Ana"
+        },
+        {
+          "text": "25 de febrero de 2022"
+        },
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        },
+        {
+          "text": "La salud bucal en el embarazo: Inflamación y sangrado de encías Durante el embarazo, principalmente por razones hormonales, puedes notar las encías más sensibles y que la boca sangra al cepillarte los dientes. LA MERCED clínica dental Lo habitual es que a las mujeres embarazadas en algún momento les sangren las encías, ya que se …"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/a8ea603861162c26f99a0e407353fd173487a3337819defd4e0d2971ca0c4b94.webp",
+      "alt": "puerta merced",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "𝐋𝐀 𝐌𝐄𝐑𝐂𝐄𝐃 𝐜𝐥í𝐧𝐢𝐜𝐚 𝐝𝐞𝐧𝐭𝐚𝐥",
+          "href": "/salud-dental/𝐋𝐀-𝐌𝐄𝐑𝐂𝐄𝐃-𝐜𝐥i𝐧𝐢𝐜𝐚-𝐝𝐞ntal/"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "By "
+        },
+        {
+          "text": "Ana"
+        },
+        {
+          "text": "12 de febrero de 2022"
+        },
+        {
+          "text": "Salud dental",
+          "href": "/blog/"
+        },
+        {
+          "text": "LA MERCED clínica dental Hola! Somos una Clínica Dental en el centro de Valencia, especializada con Ortodoncia de niños, adolescentes y adultos.Especializados en casos complejos y casos combinados con cirugía ortognática. Para nuestro equipo de «La Merced clínica dental» es importante ofrecer a cada paciente lo que necesita. Cada paciente tiene unas necesidades y un …"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": " "
+        },
+        {
+          "text": "",
+          "break": true
+        },
+        {
+          "text": " Pide tu cita ",
+          "href": "tel:+34625442336"
+        },
+        {
+          "text": "",
+          "break": true
+        },
+        {
+          "text": " "
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": " +34 625 44 23 36"
+        },
+        {
+          "text": "",
+          "break": true
+        },
+        {
+          "text": " – 963 52 66 60 "
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": " Plaça de la Mercè, 4, pta 2 46001 Valencia"
+        },
+        {
+          "text": "",
+          "break": true
+        },
+        {
+          "text": " "
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": " De lunes a viernes:"
+        },
+        {
+          "text": "",
+          "break": true
+        },
+        {
+          "text": " "
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": " 09.30 – 13:30"
+        },
+        {
+          "text": "",
+          "break": true
+        },
+        {
+          "text": " 16:00 – 20:00 "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": " "
+        },
+        {
+          "text": "",
+          "break": true
+        },
+        {
+          "text": " Solicita tu cita",
+          "href": "/contacto/"
+        },
+        {
+          "text": "",
+          "break": true
+        },
+        {
+          "text": " ",
+          "href": "/contacto/"
+        }
+      ]
+    }
+  ],
+  "cover": "/media/7a82c55209616fca3bd90addd475cc54d829e0dc41cfa9c59186636ca8265b2e.webp"
+}

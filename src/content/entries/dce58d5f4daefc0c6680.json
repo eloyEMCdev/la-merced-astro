@@ -1,0 +1,153 @@
+{
+  "route": "salud-dental/dia-mundial-de-la-alimentacion",
+  "title": "Día Mundial De La Alimentación - Clínica la Merced",
+  "seoTitle": "Día Mundial De La Alimentación - Clínica la Merced",
+  "description": "El 16 de octubre se celebra el \"𝐃í𝐚 𝐌𝐮𝐧𝐝𝐢𝐚𝐥 𝐝𝐞 la Alimentación\". Según los datos de la misma FAO, se estima que en el mundo 672 millonesde",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Hoy es el \"Día Mundial de la Alimentación\"."
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "El 16 de octubre se celebra el «𝐃í𝐚 𝐌𝐮𝐧𝐝𝐢𝐚𝐥 𝐝𝐞"
+        },
+        {
+          "text": " la Alimentación». ",
+          "bold": true
+        },
+        {
+          "text": "Según los datos de la misma FAO, se estima que en el mundo 672 millonesde adultos y 124 millones de menores son obesos y 40 millones de niños menores de 5 años tienen sobrepeso."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Por qué exigir una alimentación más sana?"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "image",
+      "src": "/media/d6734fcd4a74019df0d4ff9bed1c4e8a1c6ad61106de9b30555e3924c4047efe.webp",
+      "alt": "",
+      "width": 1024,
+      "height": 1024,
+      "caption": "LA MERCED clínica dental"
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "En los últimos años la comida rápida ha desplazado en gran medida a la comida del hogar y no solo eso, también ha sustituido ingredientes importantes como frutas y verduras, por harina, azúcar, grasas y sal."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Una alimentación adecuada será la mejor aliada para evitar la aparición de caries y otras infecciones bucodentales",
+          "bold": true
+        },
+        {
+          "text": ". Una dieta rica en carbohidratos, por lo tanto, influye directamente en el aumento de la probabilidad de sufrir esta enfermedad."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Para disfrutar de una vida sana y de dientes y encías sanos, piense antes de comer. No es solo lo que come sino cuándo come lo que marca una gran diferencia en su salud bucodental. Los alimentos que se consumen en el marco de una comida resultan menos nocivos porque se libera más saliva durante la comida, que ayuda a eliminar los alimentos de la boca y contribuye a reducir los efectos de los ácidos. Siga siempre una dieta equilibrada y limite los tentempiés entre comidas. Si lleva una dieta especial, tenga en cuenta el consejo del médico a la hora de elegir los alimentos."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Para una buena salud bucodental, considere estos consejos a la hora de elegir su comida y refrigerios:"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "asegúrese de consumir bastante agua."
+          }
+        ],
+        [
+          {
+            "text": "coma una variedad de alimentos de cada uno de los cinco grandes grupos específicos de alimentos:"
+          },
+          {
+            "text": "cereales"
+          },
+          {
+            "text": "frutas "
+          },
+          {
+            "text": " hortalizas"
+          },
+          {
+            "text": "alimentos de proteínas"
+          },
+          {
+            "text": "productos lácteos"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Recuerde siempre cepillarse dos veces al día con pasta dentífrica fluorada que tenga el Sello de Aceptación de la American Dental Association, utilice la seda dental a diario y visite al dentista con regularidad. El dentista puede ayudar a evitar que se produzcan problemas y solucionar aquellos que sí ocurren mientras son fáciles de tratar."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si tienes cualquier duda, ¡consúltanos!",
+          "href": "/contacto/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2022-10-01T15:47:17+00:00",
+  "cover": "/media/4ce77dadfebc454cfb9bbc62fb5c6a15e1faf82f5b730639bf3823da9d6d364a.webp"
+}

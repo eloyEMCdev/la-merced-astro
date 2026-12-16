@@ -1,0 +1,109 @@
+{
+  "route": "salud-dental/dia-internacional-del-taekwondo",
+  "title": "Día Internacional del Taekwondo - Clínica la Merced",
+  "seoTitle": "Día Internacional del Taekwondo - Clínica la Merced",
+  "description": "Hoy es el \"𝗗í𝗮 𝗜𝗻𝘁𝗲𝗿𝗻𝗮𝗰𝗶𝗼𝗻𝗮𝗹 𝗱𝗲𝗹 𝗧𝗮𝗲𝗸𝘄𝗼𝗻𝗱𝗼\". Cuenta con más de 200 años de historia reconocida y surgió en Corea.  ",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¡Día Internacional Del Taekwondo!"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Hoy es el «𝗗í𝗮 𝗜𝗻𝘁𝗲𝗿𝗻𝗮𝗰𝗶𝗼𝗻𝗮𝗹 𝗱𝗲𝗹 𝗧𝗮𝗲𝗸𝘄𝗼𝗻𝗱𝗼». Cuenta con más de 200 años de historia reconocida y surgió en Corea."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/f8d8e5f94eebb13cc1502a464e90c871341b23235e92570023d90749abc2b521.webp",
+      "alt": "",
+      "width": 1024,
+      "height": 1024,
+      "caption": "LA MERCED clínica dental"
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "¿Qué beneficios da este deporte?"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "El taekwondo ayuda a sus practicantes a ser personas mucho más saludables y centradas. Su filosofía se basa en los principios del taoísmo y el confucionismo, que establecen los siguientes parámetros morales: cortesía, integridad, perseverancia, autocontrol y espíritu indómito."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "𝙀𝙣𝙩𝙤𝙣𝙘𝙚𝙨, 𝙪𝙨𝙖 𝙥𝙧𝙤𝙩𝙚𝙘𝙩𝙤𝙧 𝙗𝙪𝙘𝙖𝙡."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Hay ciertas disciplinas de deportes que constantemente ponen en riesgo tus dientes como pueden ser: fútbol, rugby, Taekwondo… son algunos de los deportes donde éstos están recomendados."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "El 𝐩𝐫𝐨𝐭𝐞𝐜𝐭𝐨𝐫 𝐛𝐮𝐜𝐚𝐥 𝐩𝐞𝐫𝐬𝐨𝐧𝐚𝐥𝐢𝐳𝐚𝐝𝐨 se 𝐚𝐝𝐚𝐩𝐭𝐚 perfectamente a la forma de los dientes, convirtiéndose en una capa de contención encargada de 𝐚𝐛𝐬𝐨𝐫𝐛𝐞𝐫 𝐥𝐨𝐬 𝐩𝐨𝐬𝐢𝐛𝐥𝐞𝐬 𝐠𝐨𝐥𝐩𝐞𝐬 que sufras durante la práctica deportiva y 𝐦𝐢𝐧𝐢𝐦𝐢𝐳𝐚 𝐥𝐚 𝐠𝐫𝐚𝐯𝐞𝐝𝐚𝐝 𝐝𝐞 𝐮𝐧𝐚 𝐩𝐨𝐬𝐢𝐛𝐥𝐞 𝐥𝐞𝐬𝐢ó𝐧 𝐭𝐫𝐚𝐮𝐦á𝐭𝐢𝐜𝐚 𝐞𝐧 𝐥𝐚 𝐛𝐨𝐜𝐚."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Ventajas frente al bucal convencional: Es más cómodo, es más fácil beber con él puesto, afecta menos a la respiración y a la fonación, produce menos cansancio, xerostomia y nauseas."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si tienes cualquier duda, ¡consúltanos!",
+          "href": "/contacto/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2022-08-28T09:17:41+00:00",
+  "cover": "/media/b71c4f71c345be844d0b63bb18a7f8b8c9f1ff0bf2cc360697687d86014118f7.webp"
+}

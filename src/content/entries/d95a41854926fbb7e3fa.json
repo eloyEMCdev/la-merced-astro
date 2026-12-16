@@ -1,0 +1,105 @@
+{
+  "route": "salud-dental/dia-mundia-sin-coche",
+  "title": "Día Mundia Sin Coche - Clínica la Merced",
+  "seoTitle": "Día Mundia Sin Coche - Clínica la Merced",
+  "description": "El 22 de septiembre se celebra el Día Mundial Sin Coche y pretende promover una conciencia ecológica en los ciudadanos del mundo, contribuyendo al cuidado de",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¡Día Mundial Del Sin Coche!"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "El 22 de septiembre se celebra el Día Mundial Sin Coche",
+          "bold": true
+        },
+        {
+          "text": " y pretende promover una conciencia ecológica en los ciudadanos del mundo, contribuyendo al cuidado de la salud de las personas y del medio ambiente."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "El uso del coche nos facilita la vida al poder trasladarnos con comodidad de un sitio a otro, pero el incremento de la cantidad de vehículos circulando en las grandes ciudades aumenta significativamente su huella de carbono, ocasionando daños irreparables a la capa de ozono."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/2a5dd643f8bd64ecd27ffada8636302ca9c0588ed9ea1114ebfdef6fa845989c.webp",
+      "alt": "",
+      "width": 1024,
+      "height": 1024,
+      "caption": "LA MERCED clínica dental"
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Desde La Merced clínica dental te invitamos a tomar conciencia del verdadero uso que se le debe dar a este medio de transporte."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Generalmente las personas suelen desplazarse cómodamente en su coche aún en distancias cortas, aumentando el tráfico, el caos y la contaminación del aire."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Cómo llegar a \"La Merced clínica dental\" en transporte público?"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "image",
+      "src": "/media/c1a2baac31a9b80fe9ba637413aae2b44fcc0342547e104d5191f0033d4c5401.webp",
+      "alt": "",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si tienes cualquier duda, ¡consúltanos!",
+          "href": "/contacto/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2022-08-28T09:47:09+00:00",
+  "cover": "/media/75d2233f10f17f361575e3480f1968daa765032cd600d1de3d4fc2b2a05bde6c.webp"
+}

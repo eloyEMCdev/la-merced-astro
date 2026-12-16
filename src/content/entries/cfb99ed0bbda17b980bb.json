@@ -1,0 +1,186 @@
+{
+  "route": "salud-dental/que-es-la-anodoncia",
+  "title": "¿Qué es la anodoncia? - Clínica la Merced",
+  "seoTitle": "¿Qué es la anodoncia? - Clínica la Merced",
+  "description": "La anodoncia es una condición dental en la que una persona no tiene alguno o ninguno de los dientes permanentes. Se estima que afecta a menos del 1% de la",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Qué es la anodoncia?"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "La anodoncia es una condición dental en la que una persona no tiene alguno o ninguno de los dientes permanentes. Se estima que afecta a menos del 1% de la población y puede ser parcial o completa."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/4ee3cd41dc0172b74ca3f35a2b1428317a277697d5d67cb76b5bdfcf31ca53d7.webp",
+      "alt": "",
+      "width": 819,
+      "height": 1024,
+      "caption": "LA MERCED clínica dental"
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "La anodoncia parcial es más común que la anodoncia completa, y se presenta con mayor frecuencia en los dientes anteriores superiores. P"
+        },
+        {
+          "text": "uede ser hereditaria y estar asociada con algunas enfermedades genéticas, como el síndrome de hipohidrosis-displasia dental o el síndrome de ectodermalismo. También puede ser adquirida, como consecuencia de traumatismos dentales, enfermedades sistémicas o tratamientos de radioterapia."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Aunque la anodoncia es una condición poco común, puede tener un impacto significativo en la salud bucodental y la calidad de vida de las personas que la padecen. Es importante que las personas que sospechen que pueden tener anodoncia consulten en La Merced Clínica Dental para recibir un diagnóstico preciso y un tratamiento adecuado."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "El tratamiento de la anodoncia depende de cada caso en particular y puede incluir la colocación de implantes dentales, prótesis removibles o fijas, ortodoncia, entre otros. Es importante que las personas que padecen anodoncia consulten con un especialista en odontología para determinar el tratamiento más adecuado para su caso y así mejorar su calidad de vida."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si tienes cualquier duda, ¡consúltanos!",
+          "href": "/contacto/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nuestro equipo"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Somos un"
+        },
+        {
+          "text": " equipo",
+          "bold": true
+        },
+        {
+          "text": " con una "
+        },
+        {
+          "text": "dilatada experiencia",
+          "bold": true
+        },
+        {
+          "text": " profesional en las últimas tendencias y técnicas odontológicas. Un patrón continuo de ocupación y devoción a la profesión. Un compromiso de por vida para brindar el tratamiento dental más avanzado y efectivo permite a nuestros pacientes confiar en nuestro profesionalismo y experiencia en un ambiente cómodo y familiar."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "DRA. MAR TORRELLA",
+          "bold": true
+        },
+        {
+          "text": " – Especialista en ortodoncia."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "DRA. MARTINA TRIDUO",
+          "bold": true
+        },
+        {
+          "text": " – Especialista en odontopediatría."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "DRA. LAURA GARCÍA",
+          "bold": true
+        },
+        {
+          "text": " – Especialista en estética dental y diseño de la sonrisa."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "INMA MARTÍNEZ",
+          "bold": true
+        },
+        {
+          "text": " – Higienista bucodental."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "LOLA RAMÓN",
+          "bold": true
+        },
+        {
+          "text": " – Directora de administración."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/398e19d14e7eea954ff0392287d9f8f8ea08174ccad608142b0a41e7f71406e8.webp",
+      "alt": "",
+      "width": 819,
+      "height": 1024
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2023-04-10T08:33:48+00:00",
+  "cover": "/media/a16b6e7afcc17827fa9310b89c523e8bce558ea33f9fdcf82e55d00df9cb9bfe.webp"
+}

@@ -1,0 +1,113 @@
+{
+  "route": "salud-dental/cada-cuanto-tengo-que-hacerme-una-limpieza-bucal",
+  "title": "¿Cada cuánto tengo que hacerme una limpieza bucal? - Clínica la Merced",
+  "seoTitle": "¿Cada cuánto tengo que hacerme una limpieza bucal? - Clínica la Merced",
+  "description": "Se recomienda realizar una limpieza bucal profesional en un período de entre 6 meses a 1 año, y en los siguientes casos...",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Cada cuánto tengo que hacerme una limpieza bucal?"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Se recomienda realizar una limpieza bucal profesional en un "
+        },
+        {
+          "text": "período de entre "
+        },
+        {
+          "text": "6 meses a 1 año",
+          "bold": true
+        },
+        {
+          "text": ",",
+          "bold": true
+        },
+        {
+          "text": " y en los siguientes casos…"
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "images": [
+        {
+          "type": "image",
+          "src": "/media/2eda52c2d7e5f1380baea7f850629ed29bf3b1132b1a52418124a76837a667c4.webp",
+          "alt": "Limpieza bucal"
+        },
+        {
+          "type": "image",
+          "src": "/media/fd424042dd86a0436e246ea2522f46e81c611e99a5135a004b33653648f904c8.webp",
+          "alt": "Limpieza bucal1"
+        },
+        {
+          "type": "image",
+          "src": "/media/5f73f94abbbb781753f1d477e1b38d0a5f14dce280b0e851d24ed590f550d669.webp",
+          "alt": "Limpieza bucal2"
+        },
+        {
+          "type": "image",
+          "src": "/media/d1d0fc5eabae9002b92f15031c36b1229b4c11c1aeb42282869a258e4e6ffe54.webp",
+          "alt": "Limpieza bucal3"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Si tienes sarro: El sarro altera la estética de la sonrisa, ya que genera un aspecto amarillento y favorece el desarrollo de infecciones en las encías, enfermedades bucales…"
+          }
+        ],
+        [
+          {
+            "text": "Si tienes las encías inflamadas: La inflamación, el enrojecimiento y el sangrado de las encías son síntomas habituales de las enfermedades periodontales."
+          }
+        ],
+        [
+          {
+            "text": "Si tienes manchas dentales: La aparición de manchas en la superficie dental es muy antiestética. Si el origen de las manchas es el consumo de alimentos como el café, hablamos de manchas superficiales y se eliminan facilmente."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si tienes cualquier duda, ¡consúltanos!",
+          "href": "/contacto/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2022-11-01T10:34:50+00:00",
+  "cover": "/media/7614475804cb6bdb8911b499bec8f941365d7d7c7fb80f75ecaec45aa2682100.webp"
+}
