@@ -1,0 +1,124 @@
+{
+  "route": "salud-dental/nueva-imagen-de-la-merced-clinica-dental",
+  "title": "Nueva imagen de La Merced clínica dental - Clínica la Merced",
+  "seoTitle": "Nueva imagen de La Merced clínica dental - Clínica la Merced",
+  "description": "Si tienes cualquier duda, ¡consúltanos!",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nueva imagen de La Merced clínica dental"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Pensando en ti…"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "gallery",
+      "images": [
+        {
+          "type": "image",
+          "src": "/media/e7860de44fedc8b8ae346b75307121b39efc14b9b3384395201ed95d26a59072.webp",
+          "alt": "Nueva imagen1"
+        },
+        {
+          "type": "image",
+          "src": "/media/eba7e8a4695d0b949187e26e83b5d0af8e570d77d0a86990336a17029ad0efd3.webp",
+          "alt": "Nueva imagen2"
+        },
+        {
+          "type": "image",
+          "src": "/media/18b7b6223bffcac022a62bf253e41045ab5112449dbcdb4ae77f0167752a023b.webp",
+          "alt": "Nueva imagen3"
+        },
+        {
+          "type": "image",
+          "src": "/media/eeb892f298d6901f75d538f950b92fc130773b473cada4fb8efb9f47105d0415.webp",
+          "alt": "Nueva imagen4"
+        },
+        {
+          "type": "image",
+          "src": "/media/050a8863f8a660bd8cba7c2eb0da47eaf7d5e1900220a3b5a39c06027f029589.webp",
+          "alt": "Nueva imagen6"
+        },
+        {
+          "type": "image",
+          "src": "/media/b30466922cd857057f212b2bade8d1aa1b85908da7dec0072d442ff506fa3094.webp",
+          "alt": "Nueva imagen7"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Siempre pensando en mejoras para hacer más agradable vuestra visita."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "En nuestra sala infantil hemos instalado 𝐮𝐧𝐚 𝐦𝐞𝐬𝐚 𝐭á𝐜𝐭𝐢𝐥 𝐝𝐞 𝐣𝐮𝐞𝐠𝐨𝐬, en la que pueden participar hasta cuatro usuarios simultáneos, con juegos didácticos y divertidos para diferentes edades."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Una solución interactiva que nos ha permitido crear una estancia agradable y unas esperas más divertidas, haciendo que las visitas sean un momento relajado, alegre y entretenido."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "¿Te gusta?"
+        }
+      ]
+    },
+    {
+      "type": "divider"
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si tienes cualquier duda, ¡consúltanos!",
+          "href": "/contacto/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2022-08-18T11:28:55+00:00",
+  "cover": "/media/aaeb2c993a36b0490261cbf276855ad4bf29682be405514149b868d008ff3108.webp"
+}

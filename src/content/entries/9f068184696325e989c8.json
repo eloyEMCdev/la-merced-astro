@@ -1,0 +1,166 @@
+{
+  "route": "salud-dental/boca-sana-toda-la-vida",
+  "title": "Boca sana toda la vida - Clínica la Merced",
+  "seoTitle": "Boca sana toda la vida - Clínica la Merced",
+  "description": "Mantener una buena salud oral es crucial para el bienestar general a lo largo de la vida. Dado que permite actividades cruciales como hablar, sonreír,",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Boca sana toda la vida"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Mantener una buena salud oral es crucial para el bienestar general a lo largo de la vida. Dado que permite actividades cruciales como hablar, sonreír, socializar y comer, una boca saludable y funcional es crucial en todas las etapas de la vida. Los dientes contribuyen a la forma única de la cara,"
+        },
+        {
+          "text": " veinte dientes temporales (de leche) constituyen la dentición promedio, seguidos por treinta y dos dientes permanentes. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Los dientes permanentes y primarios deben gozar de buena salud para que una persona sea saludable y feliz durante toda su vida."
+        },
+        {
+          "text": "",
+          "break": true
+        },
+        {
+          "text": "Debido al hecho de que permite actividades necesarias como hablar, sonreír, socializar y comer, una dentición saludable y funcional es importante en todas las etapas de la vida. Los dientes contribuyen a la forma distintiva de la cara. Veinte dientes primarios (de leche), que serán reemplazados por treinta y dos dientes permanentes, conforman la dentición promedio. "
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/f1da7b72a1acee49e232f5d2bb32ed25fbf04d94e74f1aee3ba7e3d4c220eafe.webp",
+      "alt": "",
+      "width": 819,
+      "height": 1024,
+      "caption": "LA MERCED clínica dental"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Cuando el bebé tiene entre seis y diez meses, comienza la erupción dental y los incisivos inferiores suelen salir primero. "
+          },
+          {
+            "text": "La limpieza debe empezar con la erupción del primer diente. Los biberones con bebidas azucaradas o jugos de frutas pueden causar caries temprana, por lo que es mejor que beba agua.",
+            "bold": true
+          }
+        ],
+        [
+          {
+            "text": "Toda la dentición temporal está terminada cuando el niño tiene "
+          },
+          {
+            "text": "dos años y",
+            "bold": true
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "medio. ",
+            "bold": true
+          },
+          {
+            "text": "Para los reemplazos permanentes de dientes primarios que están creciendo en el hueso subyacente, se debe dejar espacio para ellos. La pérdida prematura del diente de leche provocada por una caries o un trauma frecuentemente resulta en una pérdida de espacio para los dientes permanentes y puede causar una variedad de problemas. Los dientes primarios con caries también corren el riesgo de desarrollar caries en los dientes permanentes erupcionados. "
+          },
+          {
+            "text": "Los niños pueden iniciar su cepillado supervisado dos veces al día con una pequeña cantidad de pasta fluorada (del tamaño de guisante). Las revisiones con el dentista deben empezar cuando cumpla el primer año.",
+            "bold": true
+          }
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Los incisivos permanentes inferiores y los primeros molares permanentes erupcionan alrededor de los "
+          },
+          {
+            "text": "seis años",
+            "bold": true
+          },
+          {
+            "text": ". Entre los "
+          },
+          {
+            "text": "seis y los doce años,",
+            "bold": true
+          },
+          {
+            "text": " existe un período de transición (conocido como dentición mixta) donde la dentición temporal da paso a la dentición permanente. "
+          },
+          {
+            "text": "A los doce años la mayoría de los dientes permanentes ha erupcionado. Deben empezar a usar protectores bucales para los deportes de riesgo.",
+            "bold": true
+          }
+        ],
+        [
+          {
+            "text": "Los treinta y dos dientes permanentes deberían haber brotado a la edad de "
+          },
+          {
+            "text": "veintiún años. Los terceros molares (muelas del juicio son los últimos en erupcionar).",
+            "bold": true
+          },
+          {
+            "text": " Muchos factores ambientales que pueden derivar en patologías o pérdidas dentales están expuestos a los dientes y tejidos bucales a lo largo de su vida. Las patologías orales más prevalentes son la caries periodontal y dental, a pesar de que son en gran parte prevenibles. Mantener una dentición funcional a lo largo de la vida de una persona es posible con la combinación adecuada de cuidados profesionales y personales, un estilo de vida saludable y evitando riesgos como el consumo excesivo de azúcar o tabaco."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Una correcta higiene oral y unos buenos hábitos saludables, junto a la revisiones periódicas, ayudan a evitar la caries y la enfermedad periodontal. Las embarazadas requieren cuidados específicos. La boca seca, resultado de una disminución en la producción de saliva puede incrementar el riesgo de sufrir enfermedades. Las revisiones periódicas con el dentista pueden ayudar a mantener una boca sana y una buena calidad de vida."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si tienes cualquier duda, ¡consúltanos!",
+          "href": "/contacto/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2023-04-05T09:01:33+00:00",
+  "cover": "/media/b0683d2394a850a791590860f7a60610b549ae1fa4be075d2ddbba23e5e1a16d.webp"
+}

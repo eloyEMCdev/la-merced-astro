@@ -1,0 +1,227 @@
+{
+  "route": "bruxismo-2",
+  "title": "Bruxismo",
+  "seoTitle": "Bruxismo Valencia Valencia - Clínica la Merced",
+  "description": "El bruxismo es un hábito parafuncional muy habitual que se basa en el roce excesivo de los dientes no relacionado con masticación. La gran mayoría de las",
+  "kind": "service",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "El bruxismo es un hábito parafuncional "
+        },
+        {
+          "text": "muy habitual",
+          "bold": true
+        },
+        {
+          "text": " que se basa en el roce excesivo de los dientes no relacionado con masticación. La gran mayoría de las personas que lo padecen carecen de tratamiento. En "
+        },
+        {
+          "text": "La Merced Clínica Dental",
+          "bold": true
+        },
+        {
+          "text": " ofrecemos un completo tratamiento del bruxismo."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "El tratamiento del bruxismo pasa por hacer un buen diagnóstico, evaluar si el paciente tiene síntomas o no y/o signos clínicos como consecuencia del hábito de “rechinar los dientes”."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "El siguiente paso es la colocación de una "
+        },
+        {
+          "text": "férula de descarga",
+          "bold": true
+        },
+        {
+          "text": " nocturna y, a partir de ahí, según evolución valorar otras medidas a mayores como puedan ser fisioterapia específica, férula diurna, o -en los casos más avanzados- rehabilitaciones orales completas y/o cirugía de ATM."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/7a21930104ab7d49e530bfc75726012e49cce8f8f783f6dbea58fb3e4f549803.webp",
+      "alt": "",
+      "width": 532,
+      "height": 299
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Mejoramos tu Sonrisa"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "¿Desea obtener una consulta o un chequeo para identificar el tipo de tratamiento dental que necesita? Simplemente llámenos o envíe el formulario aquí."
+        }
+      ]
+    },
+    {
+      "type": "divider"
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": " "
+        },
+        {
+          "text": " +34 96 352 66 60 "
+        },
+        {
+          "text": " "
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": " "
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "info@lamercedclinica.com",
+          "href": "mailto:info@lamercedclinica.com"
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": " "
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": " "
+        },
+        {
+          "text": " +34 625 44 23 36 "
+        },
+        {
+          "text": " "
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": " "
+        },
+        {
+          "text": " Pide tu cita ",
+          "href": "tel:+34625442336"
+        },
+        {
+          "text": " "
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": " +34 625 44 23 36 - 963 52 66 60 "
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": " "
+        },
+        {
+          "text": " Plaça de la Mercè, 4, pta 2 46001 Valencia "
+        },
+        {
+          "text": " "
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": " "
+        },
+        {
+          "text": " De lunes a viernes: "
+        },
+        {
+          "text": " "
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": " 09.30 – 13:30 16:00 – 20:00 "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": " "
+        },
+        {
+          "text": " ",
+          "href": "/contacto/"
+        },
+        {
+          "text": " ",
+          "href": "/contacto/"
+        },
+        {
+          "text": "Solicita tu cita",
+          "href": "/contacto/"
+        },
+        {
+          "text": " ",
+          "href": "/contacto/"
+        },
+        {
+          "text": " ",
+          "href": "/contacto/"
+        },
+        {
+          "text": " "
+        }
+      ]
+    }
+  ],
+  "cover": "/media/7a21930104ab7d49e530bfc75726012e49cce8f8f783f6dbea58fb3e4f549803.webp"
+}

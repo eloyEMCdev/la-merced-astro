@@ -1,0 +1,273 @@
+{
+  "route": "salud-dental/dia-europeo-de-la-depresion",
+  "title": "Día Europeo De La Depresión - Clínica la Merced",
+  "seoTitle": "Día Europeo De La Depresión - Clínica la Merced",
+  "description": "El primer domingo de octubre se celebra el \"Día Europeo de la Depresión\". Según la OMS la depresión es la principal causa de discapacidad en todo el mundo.",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Día Europeo De La Depresión"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "El primer domingo de octubre se celebra el «Día Europeo de la Depresión». Según la OMS la depresión es la principal causa de discapacidad en todo el mundo."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/719d0c4e696063be846a40d02978429b12d4d446b9f17a2a1992c7353cf860fa.webp",
+      "alt": "",
+      "width": 1024,
+      "height": 1024,
+      "caption": "LA MERCED clínica dental"
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Principales síntomas de la depresión."
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Más allá de parecer tristes y cabizbajos, la depresión posee una amplia variedad de síntomas y como todo en la vida, cada persona la manifiesta de forma diferente. Pero entre los síntomas más comunes tenemos:"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Malestar general."
+          }
+        ],
+        [
+          {
+            "text": "Dolores indeterminados en el cuerpo."
+          }
+        ],
+        [
+          {
+            "text": "Falta de energía."
+          }
+        ],
+        [
+          {
+            "text": "Apatía."
+          }
+        ],
+        [
+          {
+            "text": "Tristeza."
+          }
+        ],
+        [
+          {
+            "text": "Ostracismo (No querer salir de casa o incluso de la cama)"
+          }
+        ],
+        [
+          {
+            "text": "Irritabilidad."
+          }
+        ],
+        [
+          {
+            "text": "Poca concentración."
+          }
+        ],
+        [
+          {
+            "text": "Abatimiento."
+          }
+        ],
+        [
+          {
+            "text": "Poco apetito."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Qué efectos tiene la depresión en nuestros dientes y boca?"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Según el Consejo Dental Español, el 61% de las personas con depresión "
+        },
+        {
+          "text": "refieren dolor de muelas",
+          "bold": true
+        },
+        {
+          "text": " y el 50% cree tener "
+        },
+        {
+          "text": "mala salud bucodental.",
+          "bold": true
+        },
+        {
+          "text": "",
+          "break": true
+        },
+        {
+          "text": "",
+          "break": true
+        },
+        {
+          "text": "La pandemia de Covid-19 ha aumentado drásticamente la incidencia de depresión, una enfermedad que aumenta la probabilidad de desarrollar enfermedades orales. Así que según el Consejo General de Odontología de España:"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "El 61% de las personas con depresión tienen "
+          },
+          {
+            "text": "dolor de muelas ",
+            "bold": true
+          },
+          {
+            "text": "y el 50% cree tener mala salud bucal."
+          }
+        ],
+        [
+          {
+            "text": "La depresión aumenta los niveles de cortisol en la sangre y "
+          },
+          {
+            "text": "aumenta el riesgo de enfermedad periodontal. ",
+            "bold": true
+          }
+        ],
+        [
+          {
+            "text": "La depresión puede causar "
+          },
+          {
+            "text": "trastornos de la articulación mandibular con dolor y limitación del movimiento.",
+            "bold": true
+          }
+        ],
+        [
+          {
+            "text": "También tiene un componente inflamatorio que se ve exacerbado por otras enfermedades como la "
+          },
+          {
+            "text": "enfermedad periodontal.",
+            "bold": true
+          },
+          {
+            "text": " "
+          }
+        ],
+        [
+          {
+            "text": "Los efectos secundarios de "
+          },
+          {
+            "text": "los antidepresivos pueden aumentar el riesgo de caries y enfermedad periodontal. ",
+            "bold": true
+          },
+          {
+            "text": "Esto se debe a que muchos de estos medicamentos pueden causar una disminución de la salivación e incluso sequedad en la boca como efecto secundario, los cuales se consideran riesgosos para desarrollar enfermedades orales."
+          }
+        ],
+        [
+          {
+            "text": "Las personas con depresión tienen un alto riesgo de tener "
+          },
+          {
+            "text": "malos hábitos (tabaco, alcohol, drogas, etc.),",
+            "bold": true
+          },
+          {
+            "text": " todos ellos perjudiciales para la salud bucodental."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Higiene oral y visita al dentista"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Debido a su condición, los pacientes a veces descuidan la higiene general, especialmente el cuidado bucal. En algunos casos, los pacientes se saltan los exámenes dentales y terminan en un ciclo de negligencia bucal debido a una nutrición deficiente. Además, la mayoría de los antidepresivos provocan una disminución de la secreción de saliva, lo que perjudica el control de una adecuada salud bucal”, afirma el Dr. Oscar Castro Reino, presidente del Consejo General de Odontología."
+        },
+        {
+          "text": "",
+          "break": true
+        },
+        {
+          "text": "",
+          "break": true
+        },
+        {
+          "text": "Por todo ello, el presidente de la entidad universitaria insiste en que es importante acudir al odontólogo, “porque la enfermedad puede aumentar los problemas de la cavidad bucal y la necesidad de un tratamiento diferente”, dijo. También es importante cepillarse los dientes correctamente utilizando pasta dental con flúor al menos dos veces al día para evitar la acumulación de placa y la caries y el daño periodontal. Además, se recomienda evitar los productos precocinados o envasados, así como el alto consumo de bebidas carbonatadas, ya que suelen provocar que estos pacientes se vuelvan sedentarios, provocando caries y obesidad."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si tienes cualquier duda, ¡consúltanos!",
+          "href": "/contacto/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2022-10-01T17:30:39+00:00",
+  "cover": "/media/e04584ff318655d374b6878225a2ccb8cd37516ed5f38df260de9241317120c3.webp"
+}

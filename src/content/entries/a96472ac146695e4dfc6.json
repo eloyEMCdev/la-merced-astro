@@ -1,0 +1,96 @@
+{
+  "route": "salud-dental/la-hipersensibilidad-dental-en-verano",
+  "title": "La hipersensibilidad dental en verano - Clínica la Merced",
+  "seoTitle": "La hipersensibilidad dental en verano - Clínica la Merced",
+  "description": "Es esa sensación molesta y dolorosa que tenemos cuando tomamos determinados alimentos o bebidas. Ahora en verano aumentamos la toma de de alimentos fríos lo",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "La hipersensibilidad dental en verano"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "image",
+      "src": "/media/c7d2c4d33e0a2aab8e557f9ac101602de796070663d22fd0def188c05df7cb89.webp",
+      "alt": "",
+      "width": 1024,
+      "height": 1024,
+      "caption": "LA MERCED clínica dental"
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Es esa sensación molesta y dolorosa que tenemos cuando tomamos determinados alimentos o bebidas. Ahora en verano aumentamos la toma de de alimentos fríos"
+        },
+        {
+          "text": "🧊"
+        },
+        {
+          "text": " lo que puede aumentar nuestra sensibilidad dentaria. "
+        },
+        {
+          "text": "🍧"
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "🥛"
+        },
+        {
+          "text": "🥤"
+        },
+        {
+          "text": "",
+          "break": true
+        },
+        {
+          "text": "",
+          "break": true
+        },
+        {
+          "text": "Para disminuir la sensibilidad dental hay que utilizar una pasta"
+        },
+        {
+          "text": "🪥"
+        },
+        {
+          "text": "y colutorio específicos que nos ayuden con estas molestias."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si tienes cualquier duda, ¡consúltanos!",
+          "href": "/contacto/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2022-08-18T11:37:43+00:00",
+  "cover": "/media/ab28712401f99ca72f449811d3cb99d3825563d82ff4a48716b992773e186df3.webp"
+}

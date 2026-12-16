@@ -1,0 +1,81 @@
+{
+  "route": "salud-dental/el-azucar",
+  "title": "El azúcar. - Clínica la Merced",
+  "seoTitle": "El azúcar. - Clínica la Merced",
+  "description": " El azúcar en los dientes eleva la acidez en la boca aumentando la formación de placa y perjudicando el esmalte de los dientes y las encías.Mantén un consumo",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "El azúcar"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Bueno o malo?"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "image",
+      "src": "/media/de1bf01a9b8e253e7118ede6879c4096b9502809d64b4c48723785945e4738b8.webp",
+      "alt": "",
+      "width": 1024,
+      "height": 1024,
+      "caption": "LA MERCED clínica dental"
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "El azúcar en los dientes eleva la acidez en la boca aumentando la formación de placa y perjudicando el esmalte de los dientes y las encías."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Mantén un consumo moderado, una buena higiene y visítanos cada seis meses para evitar sorpresas."
+        }
+      ]
+    },
+    {
+      "type": "divider"
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si tienes cualquier duda, ¡consúltanos!",
+          "href": "/contacto/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2022-08-18T11:47:10+00:00",
+  "cover": "/media/56206eedae2f5eed1565e0a850b8bfb7dc066841b66b79d4a721b63cfeea0970.webp"
+}

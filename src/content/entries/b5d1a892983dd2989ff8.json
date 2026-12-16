@@ -1,0 +1,142 @@
+{
+  "route": "salud-dental/ventajas-del-fluor",
+  "title": "Ventajas del flúor - Clínica la Merced",
+  "seoTitle": "Ventajas del flúor - Clínica la Merced",
+  "description": "El flúor es un mineral que se encuentra naturalmente en el agua, el suelo, las plantas y los alimentos. Desde hace décadas, se ha demostrado que el flúor es",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Ventajas del flúor."
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "El flúor es un mineral que se encuentra naturalmente en el agua, el suelo, las plantas y los alimentos. Desde hace décadas, se ha demostrado que el flúor es beneficioso para la salud dental. De hecho, "
+        },
+        {
+          "text": "el flúor se ha utilizado en la prevención de caries",
+          "bold": true
+        },
+        {
+          "text": " dentales desde la década de 1940. A través de diversos estudios y pruebas, se ha demostrado que el f"
+        },
+        {
+          "text": "lúor puede fortalecer el esmalte dental, reducir la producción de ácido en la boca, remineralizar las áreas dañadas del diente, proteger los dientes sensibles y prevenir la pérdida dental.",
+          "bold": true
+        },
+        {
+          "text": " En esta era en la que la salud dental es tan importante, conocer las ventajas del flúor puede ayudarnos a tomar decisiones informadas y mantener nuestros dientes y encías saludables."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/cda73b5e6ea5542b5a00f5c908f4d9f7406cfd2f6fdf373c2e162a4cfa3e7e87.webp",
+      "alt": "",
+      "width": 819,
+      "height": 1024,
+      "caption": "LA MERCED clínica dental"
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "El flúor tiene varias ventajas en la prevención de caries dentales. Algunas de estas ventajas incluyen:"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        [
+          {
+            "text": "Fortalecimiento del esmalte dental:",
+            "bold": true
+          },
+          {
+            "text": " El flúor se combina con el calcio y el fósforo en la superficie del diente, lo que fortalece el esmalte dental y lo hace más resistente a la caries."
+          }
+        ],
+        [
+          {
+            "text": "Reducción del ácido en la boca:",
+            "bold": true
+          },
+          {
+            "text": " El flúor puede reducir la cantidad de ácido producido por las bacterias en la placa dental, lo que ayuda a prevenir la caries."
+          }
+        ],
+        [
+          {
+            "text": "Remineralización de las áreas dañadas:",
+            "bold": true
+          },
+          {
+            "text": " El flúor puede ayudar a remineralizar las áreas dañadas del diente antes de que se forme una caries."
+          }
+        ],
+        [
+          {
+            "text": "Protección de dientes sensibles:",
+            "bold": true
+          },
+          {
+            "text": " El flúor puede ayudar a reducir la sensibilidad dental al fortalecer el esmalte y proteger la dentina expuesta."
+          }
+        ],
+        [
+          {
+            "text": "Prevención de la pérdida dental:",
+            "bold": true
+          },
+          {
+            "text": " El flúor puede prevenir la pérdida dental causada por la caries, lo que puede ahorrar tiempo y dinero a largo plazo en tratamientos dentales costosos."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Es importante recordar que el uso excesivo de flúor puede causar fluorosis dental, que es una decoloración del esmalte dental. Por lo tanto, es importante seguir las recomendaciones de su dentista o médico para el uso adecuado del flúor."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si tienes cualquier duda, ¡consúltanos!",
+          "href": "/contacto/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2023-04-25T07:13:53+00:00",
+  "cover": "/media/6c31387dc7731ce554c5afc9af3195e7ea25e888b98675b2c3441a511e0c8455.webp"
+}

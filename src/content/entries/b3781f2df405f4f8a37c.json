@@ -1,0 +1,109 @@
+{
+  "route": "salud-dental/dia-internacional-del-chocolate",
+  "title": "Día Internacional Del Chocolate - Clínica la Merced",
+  "seoTitle": "Día Internacional Del Chocolate - Clínica la Merced",
+  "description": "Entre los amantes de lo dulce siempre surge la constante duda sobre esta dulce tentación: ¿𝐄𝐬 𝐬𝐚𝐧𝐨 𝐞𝐥 𝐜𝐡𝐨𝐜𝐨𝐥𝐚𝐭𝐞 𝐧𝐞𝐠𝐫𝐨?  ",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Día Internacional Del Chocolate"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Entre los amantes de lo dulce siempre surge la constante duda sobre esta dulce tentación: ¿𝐄𝐬 𝐬𝐚𝐧𝐨 𝐞𝐥 𝐜𝐡𝐨𝐜𝐨𝐥𝐚𝐭𝐞 𝐧𝐞𝐠𝐫𝐨?"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/ee5270264f91e75e797769ffc08989c82132f3ab5089c1e9745b4909b4a4bd05.webp",
+      "alt": "",
+      "width": 1024,
+      "height": 1024,
+      "caption": "LA MERCED clínica dental"
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "¡𝐏𝐨𝐫 𝐬𝐮𝐩𝐮𝐞𝐬𝐭𝐨! "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Es un superalimento rico en antioxidantes que mejora nuestro humor, reduce el riesgo de infarto y ayuda a prevenir ciertos tipos de cáncer."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "El chocolate negro destaca por ser una de las mejores opciones para cuidar nuestros dientes y encías, esto es debido a que se compone de 300 compuestos orgánicos que generan reacciones metabólicas en el organismo."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Entre los compuestos químicos más beneficiosos del chocolate negro encontramos el polifenol, que ayuda a frenar el crecimiento excesivo de las bacterias y otros microrganismos de la cavidad oral."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Entre sus componentes destaca la teobromina, un polvo amargo que puede ayudar a fortalecer el esmalte dental. Su función es similar a la del flúor."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Hay que tener 𝐦𝐨𝐝𝐞𝐫𝐚𝐜𝐢ó𝐧 𝐜𝐨𝐧 𝐥𝐚 𝐜𝐚𝐧𝐭𝐢𝐝𝐚𝐝 𝐪𝐮𝐞 𝐬𝐞 𝐜𝐨𝐧𝐬𝐮𝐦𝐞 y si se 𝐩𝐚𝐝𝐞𝐜𝐞 𝐞𝐧𝐟𝐞𝐫𝐦𝐞𝐝𝐚𝐝𝐞𝐬 𝐜𝐨𝐦𝐨 𝐥𝐚 𝐝𝐢𝐚𝐛𝐞𝐭𝐞𝐬 𝐨 𝐡𝐢𝐩𝐞𝐫𝐠𝐥𝐮𝐜𝐞𝐦𝐢𝐚. Y 𝐦𝐚𝐧𝐭𝐞𝐧𝐞𝐫 𝐮𝐧𝐚 𝐡𝐢𝐠𝐢𝐞𝐧𝐞 𝐨𝐫𝐚𝐥 𝐚𝐝𝐞𝐜𝐮𝐚𝐝𝐚, 𝐜𝐞𝐩𝐢𝐥𝐥𝐚𝐫 𝐥𝐨𝐬 𝐝𝐢𝐞𝐧𝐭𝐞𝐬 𝐭𝐫𝐞𝐬 𝐯𝐞𝐜𝐞𝐬 al día y utilizar 𝐡𝐢𝐥𝐨 𝐝𝐞𝐧𝐭𝐚𝐥 a diario."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si tienes cualquier duda, ¡consúltanos!",
+          "href": "/contacto/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2022-08-28T09:37:22+00:00",
+  "cover": "/media/f0e3449e8b551caade9861e633b8e9dc9d283ea5c8dcab126911a5a060206acb.webp"
+}

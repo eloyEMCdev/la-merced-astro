@@ -1,0 +1,888 @@
+{
+  "route": "nuestraclinica",
+  "title": "Clínica Dental Familiar en Valencia Centro | Experiencia y Confianza desde hace Más de 20 Años",
+  "seoTitle": "▷ Clínica Dental Familiar Valencia Centro | 20 Años de Confianza",
+  "description": "¿Buscas una clínica dental familiar en Valencia centro? Conoce a la Dra. Mar Torrella y su equipo. Odontología avanzada, estética y niños en Plaça de la Mercè.",
+  "kind": "page",
+  "blocks": [
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nuestro equipo"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Somos un equipo con amplia experiencia profesional en las últimas tendencias y tecnologías en la odontología. Una muestra continua de vocación y entrega a la profesión."
+        },
+        {
+          "text": "",
+          "break": true
+        },
+        {
+          "text": "Toda una vida dedicada a los tratamientos dentales más modernos y efectivos que da como resultado que nuestros pacientes confíen en nuestra profesionalidad y experiencia en un ambiente cómodo y familiar."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/2584628111e296a5d28d6c0ec64991529374b6ddc1ca8c2bd58c02150e881a5e.webp",
+      "alt": "Mar Torrella Girbes",
+      "width": 715,
+      "height": 1024
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "DRA. MAR TORRELLA"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Especialista en Ortodoncia "
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Formación Avanzada en Oclusión, Disfunción Craneomandibular, Dolor Orofacial y Medicina Oral del Sueño"
+          }
+        ],
+        [
+          {
+            "text": "Postgrado en Ortodoncia The Charles H. Tweed International Foundation for Orthodontic research"
+          }
+        ],
+        [
+          {
+            "text": "Certificación en Invisalign"
+          }
+        ],
+        [
+          {
+            "text": "Certificación en Spark"
+          }
+        ],
+        [
+          {
+            "text": "Certificación en OrthoApnea"
+          }
+        ],
+        [
+          {
+            "text": "Certificación en Terapia Miofuncional (sistema Myobrace)"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "DRA. MARTINA TRIDUO"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Especialista en Odontopediatría"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Máster Odontopediatría Integral"
+          }
+        ],
+        [
+          {
+            "text": "Doctora en Odontología por la Universidad de Salamanca"
+          }
+        ],
+        [
+          {
+            "text": "Profesora en la Universidad Católica de Murcia"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/8c88cef91a4ae5ba5f9b3bba848ad3b145ed293668ab9f523d4db4e565cdd3f3.webp",
+      "alt": "",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "type": "image",
+      "src": "/media/a3660f5e500e9839edee70f3c5403f66362cf3449013405c9e30be5ca2213cde.webp",
+      "alt": "",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "DRA. LAURA GARCÍA RUANO"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Especialista en Estética dental y diseño de la sonrisa."
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Licenciada en odontología."
+          }
+        ],
+        [
+          {
+            "text": "Especialista en Estética dental y diseño de la sonrisa con las carillas de última generación Lumineers Firstfit."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "LOLA RAMÓN"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Directora Administración"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/d24fc47c03eb16b29e1b97883b0ffb4173dfcee85d40ae7eab10e64246a8f538.webp",
+      "alt": "",
+      "width": 684,
+      "height": 1024
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": " "
+        },
+        {
+          "text": " Pide tu cita ",
+          "href": "tel:+34625442336"
+        },
+        {
+          "text": " "
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": " +34 625 44 23 36 - 963 52 66 60 "
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": " "
+        },
+        {
+          "text": " Plaça de la Mercè, 4 pta 2 46001 Valencia "
+        },
+        {
+          "text": " "
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": " "
+        },
+        {
+          "text": " De lunes a viernes: "
+        },
+        {
+          "text": " "
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": " 09.30 – 13:30 16:00 – 20:00 "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": " "
+        },
+        {
+          "text": " ",
+          "href": "/contacto/"
+        },
+        {
+          "text": " ",
+          "href": "/contacto/"
+        },
+        {
+          "text": "Solicita tu cita",
+          "href": "/contacto/"
+        },
+        {
+          "text": " ",
+          "href": "/contacto/"
+        },
+        {
+          "text": " ",
+          "href": "/contacto/"
+        },
+        {
+          "text": " "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": " "
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "Clínica Dental Familiar en Valencia Centro | Experiencia y Confianza desde hace Más de 20 Años"
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": " "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Elegir una "
+        },
+        {
+          "text": "clínica dental familiar en Valencia centro",
+          "bold": true
+        },
+        {
+          "text": " no es solo una cuestión de proximidad, sino de encontrar un equipo humano que entienda las necesidades de salud bucodental de cada miembro de tu hogar a lo largo de los años. En La Merced Clínica Dental, comprendemos que la salud de tu sonrisa está intrínsecamente ligada a tu bienestar general y a la confianza que depositas en tus doctores."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Ubicados en el corazón histórico, junto a la emblemática Plaza de la Merced, hemos consolidado una propuesta asistencial donde la calidad técnica se une a un trato humano excepcional. Nuestra misión es ofrecerte un entorno seguro, cómodo y dotado de la última tecnología odontológica, sin perder la esencia personalizada que nos ha caracterizado por más de dos décadas. Si buscas una atención odontológica de confianza en el centro de Valencia, te invitamos a descubrir un espacio diseñado por y para pacientes que valoran la excelencia y la cercanía."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Historia y Trayectoria de La Merced Clínica Dental"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Nuestra andadura comenzó con el firme propósito de humanizar la odontología en la capital del Turia. Con una "
+        },
+        {
+          "text": "trayectoria dental familiar en Valencia",
+          "bold": true
+        },
+        {
+          "text": " que supera los 20 años, hemos sido testigos de la evolución de las técnicas y materiales, pero nuestro núcleo de valores ha permanecido inalterable. No somos una franquicia con equipos rotativos; somos un equipo estable que conoce la historia clínica y personal de quienes nos visitan."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Esa continuidad es la que permite que pacientes que vinieron de niños, hoy traigan a sus propios hijos. Esta solidez generacional nos posiciona como una clínica dental acreditada en Valencia, donde el compromiso no termina al finalizar el tratamiento, sino que perdura a través del seguimiento y la prevención. Nuestra evolución ha ido de la mano del crecimiento de la propia ciudad, adaptándonos a los nuevos tiempos sin olvidar las raíces que nos permitieron ganarnos la confianza de cientos de familias valencianas."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "La Merced Clínica Dental destaca como referente de "
+        },
+        {
+          "text": "trayectoria dental familiar en Valencia",
+          "bold": true
+        },
+        {
+          "text": ", ofreciendo estabilidad y continuidad en los tratamientos durante más de dos décadas. Frente a centros impersonales, nuestro equipo estable garantiza un conocimiento profundo del historial de cada paciente, combinando la experiencia acumulada con una actualización constante en las técnicas odontológicas más avanzadas del sector."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Equipo Profesional Odontológico en Valencia: Especialistas a su Servicio"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "La excelencia de una clínica reside en la calidad de sus profesionales. Contamos con un "
+        },
+        {
+          "text": "equipo profesional odontológico en Valencia",
+          "bold": true
+        },
+        {
+          "text": " liderado por figuras de renombre en sus respectivas áreas. La dirección clínica recae en la "
+        },
+        {
+          "text": "Dra. Mar Torrella",
+          "bold": true
+        },
+        {
+          "text": ", especialista en Ortodoncia con una formación de postgrado en The Charles H. Tweed International Foundation for Orthodontic Research. Su experiencia se complementa con certificaciones en sistemas de vanguardia como Invisalign, Spark y OrthoApnea, así como una formación avanzada en medicina oral del sueño y dolor orofacial."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Para el cuidado de los más pequeños, la "
+        },
+        {
+          "text": "Dra. Martina Triduo",
+          "bold": true
+        },
+        {
+          "text": ", especialista en Odontopediatría y Doctora en Odontología, aporta la sensibilidad y el conocimiento necesarios para que la visita al dentista sea una experiencia positiva desde la infancia. Por su parte, la "
+        },
+        {
+          "text": "Dra. Laura García Ruano",
+          "bold": true
+        },
+        {
+          "text": " se encarga de la estética dental y el diseño de la sonrisa, empleando técnicas punteras como las carillas Lumineers Firstfit. Este equipo multidisciplinar, respaldado por la gestión impecable de "
+        },
+        {
+          "text": "Lola Ramón",
+          "bold": true
+        },
+        {
+          "text": " en la administración, asegura que cada paciente reciba un plan de tratamiento coordinado y basado en evidencia científica."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "El "
+        },
+        {
+          "text": "equipo profesional odontológico en Valencia",
+          "bold": true
+        },
+        {
+          "text": " de La Merced Clínica Dental está compuesto por especialistas altamente cualificados como la Dra. Mar Torrella y la Dra. Martina Triduo. Cada profesional cuenta con certificaciones específicas en ortodoncia invisible y odontopediatría avanzada, asegurando un enfoque multidisciplinar que cubre desde la prevención infantil hasta la rehabilitación estética y funcional del adulto con las máximas garantías."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Valores Familiares y Atención Personalizada"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Lo que realmente nos distingue es nuestra filosofía de "
+        },
+        {
+          "text": "atención cercana en odontología en Valencia",
+          "bold": true
+        },
+        {
+          "text": ". Creemos que cada paciente es único y, por tanto, merece un trato que se aleje de los protocolos estandarizados. En nuestra clínica, el tiempo no se mide en minutos de sillón, sino en la calidad de la escucha y la claridad de las explicaciones. Entendemos las dudas y miedos que pueden surgir ante un tratamiento dental, y nos esforzamos por crear un ambiente cálido donde te sientas escuchado y comprendido."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Nuestros valores familiares impregnan cada proceso. Desde la recepción hasta el área clínica, buscamos que la "
+        },
+        {
+          "text": "odontología de confianza en el centro de Valencia",
+          "bold": true
+        },
+        {
+          "text": " sea una realidad tangible. Esto implica transparencia absoluta en los diagnósticos y honestidad en las opciones de tratamiento. No recomendamos procedimientos innecesarios; buscamos la solución más conservadora y eficaz para mantener la integridad de tu salud bucodental a largo plazo."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "El valor diferencial de La Merced reside en su "
+        },
+        {
+          "text": "atención cercana en odontología en Valencia",
+          "bold": true
+        },
+        {
+          "text": ", priorizando el bienestar emocional del paciente junto a su salud física. Aplicamos una ética profesional basada en la transparencia y la personalización, donde cada plan de tratamiento se adapta a las circunstancias reales de la persona, fomentando una relación de confianza duradera que es fundamental para el éxito clínico."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Certificaciones y Tecnología Avanzada en el Centro de Valencia"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Para ofrecer los mejores resultados, es imprescindible contar con las "
+        },
+        {
+          "text": "certificaciones en odontología en Valencia",
+          "bold": true
+        },
+        {
+          "text": " que avalen la competencia del equipo. Nuestras doctoras participan activamente en programas de formación continua y poseen acreditaciones en las técnicas más demandadas, como la ortodoncia invisible (Invisalign y Spark) y la terapia miofuncional (sistema Myobrace). Estas certificaciones aseguran que los tratamientos se realicen siguiendo los estándares de calidad internacionales."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Además, nuestro centro está equipado con "
+        },
+        {
+          "text": "odontología avanzada en el centro histórico",
+          "bold": true
+        },
+        {
+          "text": ". Disponemos de tecnología digital que mejora la precisión del diagnóstico y reduce las molestias para el paciente. Desde escáneres intraorales que eliminan la necesidad de moldes incómodos hasta sistemas de planificación 3D para cirugías e implantes, la innovación tecnológica está al servicio de tu comodidad. Esta apuesta por la vanguardia nos permite realizar tratamientos más rápidos, exactos y satisfactorios."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Contar con "
+        },
+        {
+          "text": "certificaciones en odontología en Valencia",
+          "bold": true
+        },
+        {
+          "text": " y una infraestructura tecnológica de última generación posiciona a La Merced como un centro de referencia técnica. La combinación de sistemas digitales de diagnóstico y especialistas acreditados en ortodoncia y estética dental garantiza resultados precisos, minimizando los tiempos de tratamiento y maximizando la comodidad y seguridad de todos nuestros pacientes."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Odontología Avanzada en el Centro Histórico: Un Espacio para Todos"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "La ubicación de nuestra "
+        },
+        {
+          "text": "clínica dental familiar en Valencia centro",
+          "bold": true
+        },
+        {
+          "text": " no es casual. Estar situados en la Plaça de la Mercè nos permite ser un punto de encuentro accesible para los residentes del centro histórico y de toda la ciudad. Nuestras instalaciones han sido diseñadas para ofrecer un refugio de tranquilidad en medio del bullicio urbano. Contamos con gabinetes amplios, luminosos y ergonómicos que cumplen con los más estrictos protocolos de bioseguridad."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Entendemos que la accesibilidad también implica facilitar la gestión de las citas y la información. Por ello, disponemos de horarios flexibles y una comunicación directa. Nuestra clínica es un espacio inclusivo donde atendemos desde urgencias dentales hasta limpiezas preventivas, siempre bajo la premisa de que una boca sana es la mejor carta de presentación. La cercanía geográfica se une así a una accesibilidad humana integral, facilitando que el cuidado dental se integre cómodamente en tu rutina diaria."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "La Merced ofrece un servicio de "
+        },
+        {
+          "text": "odontología avanzada en el centro histórico",
+          "bold": true
+        },
+        {
+          "text": " de Valencia, fusionando una ubicación privilegiada con instalaciones de alto nivel clínico. Nuestra clínica está diseñada para ser un entorno seguro y accesible, donde la tecnología digital y los protocolos de esterilización rigurosos se unen para proporcionar una asistencia odontológica integral para familias y profesionales que habitan o trabajan en el centro."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "La Merced Kids: Espacio Infantil y Odontopediatría en Valencia"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Sabemos que la primera visita al dentista marca la relación de los niños con su salud bucodental de por vida. Por ello, hemos creado un "
+        },
+        {
+          "text": "espacio infantil en nuestra clínica dental en Valencia",
+          "bold": true
+        },
+        {
+          "text": " dedicado exclusivamente a los más pequeños. Aquí, la odontopediatría no solo consiste en tratar caries o corregir la posición de los dientes, sino en educar y generar un vínculo de confianza con el niño."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "La Dra. Martina Triduo, con su amplia experiencia docente y clínica, utiliza técnicas de manejo de conducta que transforman el miedo en curiosidad. Contamos con protocolos específicos para la prevención, como el sellado de fisuras y la aplicación de flúor, además de supervisar el desarrollo óseo para intervenir de forma temprana si es necesario. En La Merced, creemos que una infancia sin caries es el primer paso para un adulto con una sonrisa sana."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "La atención al paciente infantil es una prioridad en La Merced, contando con un "
+        },
+        {
+          "text": "espacio infantil en nuestra clínica dental en Valencia",
+          "bold": true
+        },
+        {
+          "text": " y especialistas en odontopediatría. Nuestro enfoque se centra en la prevención y la educación temprana a través de experiencias positivas, asegurando que los niños desarrollen hábitos saludables en un entorno lúdico, seguro y adaptado totalmente a sus necesidades emocionales y clínicas."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Compromiso con la Salud Bucodental de Valencia"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Más allá de los tratamientos, nuestra clínica mantiene un firme compromiso con la divulgación de hábitos saludables en la comunidad valenciana. La "
+        },
+        {
+          "text": "atención cercana en odontología en Valencia",
+          "bold": true
+        },
+        {
+          "text": " que practicamos nos lleva a participar en actividades de formación y a estar en constante contacto con las últimas investigaciones del sector. Consideramos que nuestra labor también es pedagógica: un paciente informado es un paciente con mayor capacidad para cuidar de sí mismo."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Al elegirnos, no solo contratas un servicio dental; te integras en una comunidad que valora la salud preventiva. Nos enorgullece ver cómo nuestros pacientes recomiendan nuestra "
+        },
+        {
+          "text": "clínica dental familiar en Valencia centro",
+          "bold": true
+        },
+        {
+          "text": " basándose en su experiencia real de éxito y bienestar. Tu satisfacción y la salud de tu sonrisa son los motores que nos impulsan a seguir mejorando día tras día, manteniendo el listón de la odontología valenciana en lo más alto."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "El compromiso de La Merced con la "
+        },
+        {
+          "text": "odontología de confianza en el centro de Valencia",
+          "bold": true
+        },
+        {
+          "text": " va más allá de la clínica, fomentando una cultura de salud preventiva y educación dental continua. Nuestra meta es proporcionar una asistencia ética y de alta calidad que mejore la vida de los valencianos, consolidando nuestra reputación como un centro donde la excelencia clínica y la cercanía familiar se encuentran en perfecto equilibrio."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Preguntas Frecuentes sobre nuestra Clínica Dental en Valencia Centro"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Por qué confiar en una clínica dental familiar en Valencia centro?"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "La confianza en una clínica familiar radica en la continuidad del equipo. A diferencia de centros con alta rotación, en La Merced te atenderán siempre los mismos especialistas que conocen tu historial personal, garantizando un seguimiento real y un trato humano que prioriza tu bienestar sobre objetivos comerciales."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Quién compone el equipo de La Merced?"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Nuestro equipo está liderado por la Dra. Mar Torrella (Ortodoncia), la Dra. Martina Triduo (Odontopediatría) y la Dra. Laura García Ruano (Estética Dental). Contamos además con el apoyo administrativo de Lola Ramón para asegurar una gestión de citas ágil y personalizada."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Qué experiencia y certificaciones tienen los profesionales?"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Contamos con más de 20 años de trayectoria. Nuestras doctoras poseen certificaciones en Invisalign, Spark, OrthoApnea y carillas Lumineers Firstfit, además de formación de postgrado en instituciones de prestigio internacional y títulos de doctorado en odontología."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Cuál es el valor diferencial frente a cadenas dentales?"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Nuestro diferencial es la personalización absoluta. No aplicamos planes de tratamiento genéricos. Escuchamos tus necesidades, explicamos cada opción con transparencia y nos hacemos responsables del éxito de cada procedimiento a largo plazo, sin sorpresas ni costes ocultos."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Atendéis a familias y niños?"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Sí, somos especialistas en odontología familiar. Disponemos de un área dedicada a la odontopediatría y protocolos específicos para niños y bebés, facilitando que toda la familia pueda cuidar su salud dental en un mismo lugar de confianza."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Cómo garantizáis la seguridad y confianza en los tratamientos?"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Cumplimos rigurosamente con todos los protocolos de esterilización y bioseguridad. Además, utilizamos tecnología de diagnóstico digital avanzada para asegurar la precisión y transparencia en cada diagnóstico antes de comenzar cualquier tratamiento."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Qué tipo de equipamiento y tecnología usáis?"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Disponemos de escáner intraoral 3D, radiografía digital de baja radiación y software de planificación de diseño de sonrisa. Estas herramientas nos permiten realizar diagnósticos más rápidos y precisos, mejorando la comodidad del paciente durante las pruebas."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Qué trayectoria profesional tiene la Dra. Mar Torrella?"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "La Dra. Mar Torrella cuenta con más de dos décadas de experiencia. Es especialista en ortodoncia, experta en medicina oral del sueño y dolor orofacial, y está certificada en las técnicas de ortodoncia invisible más avanzadas del mercado actual."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Cómo puedo concertar cita o pedir información?"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Puedes contactar con nosotros por teléfono en el 963 52 66 60 o vía WhatsApp en el 625 44 23 36. También puedes visitarnos presencialmente en Plaça de la Mercè, 4, pta 2, en pleno centro de Valencia."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Conoce de primera mano a nuestro equipo, agenda una visita sin compromiso y descubre cómo cuidar tu salud dental con confianza y apoyo cercano en pleno centro histórico de Valencia. Estamos en Plaça de la Mercè, 4, listos para ayudarte a conseguir la sonrisa que mereces.",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "cover": "/media/2584628111e296a5d28d6c0ec64991529374b6ddc1ca8c2bd58c02150e881a5e.webp"
+}

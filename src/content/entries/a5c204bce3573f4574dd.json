@@ -1,0 +1,166 @@
+{
+  "route": "salud-dental/boxing-day",
+  "title": "¿Qué es la apnea del sueño?",
+  "seoTitle": "Boxing Day! - Clínica la Merced",
+  "description": "El conocido como Boxing Day o Día de las Cajas se celebra el 26 de diciembre.",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Boxing Day!"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "El conocido como Boxing Day o Día de las Cajas se celebra el 26 de diciembre."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "La celebración del Boxing Day en el Reino Unido y otras naciones que pertenecieron al Imperio Británico es considerada como un segundo día de navidad. Igualmente está señalado en el calendario como un día festivo."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/abcf8ffacc5303842572ae6b60a74526e8386806c0987a533b638b66dcfb9875.webp",
+      "alt": "OrthoApnea Noa, Boxing day!",
+      "width": 819,
+      "height": 1024,
+      "caption": "LA MERCED clínica dental"
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Únete a la celebración del Boxing Day"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Nosotras vamos a hacer un "
+        },
+        {
+          "text": "«Unboxing»",
+          "bold": true
+        },
+        {
+          "text": " de "
+        },
+        {
+          "text": "OrthoApnea NOA",
+          "bold": true
+        },
+        {
+          "text": " que tenemos para nuestra paciente. Un dispositivo de avance mandibular más avanzado del mercado. Desarrollado completamente en un entorno digital y personalizado según la biomecánica mandibular del paciente, lo que incrementa su eficacia y comodidad."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Una solución clínicamente probada para tratar la "
+        },
+        {
+          "text": "apnea obstructiva del sueño",
+          "bold": true
+        },
+        {
+          "text": " (AOS) y el ronquido, compuesta por dos férulas individuales que mantienen la mandíbula en una posición de avance controlada para facilitar la respiración durante el sueño."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/5c879d8aebd29fbcba675e007fa9773525b7a3e79f10b65c8aa6833c915798c4.webp",
+      "alt": "",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "La apnea del sueño es un trastorno común en el que la respiración se detiene o se vuelve muy superficial durante el sueño."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Algunas personas experimentan apneas recurrentes de duración variable además de los ronquidos. Los que duran más de 10 segundos son de mayor importancia médica. En ocasiones pueden llegar a los 60 o 120 segundos. Estas pausas se intercalan entre los ronquidos característicos de la apnea."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "La apnea ocurre debido al colapso completo o casi completo de la faringe",
+          "bold": true
+        },
+        {
+          "text": " (esto es lo que llamamos hipopnea). La apnea es un "
+        },
+        {
+          "text": "cese temporal de la respiración.",
+          "bold": true
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Aquí te contamos más cosas de la Apnea del sueño "
+        },
+        {
+          "text": "OrthoApnea Noa",
+          "bold": true,
+          "href": "/apnea-del-sueno/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si tienes cualquier duda ponte en contacto con nosotras."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2022-12-19T08:39:00+00:00",
+  "cover": "/media/16a6e2107b78d522dbeab3af81a4a934d1fceceb0f02669393da01ddd34f3b29.webp"
+}

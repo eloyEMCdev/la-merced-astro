@@ -1,0 +1,93 @@
+{
+  "route": "salud-dental/hay-una-edad-maxima-para-colocar-implantes",
+  "title": "¿Hay una edad máxima para colocar implantes? - Clínica la Merced",
+  "seoTitle": "¿Hay una edad máxima para colocar implantes? - Clínica la Merced",
+  "description": "No hay una edad máxima establecida para colocar implantes dentales. La decisión de colocar implantes dentales se basa más en la salud dental y general, en",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Hay una edad máxima para colocar implantes?"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "No hay una edad máxima establecida para colocar implantes dentales. La decisión de colocar implantes dentales se basa más en la salud dental y general, en lugar de su edad cronológica."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/56dc7bf7b9e83de8002cff2539372b4a1d4a198041413c85fbae39e0a9e35fe2.webp",
+      "alt": "",
+      "width": 819,
+      "height": 1024,
+      "caption": "LA MERCED clínica dental"
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Sin embargo, hay algunas consideraciones importantes que deben tenerse en cuenta al evaluar a un paciente mayor para la colocación de implantes dentales. "
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "El paciente debe tener una buena salud general, y sus condiciones médicas existentes deben estar bajo control. "
+          }
+        ],
+        [
+          {
+            "text": "El paciente debe tener suficiente densidad ósea en la mandíbula para soportar el implante, ya que la pérdida de densidad ósea es común en pacientes mayores."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "En algunos casos, la colocación de implantes dentales puede requerir procedimientos adicionales, como injertos óseos o levantamiento de seno, para aumentar la densidad ósea en la mandíbula. Estos procedimientos pueden ser más complicados en pacientes mayores y pueden aumentar el tiempo de recuperación."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si tienes cualquier duda, ¡consúltanos!",
+          "href": "/contacto/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2023-02-28T07:46:55+00:00",
+  "cover": "/media/64186e6fc9384835af69e7c20fab0f280309c3292b9776d363c3df3b55878562.webp"
+}

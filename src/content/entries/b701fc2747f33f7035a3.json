@@ -1,0 +1,119 @@
+{
+  "route": "salud-dental/por-que-te-aconsejamos-recuperar-el-hueco-de-un-diente",
+  "title": "Por qué te aconsejamos recuperar el hueco de un diente. - Clínica la Merced",
+  "seoTitle": "Por qué te aconsejamos recuperar el hueco de un diente. - Clínica la Merced",
+  "description": "Son muchos los pacientes con problemas de 𝐬𝐚𝐥𝐮𝐝 𝐛𝐮𝐜𝐚𝐥 que llegan a nuestra consulta dental en Valencia por no haber repuesto, a tiempo, sus dientes naturales",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Recupera tus dientes y tu felicidad."
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Son muchos los pacientes con problemas de 𝐬𝐚𝐥𝐮𝐝 𝐛𝐮𝐜𝐚𝐥 que llegan a nuestra consulta dental en Valencia por no haber repuesto, a tiempo, sus dientes naturales perdidos."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "La pérdida de un diente o muela es un problema más grave de lo que piensas, sin tener en cuenta la parte estética. Al no reponer un diente, la función que cumple en la boca se pierde, por lo que las piezas adyacentes empezarán a moverse hacia el hueco para suplir su función y esto puede provocar sobrecargas o desgastes en el resto de tu boca."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/a18f0bc39248807c58a81192ada5249b1fbf66987ce326fc8d677ae01b81d942.webp",
+      "alt": "",
+      "width": 1024,
+      "height": 1024,
+      "caption": "LA MERCED clínica dental"
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Debido a estos movimientos aumenta el riesgo de sufrir caries y además puede verse debilitado el hueso que sujetaba ese diente por falta de uso."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Más allá de la cuestión estética que implica la pérdida de piezas dentales, es muy importante valorar cómo un 𝐢𝐦𝐩𝐥𝐚𝐧𝐭𝐞 𝐝𝐞𝐧𝐭𝐚𝐥 puede mejorar la calidad de vida del paciente. Con una estrategia de implantación adecuada, evitarás futuros desplazamientos o roturas de tus piezas sanas y 𝐝𝐢𝐬𝐞ñ𝐚𝐫 𝐭𝐮 𝐬𝐨𝐧𝐫𝐢𝐬𝐚."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Los implantes dentales son un tratamiento con 𝐮𝐧 𝐩𝐨𝐫𝐜𝐞𝐧𝐭𝐚𝐣𝐞 𝐝𝐞 é𝐱𝐢𝐭𝐨 𝐝𝐞 𝐚𝐥𝐫𝐞𝐝𝐞𝐝𝐨𝐫 𝐝𝐞𝐥 𝟗𝟖%, también se trata de una intervención con cierto grado de complejidad, la cual debe ser correctamente preparada. Por lo tanto, en gran medida su éxito depende de la 𝐟𝐚𝐬𝐞 𝐝𝐞 𝐩𝐥𝐚𝐧𝐢𝐟𝐢𝐜𝐚𝐜𝐢ó𝐧:"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Realizar un diagnóstico personalizado."
+          }
+        ],
+        [
+          {
+            "text": "Informar al paciente."
+          }
+        ],
+        [
+          {
+            "text": "Resolver dudas."
+          }
+        ],
+        [
+          {
+            "text": "Planificar la intervención."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si tienes cualquier duda, ¡consúltanos!",
+          "href": "/contacto/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2022-08-28T09:44:53+00:00",
+  "cover": "/media/c836c3b7e2d99b0916dab8c9a47269971a828e75560093e4cf7465db1b6427a5.webp"
+}
