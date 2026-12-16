@@ -1,0 +1,4162 @@
+{
+  "route": "politica-de-cookies-ue-2",
+  "title": "Política de cookies (UE) - Clínica la Merced",
+  "seoTitle": "Política de cookies (UE) - Clínica la Merced",
+  "description": "",
+  "kind": "legal",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Esta política de cookies fue actualizada por última vez el 2 de mayo de 2024 y se aplica a los ciudadanos y residentes legales permanentes del Espacio Económico Europeo y Suiza.",
+          "italic": true
+        },
+        {
+          "text": "",
+          "break": true
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "1. Introducción"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Nuestra web, "
+        },
+        {
+          "text": "https://lamercedclinica.com",
+          "href": "/"
+        },
+        {
+          "text": " (en adelante: «la web») utiliza cookies y otras tecnologías relacionadas (para mayor comodidad, todas las tecnologías se denominan «cookies»). Las cookies también son colocadas por terceros a los que hemos contratado. En el siguiente documento te informamos sobre el uso de cookies en nuestra web."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "2. ¿Qué son las cookies?"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Una cookie es un pequeño archivo que se envía junto con las páginas de esta web y que tu navegador almacena en el disco duro de su ordenador u otro dispositivo. La información almacenada puede ser devuelta a nuestros servidores o a los servidores de terceros apropiados durante una visita posterior."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "3. ¿Qué son los scripts?"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Un script es un fragmento de código de programa que se utiliza para hacer que nuestra web funcione correctamente y de forma interactiva. Este código se ejecuta en nuestro servidor o en tu dispositivo."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "4. ¿Qué es una baliza web?"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Una baliza web (o una etiqueta de píxel) es una pequeña e invisible pieza de texto o imagen en una web que se utiliza para monitorear el tráfico en una web. Para ello, se almacenan varios datos sobre usted mediante estas balizas web."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "5. Cookies"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "5.1 Cookies técnicas o funcionales"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Algunas cookies aseguran que ciertas partes de la web funcionen correctamente y que tus preferencias de usuario sigan recordándose. Al colocar cookies funcionales, te facilitamos la visita a nuestra web. De esta manera, no necesitas introducir repetidamente la misma información cuando visitas nuestra web y, por ejemplo, los artículos permanecen en tu cesta de la compra hasta que hayas pagado. Podemos colocar estas cookies sin tu consentimiento."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "5.2 Cookies de estadísticas"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Utilizamos cookies estadísticas para optimizar la experiencia de la web para nuestros usuarios. Con estas cookies estadísticas obtenemos información sobre el uso de nuestra web. Te pedimos tu permiso para colocar cookies de estadísticas."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "5.3 Cookies de marketing/seguimiento"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Las cookies de marketing/seguimiento son cookies, o cualquier otra forma de almacenamiento local, usadas para crear perfiles de usuario para mostrar publicidad o para hacer el seguimiento del usuario en esta web o en varias webs con fines de marketing similares."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "5.4 Redes sociales"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "En nuestra web hemos incluido contenido de Facebook, LinkedIn, WhatsApp, Instagram y Pinterest para promover páginas web (p.ej.: «Me gusta», «Pinear») o compartir (p.ej.: «tuitear») en redes sociales como Facebook, LinkedIn, WhatsApp, Instagram y Pinterest. Este contenido está incrustado con código derivado de Facebook, LinkedIn, WhatsApp, Instagram y Pinterest y guarda cookies. Este contenido podría procesar cierta información para anuncios personalizados."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Por favor lea la política de privacidad de estas redes sociales (que puede cambiar frecuentemente) para saber que hacen con sus datos (personales) que procesan usando estas cookies. Los datos que reciben son anonimizados lo máximo posible. Facebook, LinkedIn, WhatsApp, Instagram y Pinterest están ubicados en los Estados Unidos."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "6. Cookies usadas"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Google Maps"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Marketing"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Uso"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Usamos Google Maps para mostrar mapas. "
+        },
+        {
+          "text": "Leer más acerca de Google Maps",
+          "href": "https://cookiedatabase.org/service/google-maps/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Compartir datos"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Para más información, por favor, lee la "
+        },
+        {
+          "text": "política de privacidad de Google Maps",
+          "href": "https://policies.google.com/privacy"
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Marketing"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Google Maps API",
+          "href": "https://cookiedatabase.org/cookie/google-maps/google-maps-api/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "nada"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Solicitar la dirección IP del usuario"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Facebook"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Marketing, Funcional"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Uso"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Usamos Facebook para mostrar publicaciones sociales recientes y/o botones sociales para compartir en redes sociales. "
+        },
+        {
+          "text": "Leer más acerca de Facebook",
+          "href": "https://cookiedatabase.org/service/facebook/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Compartir datos"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Para más información, por favor, lee la "
+        },
+        {
+          "text": "política de privacidad de Facebook",
+          "href": "https://www.facebook.com/policy/cookies"
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Marketing"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "_fbc",
+          "href": "https://cookiedatabase.org/cookie/facebook/_fbc/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "2 años"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Almacenar la última visita"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "fbm*",
+          "href": "https://cookiedatabase.org/cookie/facebook/fbm_/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "1 año"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Guardar detalles de la cuenta"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "xs",
+          "href": "https://cookiedatabase.org/cookie/facebook/xs/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "3 meses"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Almacena una ID de sesión única"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "fr",
+          "href": "https://cookiedatabase.org/cookie/facebook/fr/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "3 meses"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Habilitar la publicación de anuncios o retargeting"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "act",
+          "href": "https://cookiedatabase.org/cookie/facebook/act/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "90 días"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Mantener los usuarios logeados"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "_fbp",
+          "href": "https://cookiedatabase.org/cookie/facebook/_fbp/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "3 meses"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Almacenar y realizar un seguimiento de las visitas a través de múltiples sitios web"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "datr",
+          "href": "https://cookiedatabase.org/cookie/facebook/datr/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "2 años"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Proporcionar prevención de fraude"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "c_user",
+          "href": "https://cookiedatabase.org/cookie/facebook/c_user/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "30 días"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Almacenar un ID de usuario único"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "sb",
+          "href": "https://cookiedatabase.org/cookie/facebook/sb/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "2 años"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Guardar detalles del navegador"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "*_fbm_",
+          "href": "https://cookiedatabase.org/cookie/facebook/_fbm_/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "1 año"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Guardar detalles de la cuenta"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Funcional"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "wd",
+          "href": "https://cookiedatabase.org/cookie/facebook/wd/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "1 semana"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Determinar la resolución de pantalla"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "csm",
+          "href": "https://cookiedatabase.org/cookie/facebook/csm/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "90 días"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Proporcionar prevención de fraude"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "actppresence",
+          "href": "https://cookiedatabase.org/cookie/facebook/actppresence/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "sesión"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Almacenar y rastrear si la pestaña del navegador está activa"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "WhatsApp"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Funcional"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Uso"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Usamos WhatsApp para soporte por chat. "
+        },
+        {
+          "text": "Leer más acerca de WhatsApp",
+          "href": "https://cookiedatabase.org/service/whatsapp/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Compartir datos"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Para más información, por favor, lee la "
+        },
+        {
+          "text": "política de privacidad de WhatsApp",
+          "href": "https://www.whatsapp.com/legal/"
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Funcional"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "wa_lang_pref",
+          "href": "https://cookiedatabase.org/cookie/whatsapp/wa_lang_pref/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "6 días"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Guardar configuraciones de lenguaje"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "wa_ul",
+          "href": "https://cookiedatabase.org/cookie/whatsapp/wa_ul/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "sesión"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Provide access"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "LinkedIn"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Funcional, Marketing, Estadísticas, Preferencias"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Uso"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Usamos LinkedIn para mostrar publicaciones sociales recientes y/o botones sociales para compartir en redes sociales. "
+        },
+        {
+          "text": "Leer más acerca de LinkedIn",
+          "href": "https://cookiedatabase.org/service/linkedin/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Compartir datos"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Para más información, por favor, lee la "
+        },
+        {
+          "text": "política de privacidad de LinkedIn",
+          "href": "https://www.linkedin.com/legal/privacy-policy"
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Funcional"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "sdsc",
+          "href": "https://cookiedatabase.org/cookie/linkedin/auto-draft-20/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "sesión"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Cargar la funcionalidad de equilibrio de carga"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "li_gc",
+          "href": "https://cookiedatabase.org/cookie/linkedin/auto-draft-16/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "6 meses"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Guardar preferencias de consentimiento de cookies"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "BizographicsOptOut",
+          "href": "https://cookiedatabase.org/cookie/linkedin/bizographicsoptout/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "10 años"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Guardar preferencias de privacidad"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Marketing"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "lms_ads",
+          "href": "https://cookiedatabase.org/cookie/linkedin/auto-draft-19/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "30 días"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Almacenar y realizar un seguimiento de las visitas a través de múltiples sitios web"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "_guid",
+          "href": "https://cookiedatabase.org/cookie/linkedin/_guid/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "90 días"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Almacenar y rastrear la identidad de un visitante"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "li-oatml",
+          "href": "https://cookiedatabase.org/cookie/linkedin/li-oatml/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "1 mes"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Habilitar la publicación de anuncios o retargeting"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "li_sugr",
+          "href": "https://cookiedatabase.org/cookie/linkedin/li_sugr/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "90 días"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Almacenar y rastrear la identidad de un visitante"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "UserMatchHistory",
+          "href": "https://cookiedatabase.org/cookie/linkedin/usermatchhistory/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "30 días"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Habilitar la publicación de anuncios o retargeting"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Estadísticas"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "lms_analytics",
+          "href": "https://cookiedatabase.org/cookie/linkedin/auto-draft-18/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "30 días"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Almacenar y rastrear la identidad de un visitante"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "AnalyticsSyncHistory",
+          "href": "https://cookiedatabase.org/cookie/linkedin/analyticssynchistory/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "30 días"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Almacenar y realizar un seguimiento de las visitas a través de múltiples sitios web"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Preferencias"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "li_alerts",
+          "href": "https://cookiedatabase.org/cookie/linkedin/li_alerts/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "1 año"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Guardar si un mensaje ha sido mostrado"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "bcookie",
+          "href": "https://cookiedatabase.org/cookie/linkedin/bcookie-2/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "1 año"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Guardar detalles del navegador"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "lidc",
+          "href": "https://cookiedatabase.org/cookie/linkedin/lidc/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "1 día"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Cargar la funcionalidad de equilibrio de carga"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "bscookie",
+          "href": "https://cookiedatabase.org/cookie/linkedin/bscookie/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "1 año"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Mantener los usuarios logeados"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "WordPress"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Funcional"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Uso"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Usamos WordPress para desarrollo de sitios web. "
+        },
+        {
+          "text": "Leer más acerca de WordPress",
+          "href": "https://cookiedatabase.org/service/wordpress/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Compartir datos"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Estos datos no se comparten con terceros."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Funcional"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "wordpress_test_cookie",
+          "href": "https://cookiedatabase.org/cookie/wordpress/wordpress_test_cookie/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "session"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Read if cookies can be placed"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "wp-settings-*",
+          "href": "https://cookiedatabase.org/cookie/wordpress/wp-settings/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "persistent"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Store user preferences"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "wp-settings-time-*",
+          "href": "https://cookiedatabase.org/cookie/wordpress/wp-settings-time/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "1 year"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Store user preferences"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "wordpress_logged_in_*",
+          "href": "https://cookiedatabase.org/cookie/wordpress/wordpress_logged_in_/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "persistent"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Store logged in users"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "wpEmojiSettingsSupports",
+          "href": "https://cookiedatabase.org/cookie/wordpress/wpemojisettingssupports/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "session"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Store browser details"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "wp_lang",
+          "href": "https://cookiedatabase.org/cookie/wordpress/wp_lang/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "session"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Store language settings"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Join.chat"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Funcional"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Uso"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Usamos Join.chat para soporte por chat. "
+        },
+        {
+          "text": "Leer más acerca de Join.chat",
+          "href": "https://cookiedatabase.org/service/join-chat/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Compartir datos"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Estos datos no se comparten con terceros."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Funcional"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "joinchat_views",
+          "href": "https://cookiedatabase.org/cookie/join-chat/joinchat_views/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "persistente"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Contar y rastrear páginas vistas"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Elementor"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Estadísticas (anónimas)"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Uso"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Usamos Elementor para creación de contenido. "
+        },
+        {
+          "text": "Leer más acerca de Elementor",
+          "href": "https://cookiedatabase.org/service/elementor/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Compartir datos"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Estos datos no se comparten con terceros."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Estadísticas (anónimas)"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "elementor",
+          "href": "https://cookiedatabase.org/cookie/elementor/elementor/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "persistente"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Guardar acciones hechas por usuarios en el sitio web"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Stripe"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Funcional"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Uso"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Usamos Stripe para procesamiento de pagos. "
+        },
+        {
+          "text": "Leer más acerca de Stripe",
+          "href": "https://cookiedatabase.org/service/stripe/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Compartir datos"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Para más información, por favor, lee la "
+        },
+        {
+          "text": "política de privacidad de Stripe",
+          "href": "https://stripe.com/privacy/"
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Funcional"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "__stripe_mid",
+          "href": "https://cookiedatabase.org/cookie/stripe/__stripe_mid/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "1 año"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Proporcionar prevención de fraude"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Complianz"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Funcional"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Uso"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Usamos Complianz para gestión del consentimiento de cookies. "
+        },
+        {
+          "text": "Leer más acerca de Complianz",
+          "href": "https://cookiedatabase.org/service/complianz/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Compartir datos"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Estos datos no se comparten con terceros. Para más información, por favor, lee la "
+        },
+        {
+          "text": "política de privacidad de Complianz",
+          "href": "https://complianz.io/legal/privacy-statement/"
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Funcional"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "cmplz_banner-status",
+          "href": "https://cookiedatabase.org/cookie/complianz/cmplz_banner-status/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "365 días"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Store if the cookie banner has been dismissed"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "cmplz_policy_id",
+          "href": "https://cookiedatabase.org/cookie/complianz/cmplz_policy_id/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "365 días"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Store accepted cookie policy ID"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "cmplz_marketing",
+          "href": "https://cookiedatabase.org/cookie/complianz/cmplz_marketing/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "365 días"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Store cookie consent preferences"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "cmplz_statistics",
+          "href": "https://cookiedatabase.org/cookie/complianz/cmplz_statistics/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "365 días"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Store cookie consent preferences"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "cmplz_preferences",
+          "href": "https://cookiedatabase.org/cookie/complianz/cmplz_preferences/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "365 días"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Store cookie consent preferences"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "cmplz_functional",
+          "href": "https://cookiedatabase.org/cookie/complianz/cmplz_functional/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "365 días"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Store cookie consent preferences"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "cmplz_consented_services",
+          "href": "https://cookiedatabase.org/cookie/complianz/cmplz_consented_services/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "365 días"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Store cookie consent preferences"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "LiteSpeed"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Funcional"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Uso"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Usamos LiteSpeed para alojamiento de páginas web. "
+        },
+        {
+          "text": "Leer más acerca de LiteSpeed",
+          "href": "https://cookiedatabase.org/service/litespeed/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Compartir datos"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Estos datos no se comparten con terceros."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Funcional"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "_lscache_vary",
+          "href": "https://cookiedatabase.org/cookie/litespeed/_lscache_vary/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "2 days"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Provide the prevention of cached pages"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Google Fonts"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Propósito pendiente de investigación"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Uso"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Usamos Google Fonts para mostrar fuentes web. "
+        },
+        {
+          "text": "Leer más acerca de Google Fonts",
+          "href": "https://cookiedatabase.org/service/google-fonts/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Compartir datos"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Para más información, por favor, lee la "
+        },
+        {
+          "text": "política de privacidad de Google Fonts",
+          "href": "https://policies.google.com/privacy"
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Propósito pendiente de investigación"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Google Fonts API"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Varios"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Propósito pendiente de investigación"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Uso"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Compartir datos"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "El intercambio de datos está pendiente de investigación"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Propósito pendiente de investigación"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "joinchat_country_code"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "e_kit-elements-defaults"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "e_library"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "eael_screen"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "cmplz_cookie_data"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "365 días"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "_ga"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "__e_inc"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "_ga_V681FBE91Z"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "test"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "mp_150605b3b9f979922f2ac5a52e2dcfe9_mixpanel"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "mp_tab_id_mixpanel_150605b3b9f979922f2ac5a52e2dcfe9"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nombre"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "mp_gen_new_tab_id_mixpanel_150605b3b9f979922f2ac5a52e2dcfe9"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Caducidad"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Función"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "7. Consentimiento"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Cuando visites nuestra web por primera vez, te mostraremos una ventana emergente con una explicación sobre las cookies. Tan pronto como hagas clic en «Guardar preferencias», aceptas que usemos las categorías de cookies y plugins que has seleccionado en la ventana emergente, tal y como se describe en esta política de cookies. Puedes desactivar el uso de cookies a través de tu navegador, pero, por favor, ten en cuenta que nuestra web puede dejar de funcionar correctamente."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "7.1 Gestiona tus ajustes de consentimiento"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Has cargado la política de cookies sin compatibilidad con JavaScript. En AMP, puedes utilizar el botón de gestionar el consentimiento en la parte inferior de la página."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "8. Activación/desactivación y borrado de cookies"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Puedes utilizar tu navegador de Internet para eliminar las cookies de forma automática o manual. También puedes especificar que ciertas cookies no pueden ser colocadas. Otra opción es cambiar los ajustes de tu navegador de Internet para que recibas un mensaje cada vez que se coloca una cookie. Para obtener más información sobre estas opciones, consulta las instrucciones de la sección «Ayuda» de tu navegador."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Ten en cuenta que nuestra web puede no funcionar correctamente si todas las cookies están desactivadas. Si borras las cookies de tu navegador, se volverán a colocar después de tu consentimiento cuando vuelvas a visitar nuestras webs."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "9. Tus derechos con respecto a los datos personales"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tienes los siguientes derechos con respecto a tus datos personales:"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Tiene derecho a saber por qué se necesitan tus datos personales, qué sucederá con ellos y durante cuánto tiempo se conservarán."
+          }
+        ],
+        [
+          {
+            "text": "Derecho de acceso: tienes derecho a acceder a tus datos personales que conocemos."
+          }
+        ],
+        [
+          {
+            "text": "Derecho de rectificación: tienes derecho a completar, rectificar, borrar o bloquear tus datos personales cuando lo desees."
+          }
+        ],
+        [
+          {
+            "text": "Si nos das tu consentimiento para procesar tus datos, tienes derecho a revocar dicho consentimiento y a que se eliminen tus datos personales."
+          }
+        ],
+        [
+          {
+            "text": "Derecho de cesión de tus datos: tienes derecho a solicitar todos tus datos personales al responsable del tratamiento y a transferirlos íntegramente a otro responsable del tratamiento."
+          }
+        ],
+        [
+          {
+            "text": "Derecho de oposición: puedes oponerte al tratamiento de tus datos. Nosotros cumplimos con esto, a menos que existan motivos justificados para el procesamiento."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Para ejercer estos derechos, por favor, contacta con nosotros. Por favor, consulta los detalles de contacto en la parte inferior de esta política de cookies. Si tienes alguna queja sobre cómo gestionamos tus datos, nos gustaría que nos la hicieras saber, pero también tienes derecho a enviar una queja a la autoridad supervisora (la autoridad de protección de datos)."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "10. Datos de contacto"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Para preguntas y/o comentarios sobre nuestra política de cookies y esta declaración, por favor, contacta con nosotros usando los siguientes datos de contacto:"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "La Merced Clinica Dental SL"
+        },
+        {
+          "text": "",
+          "break": true
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "Plaça de la Mercè, 4, pta 2, 46001 València, Valencia"
+        },
+        {
+          "text": "",
+          "break": true
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "España"
+        },
+        {
+          "text": "",
+          "break": true
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "Web: "
+        },
+        {
+          "text": "https://lamercedclinica.com",
+          "href": "/"
+        },
+        {
+          "text": "",
+          "break": true
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "Correo electrónico: "
+        },
+        {
+          "text": "info@"
+        },
+        {
+          "text": "ex.com"
+        },
+        {
+          "text": "lamercedclinica.com"
+        },
+        {
+          "text": "",
+          "break": true
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "Número de teléfono: +34 96 352 66 60"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Esta política de cookies se ha sincronizado con "
+        },
+        {
+          "text": "cookiedatabase.org",
+          "href": "https://cookiedatabase.org/"
+        },
+        {
+          "text": " el 2 de mayo de 2024."
+        }
+      ]
+    }
+  ]
+}

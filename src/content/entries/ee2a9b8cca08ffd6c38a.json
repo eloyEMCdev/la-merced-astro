@@ -1,0 +1,127 @@
+{
+  "route": "salud-dental/sabes-como-disfrutar-de-una-buena-salud-bucodental-en-vacaciones",
+  "title": "¿Sabes cómo disfrutar de una buena salud bucodental en verano? - Clínica la Merced",
+  "seoTitle": "¿Sabes cómo disfrutar de una buena salud bucodental en verano? - Clínica la Merced",
+  "description": "Han llegado las vacaciones y además del merecido descanso, las vacaciones de verano suponen cambios en los hábitos alimenticios, en los horarios y en las",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Sabes cómo disfrutar de una buena salud bucodental en verano?"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Han llegado las vacaciones y además del merecido descanso, las vacaciones de verano suponen cambios en los hábitos alimenticios, en los horarios y en las rutinas de higiene bucodental, ya que pasamos muchas horas fuera de casa."
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "images": [
+        {
+          "type": "image",
+          "src": "/media/ec0fcd2b0c086c7b1214ff3dafb28c3921189b9548f1156e1301813214e757f5.webp",
+          "alt": "Higienevacaciones"
+        },
+        {
+          "type": "image",
+          "src": "/media/29580105ea08e0b6680f07de30a2b4dfc0da3900e8048c0c4fa839e454211ef1.webp",
+          "alt": "Higienevacaciones2"
+        },
+        {
+          "type": "image",
+          "src": "/media/102bf6d700f28344dd4737d9393337d6daac54692f7b1944c9be684280c3f1d5.webp",
+          "alt": "Higienevacaciones3"
+        },
+        {
+          "type": "image",
+          "src": "/media/44e1556accbb17c58ace6184ed8f9d975f35c40844f4ca17d698e79cd8dae5b2.webp",
+          "alt": "Higienevacaciones4"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Aquí te damos algunos consejos para cuidar tu salud dental en verano:"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Sigue alimentándote de forma saludable en verano. El verano trae consigo muchas frutas y verduras que están llenas de agua: melón, tomate, sandia… Hidrátate y no dejes que tu boca se quede seca, es una de las causas de halitosis…"
+          }
+        ],
+        [
+          {
+            "text": "Evita las bebidas carbonatadas que contengan mucho azúcar porque perjudican el esmalte dental y mantén una dieta equilibrada."
+          }
+        ],
+        [
+          {
+            "text": "Ahora tenemos más tiempo para practicar deporte y estar al aire libre. Si practicas algún deporte de contacto usa protector bucal para evitar traumatismos y fracturas dentales."
+          }
+        ],
+        [
+          {
+            "text": "En la maleta lleva los cuatro básicos: Cepillo, pasta, enjuague bucal e hilo dental. Es aconsejable llevar: un tarrito pequeño con tapa por si tienes algún accidente, el protector dental para practicar deportes de contacto, las férulas nocturnas de descarga para el bruxismo, no te olvides de los retenedores de tu ortodoncia…"
+          }
+        ],
+        [
+          {
+            "text": "Cuidado con el cloro. Si vas a pasar mucho tiempo a remojo en una piscina, debes saber que el cloro altera el pH de la boca y favorece su desmineralizacion."
+          }
+        ],
+        [
+          {
+            "text": "Sabemos que tenemos que proteger la piel de los nocivos rayos ultravioleta, ¿has pensado en tus labios? Usa un fotoprotector adecuado."
+          }
+        ],
+        [
+          {
+            "text": "No dejes de acudir a La Merced clínica dental para cuidar tu salud bucodental en verano."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si tienes dudas ¡consúltanos!",
+          "href": "/contacto/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2022-08-18T11:09:49+00:00",
+  "cover": "/media/4479ff1887810e370e908f9bcd81fb34676ee4ae209f0418d274fcb186ef0df8.webp"
+}

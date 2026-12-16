@@ -1,0 +1,109 @@
+{
+  "route": "salud-dental/la-salud-de-mi-cuerpo-empieza-por-la-boca",
+  "title": "La salud de mi cuerpo empieza por la boca - Clínica la Merced",
+  "seoTitle": "La salud de mi cuerpo empieza por la boca - Clínica la Merced",
+  "description": "Tu salud bucal es más importante de lo que crees. ",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "La salud de tu cuerpo empieza por la boca"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud bucal es más importante de lo que crees. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Al igual que otras áreas del cuerpo, la boca está llena de bacterias, en su mayoría inofensivas."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/516c5ee81e9de2e92f00b126b37cd3a735048c45ed1ddb16bbe70fdc6e45e4d5.webp",
+      "alt": "",
+      "width": 1024,
+      "height": 1024,
+      "caption": "LA MERCED clínica dental"
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Pero, la boca es el punto de entrada a las vías digestivas y respiratorias, y algunas de estas bacterias pueden causar enfermedades."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Las caries y las afecciones de las encías son enfermedades infecciosas que pueden afectar a todo el organismo."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Pudiendo agravar algunas enfermedades crónicas como las patologías cardiovasculares y respiratorias, la diabetes y otras…"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Nuestros dientes y encías reflejan nuestro estado de salud general."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Siempre nos va a ayudar la visita a la clínica dos veces al año para una revisión odontológica y los cuidados constantes en la higiene bucodental para a prevenir y evitar enfermedades más allá de boca y dientes."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si tienes cualquier duda, ¡consúltanos!",
+          "href": "/contacto/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2022-10-01T15:48:03+00:00",
+  "cover": "/media/e31df966c189f7a7e49e96b7ae4814762616d077cd67d21a3cd6eebf1065d4d6.webp"
+}

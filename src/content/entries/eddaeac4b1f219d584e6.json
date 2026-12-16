@@ -1,0 +1,175 @@
+{
+  "route": "salud-dental/llevar-ortodoncia-por-segunda-vez",
+  "title": "Llevar ortodoncia por segunda vez - Clínica la Merced",
+  "seoTitle": "Llevar ortodoncia por segunda vez - Clínica la Merced",
+  "description": "Los dientes sufren pequeños movimientos a lo largo de la edad adulta, esto se llama \"RECIVIDAS\". Son aquellos movimientos que se producen en pacientes que ya",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Llevar ortodoncia por segunda vez."
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Los dientes sufren pequeños movimientos a lo largo de la edad adulta, esto se llama "
+        },
+        {
+          "text": "«RECIVIDAS»",
+          "bold": true
+        },
+        {
+          "text": ". "
+        },
+        {
+          "text": "Son aquellos movimientos que se producen en pacientes que ya se han tratado con ortodoncia."
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "images": [
+        {
+          "type": "image",
+          "src": "/media/cc733de536bb3d73af6ad93175c33820597cc583366b58c6491bf25f336e428f.webp",
+          "alt": "Ortodoncia_por_segunda_vez"
+        },
+        {
+          "type": "image",
+          "src": "/media/d2678f4d5099d1acfec264545746889f32f2632357b54847aba5aa0558211a83.webp",
+          "alt": "Ortodoncia_por_segunda_vez2"
+        },
+        {
+          "type": "image",
+          "src": "/media/b7cbc34dbf5db7187114cc7be9a26a5c8a35d5d34c20fb96279d7591ba98405c.webp",
+          "alt": "Ortodoncia_por_segunda_vez3"
+        },
+        {
+          "type": "image",
+          "src": "/media/14f8a57ce3147d2e42d668c178108595d7106135f736c2c724436bf2affd7874.webp",
+          "alt": "Ortodoncia_por_segunda_vez4"
+        },
+        {
+          "type": "image",
+          "src": "/media/72ce615372b00745be98328c17384210ba2db2c8470a6bf096441a65df776df2.webp",
+          "alt": "Ortodoncia_por_segunda_vez5"
+        },
+        {
+          "type": "image",
+          "src": "/media/a74ae0e890b1ed9941c5708fe0893ff0373f3c2eb592102526fffbf8d21184c5.webp",
+          "alt": "Ortodoncia_por_segunda_vez6"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Los dientes tienen memoria y tienden a volver a su posición inicial."
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Esto se debe a las fibras que forman el ligamento periodontal y que conectan el diente al hueso alveolar. Cuando movemos los dientes, estas fibras se estiran y tardan un tiempo en adaptarse a la nueva posición."
+          }
+        ],
+        [
+          {
+            "text": "Antes de adaptarse intentan volver a contraerse y eso hace que el diente intente volver a su posición inicial. Hay movimientos que recidivan más que otros, como pueden ser las rotaciones y los diastemas."
+          }
+        ],
+        [
+          {
+            "text": "Si no se utilizan las retenciones, no se mantienen los dientes en la posición que hemos logrado el tiempo suficiente para que estas fibras se adapten."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Causas"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Los dientes siguen moviéndose a lo largo de la vida y normalmente, no es para mejorar la mordida."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Las enfermedades periodontales también provocan movimiento y desplazamiento dental. La pérdida de hueso y el consecuente retraimiento de las encías, es lo que hace moverse a los dientes."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "La pérdida de alguna pieza dental o la erupción de las muelas del juicio pueden producir movimientos."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Como ves "
+        },
+        {
+          "text": "es normal tratarse con ortodoncia por segunda vez,"
+        },
+        {
+          "text": " a pesar de haberlo hecho durante la infancia o adolescencia."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si tienes cualquier duda, ¡consúltanos!",
+          "href": "/contacto/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2023-02-08T10:49:53+00:00",
+  "cover": "/media/842f8f32bc00e305e7896e05c4755d5d1198afff03000c97c855f9b05e2aae56.webp"
+}

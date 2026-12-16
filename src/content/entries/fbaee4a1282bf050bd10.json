@@ -1,0 +1,98 @@
+{
+  "route": "salud-dental/anticonceptivos-orales-y-su-repercusion-en-la-salud-bucal",
+  "title": "Anticonceptivos orales y su repercusión en la salud bucal. - Clínica la Merced",
+  "seoTitle": "Anticonceptivos orales y su repercusión en la salud bucal. - Clínica la Merced",
+  "description": "Los anticonceptivos orales, también conocidos como píldoras anticonceptivas, son medicamentos utilizados por las mujeres para prevenir el embarazo. Estos",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Anticonceptivos orales y su repercusión en la salud bucal."
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Los anticonceptivos orales, también conocidos como píldoras anticonceptivas, son medicamentos utilizados por las mujeres para prevenir el embarazo. Estos medicamentos contienen hormonas sintéticas que regulan el ciclo menstrual y evitan la ovulación."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/e408e484469244537d55e19c191e23de781998b4736c86afd3d1b7d12d0f0666.webp",
+      "alt": "",
+      "width": 819,
+      "height": 1024,
+      "caption": "LA MERCED clínica dental"
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "En cuanto a su repercusión en la salud bucal, existen algunos factores a tener en cuenta."
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        [
+          {
+            "text": "Cambios en las encías: Algunas mujeres pueden experimentar cambios en las encías mientras toman anticonceptivos orales. Estos cambios pueden incluir inflamación, enrojecimiento y sangrado de las encías. Esto se debe a que las hormonas presentes en las píldoras anticonceptivas pueden afectar la respuesta del cuerpo ante la placa bacteriana, lo que aumenta el riesgo de desarrollar enfermedades periodontales."
+          }
+        ],
+        [
+          {
+            "text": "Sensibilidad dental: Algunas mujeres pueden experimentar sensibilidad dental mientras toman anticonceptivos orales. Esto se debe a que las hormonas pueden afectar la respuesta del cuerpo ante los estímulos externos, como el calor, el frío o los alimentos dulces. La sensibilidad dental puede ser temporal y desaparecer después de suspender el uso de los anticonceptivos orales."
+          }
+        ],
+        [
+          {
+            "text": "Candidiasis oral: En algunos casos, el uso de anticonceptivos orales puede aumentar el riesgo de desarrollar candidiasis oral, una infección por hongos en la boca. Esto se debe a que las hormonas presentes en los anticonceptivos pueden alterar el equilibrio natural de las bacterias y hongos en la boca, lo que favorece el crecimiento excesivo de la Candida albicans, un tipo de hongo."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Es importante destacar que no todas las mujeres experimentarán estos efectos secundarios. Cada persona es diferente y puede reaccionar de manera distinta a los anticonceptivos orales. Es recomendable consultar a un médico o dentista antes de iniciar o cambiar el método anticonceptivo para evaluar cualquier posible repercusión en la salud bucal y recibir recomendaciones específicas. Además, mantener una buena higiene oral, que incluya cepillado y uso de hilo dental regular, es fundamental para prevenir problemas bucales relacionados con los anticonceptivos orales."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si tienes cualquier duda, ¡consúltanos!",
+          "href": "/contacto/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2023-05-29T06:43:03+00:00",
+  "cover": "/media/b2cdceba340701931edf89ef8d7ff246bece5547c6b1e744f0a885ed03466b65.webp"
+}

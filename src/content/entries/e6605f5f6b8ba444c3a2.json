@@ -1,0 +1,197 @@
+{
+  "route": "blanqueamiento",
+  "title": "Blanqueamiento",
+  "seoTitle": "Blanqueamiento dental Valencia - Clínica la Merced",
+  "description": "Tras una revisión y valoración del estado bucal se determina si el paciente es apto para la realización del tratamiento. Utilizamos una técnica combinada, en",
+  "kind": "service",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tras una revisión y valoración del estado bucal se determina si el paciente es apto para la realización del tratamiento. Utilizamos una técnica combinada, en clínica y en casa, con varias revisiones a lo largo del proceso para asegurarnos de que todo esté correcto e ir valorando los cambios de color."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/4575a138664e6d898243399d1ae625c4dab6149f9c99295dd790760b2a3db657.webp",
+      "alt": "",
+      "width": 1024,
+      "height": 577
+    },
+    {
+      "type": "image",
+      "src": "/media/a9bc5124f28e319e42d7801c057c595108712b9acae0b021a28ed5cfe920d11e.webp",
+      "alt": "",
+      "width": 1024,
+      "height": 575
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Mejoramos tu Sonrisa"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "¿Desea obtener una consulta o un chequeo para identificar el tipo de tratamiento dental que necesita? Simplemente llámenos o envíe el formulario aquí."
+        }
+      ]
+    },
+    {
+      "type": "divider"
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": " "
+        },
+        {
+          "text": " +34 96 352 66 60 "
+        },
+        {
+          "text": " "
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": " "
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "info@lamercedclinica.com",
+          "href": "mailto:info@lamercedclinica.com"
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": " "
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": " "
+        },
+        {
+          "text": " +34 625 44 23 36 "
+        },
+        {
+          "text": " "
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": " "
+        },
+        {
+          "text": " Pide tu cita ",
+          "href": "tel:+34625442336"
+        },
+        {
+          "text": " "
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": " +34 625 44 23 36 - 963 52 66 60 "
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": " "
+        },
+        {
+          "text": " Plaça de la Mercè, 4, pta 2 46001 Valencia "
+        },
+        {
+          "text": " "
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": " "
+        },
+        {
+          "text": " De lunes a viernes: "
+        },
+        {
+          "text": " "
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": " 09.30 – 13:30 16:00 – 20:00 "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": " "
+        },
+        {
+          "text": " ",
+          "href": "/contacto/"
+        },
+        {
+          "text": " ",
+          "href": "/contacto/"
+        },
+        {
+          "text": "Solicita tu cita",
+          "href": "/contacto/"
+        },
+        {
+          "text": " ",
+          "href": "/contacto/"
+        },
+        {
+          "text": " ",
+          "href": "/contacto/"
+        },
+        {
+          "text": " "
+        }
+      ]
+    }
+  ],
+  "cover": "/media/9c1294e304d1890975416efe86dbd929b4a584cbde5f9274cc51522804b02db3.webp"
+}

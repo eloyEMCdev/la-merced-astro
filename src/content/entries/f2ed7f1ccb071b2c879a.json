@@ -1,0 +1,123 @@
+{
+  "route": "salud-dental/consecuencias-de-morderse-las-unas",
+  "title": "Consecuencias de morderse las uñas. - Clínica la Merced",
+  "seoTitle": "Consecuencias de morderse las uñas. - Clínica la Merced",
+  "description": "La onicofagia es el hábito de comerse las uñas de los dedos de las manos. Se trata de un impulso incontrolable. Es un trastorno emocional que puede llegar a",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Conoce las consecuencias de morderse las uñas."
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "La onicofagia es el hábito de comerse las uñas de los dedos de las manos. Se trata de un impulso incontrolable. Es un trastorno emocional que puede llegar a precisar ayuda profesional."
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "images": [
+        {
+          "type": "image",
+          "src": "/media/71d308b963eacf4466d0450bcf7dd2d856e4e352308553c9443cb6a9f952eecd.webp",
+          "alt": "morderse las uñas"
+        },
+        {
+          "type": "image",
+          "src": "/media/e88c1bcb22ee1b4cc0ca4f29d01e5d0ea8426ca67cdbf92bdd269e787e46db1d.webp",
+          "alt": "morderse_las_uñas2"
+        },
+        {
+          "type": "image",
+          "src": "/media/4886333b86ed317effb3ca998e2986f08d480b474f13a5ad5153245655a8dab7.webp",
+          "alt": "morderse_las_uñas3"
+        },
+        {
+          "type": "image",
+          "src": "/media/74406711b6ecd004951b0b1ca6ecfce707dc7d1e07d7ba1981473ac3d752691a.webp",
+          "alt": "morderse_las_uñas4"
+        },
+        {
+          "type": "image",
+          "src": "/media/a97220a8247e943401f7bc10c1419e4edd1e58af8ac83877caa077fe88cff5ba.webp",
+          "alt": "morderse_las_uñas5"
+        },
+        {
+          "type": "image",
+          "src": "/media/3fe39ab6aba52a5c281258d393cd6395308f78b23f26b25b39fa8d02118116bf.webp",
+          "alt": "morderse_las_uñas6"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Consecuencias:"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Genera desgaste en los dientes-"
+          }
+        ],
+        [
+          {
+            "text": "Puede generar problemas temporomandibulares."
+          }
+        ],
+        [
+          {
+            "text": "Virus y bacterias que nos metemos en la boca."
+          }
+        ],
+        [
+          {
+            "text": "Puede generar mal aliento e infecciones bucales."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si tienes cualquier duda, ¡consúltanos!",
+          "href": "/contacto/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2022-11-01T13:27:36+00:00",
+  "cover": "/media/cd2400721130af18be3a165615ed09f9d6c2f71bfa3e4543a93e9639ec57ae42.webp"
+}

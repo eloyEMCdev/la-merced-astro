@@ -1,0 +1,117 @@
+{
+  "route": "salud-dental/colutorio-como-debe-usarse",
+  "title": "Colutorio: ¿Cómo debe usarse? - Clínica la Merced",
+  "seoTitle": "Colutorio: ¿Cómo debe usarse? - Clínica la Merced",
+  "description": "El colutorio es un líquido antiséptico o enjuague bucal diseñado para ser utilizado después del cepillado dental y el uso del hilo dental. Se utiliza como un",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Colutorio: ¿Cómo debe usarse?"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "El colutorio es un líquido antiséptico o enjuague bucal diseñado para ser utilizado después del cepillado dental y el uso del hilo dental. Se utiliza como un "
+        },
+        {
+          "text": "complemento",
+          "bold": true
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "de la higiene oral diaria",
+          "bold": true
+        },
+        {
+          "text": " para ayudar a mantener la salud bucal."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/541c20fbc7dd505e8fb96d96b381e4bcaf53ba91b053d41d883e809d8bd14991.webp",
+      "alt": "",
+      "width": 819,
+      "height": 1024,
+      "caption": "LA MERCED clínica dental"
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿De qué está compuesto?"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "El colutorio está compuesto por una solución líquida que puede contener ingredientes como antisépticos, agentes antibacterianos, fluoruro, desinfectantes, sustancias refrescantes, entre otros. Estos ingredientes actúan para combatir la placa bacteriana, reducir el riesgo de enfermedades de las encías, refrescar el aliento y fortalecer el esmalte dental, dependiendo de la formulación específica del colutorio."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Cómo debe usarse?"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "El colutorio se utiliza enjuagando la boca con el líquido durante un tiempo determinado, generalmente de 30 segundos a 1 minuto, según las indicaciones del producto. Durante el enjuague, se asegura que el colutorio llegue a todas las áreas de la boca, incluyendo los dientes, las encías y la lengua. Después de enjuagar, se escupe el líquido y no se debe enjuagar con agua posteriormente para permitir que los ingredientes del colutorio continúen actuando en la boca. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Es importante destacar que, si tienes alguna duda específica sobre el uso del colutorio, es recomendable consultar con tu dentista o seguir las indicaciones específicas de la Clínica Dental La Merced de Valencia, ya que pueden proporcionar recomendaciones adicionales basadas en tu situación dental individual."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si tienes cualquier duda, ¡consúltanos!",
+          "href": "/contacto/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2023-06-27T08:11:23+00:00",
+  "cover": "/media/d9c85e31350f7f641d6eb5bfb0720965a38d84674bf9f772959fe2939e4da085.webp"
+}

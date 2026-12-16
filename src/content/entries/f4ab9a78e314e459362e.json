@@ -1,0 +1,136 @@
+{
+  "route": "salud-dental/sabias-que",
+  "title": "Sabías que... - Clínica la Merced",
+  "seoTitle": "Sabías que... - Clínica la Merced",
+  "description": "La mayoría de las bacterias se encuentran en la encía, en las mejillas y en la lengua.",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Sabías que..."
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "La mayoría de las bacterias se encuentran en la encía, en las mejillas y en la lengua."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/40852f53d49e671fee7d8ecbab3b67920466d0095efaf49db2cbf0dba81918cb.webp",
+      "alt": "",
+      "width": 1024,
+      "height": 1024,
+      "caption": "LA MERCED clínica dental"
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Por eso debes tener una buena rutina:"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "-Lávate los dientes después de comer."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "-Usa hilo dental al menos una vez al día."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "-Cepíllate la lengua. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "-Limpia la dentadura postiza o los aparatos de ortodoncia."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "-Evita la sequedad de boca."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "-Mantén una dieta saludable."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "-Renueva tu cepillo de dientes con regularidad."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Realiza visitas anuales con 𝐋𝐀 𝐌𝐄𝐑𝐂𝐄𝐃 𝐜𝐥í𝐧𝐢𝐜𝐚 𝐝𝐞𝐧𝐭𝐚𝐥 para valorar posibles caries y prevenir una posible pérdida ósea o tratar con rapidez cualquier problema que pueda surgir, como periodontitis . También recomendamos una limpieza dental anual."
+        }
+      ]
+    },
+    {
+      "type": "divider"
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si tienes cualquier duda, ¡consúltanos!",
+          "href": "/contacto/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2022-08-23T09:03:00+00:00",
+  "cover": "/media/7a2d32f6725abbff448de430153aa513105097ea6d3a8133dd36f61f621b7a1b.webp"
+}
