@@ -1,0 +1,109 @@
+{
+  "route": "salud-dental/5-alimentos-para-fortalecer-tus-dientes",
+  "title": "5 Alimentos para fortalecer tus dientes. - Clínica la Merced",
+  "seoTitle": "5 Alimentos para fortalecer tus dientes. - Clínica la Merced",
+  "description": "Los dientes son una parte importante de nuestra salud y bienestar general, y es esencial cuidarlos adecuadamente para mantenerlos fuertes y saludables. Una de",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "5 Alimentos para fortalecer tus dientes."
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Los dientes son una parte importante de nuestra salud y bienestar general, y es esencial cuidarlos adecuadamente para mantenerlos fuertes y saludables. Una de las formas más importantes de mantener los dientes fuertes es a través de la dieta. En este sentido, existen algunos alimentos que son especialmente beneficiosos para la salud dental y que pueden ayudar a fortalecer el esmalte dental. "
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/eebf5e875a76e7a7d2618dab56f175511f5608cf629a6b0e0de4477e9c8a46de.webp",
+      "alt": "",
+      "width": 819,
+      "height": 1024,
+      "caption": "LA MERCED clínica dental"
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Entre ellos, podemos mencionar la leche, las manzanas, las zanahorias, el pescado y el té verde. Estos alimentos contienen nutrientes esenciales, como calcio, fósforo, vitamina A y ácidos grasos omega-3, que pueden ayudar a prevenir la caries dental, la inflamación de las encías y otros problemas dentales. En la siguiente sección, se explicará con más detalle cómo estos alimentos pueden beneficiar la salud dental y cómo incorporarlos en nuestra dieta diaria."
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        [
+          {
+            "text": "Leche: la leche y los productos lácteos son ricos en calcio y fósforo, que son nutrientes esenciales para la salud dental. El calcio ayuda a fortalecer los huesos y los dientes, mientras que el fósforo ayuda a mantener el esmalte dental fuerte."
+          }
+        ],
+        [
+          {
+            "text": "Manzanas: la fibra y la textura crujiente de las manzanas ayudan a limpiar los dientes y las encías, eliminando la placa y los residuos de alimentos. Además, las manzanas contienen ácido málico, que puede ayudar a blanquear los dientes de manera natural."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "3. Zanahorias: las zanahorias son ricas en vitamina A, que es esencial para mantener la salud de las encías y los dientes. Además, la textura crujiente de las zanahorias ayuda a limpiar los dientes y las encías."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "4. Pescado: los pescados grasos, como el salmón y el atún, son ricos en ácidos grasos omega-3, que tienen propiedades antiinflamatorias y pueden ayudar a prevenir la gingivitis y la periodontitis."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "5.Té verde: el té verde contiene catequinas, que son antioxidantes que pueden ayudar a prevenir la caries dental y fortalecer el esmalte dental. Además, el té verde puede ayudar a reducir la inflamación de las encías y prevenir la acumulación de placa."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si tienes cualquier duda, ¡consúltanos!",
+          "href": "/contacto/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2023-04-24T10:26:35+00:00",
+  "cover": "/media/6f46c2f6905e8359f07a32d38ee2a2cf5be8a21c23b618a57c632c7e308ed1e8.webp"
+}

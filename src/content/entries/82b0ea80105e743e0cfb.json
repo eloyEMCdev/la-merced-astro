@@ -1,0 +1,102 @@
+{
+  "route": "salud-dental/vuelta-al-cole",
+  "title": "¡Vuelta al cole! - Clínica la Merced",
+  "seoTitle": "¡Vuelta al cole! - Clínica la Merced",
+  "description": "Hemos empezado la cuenta atrás para la vuelta al cole...",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¡Vuelta al Cole!"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Hemos empezado la cuenta atrás para la vuelta al cole…"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/cd517da6d3591b5af9a537d5d62ec1e299d1b17bfb1eef81e9e4a1112e1ff411.webp",
+      "alt": "",
+      "width": 1024,
+      "height": 1024,
+      "caption": "LA MERCED clínica dental"
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Vuelve a clase presumiendo de una nueva sonrisa. Visita "
+        },
+        {
+          "text": "La Merced clínica dental",
+          "bold": true
+        },
+        {
+          "text": " para realizar el mejor tratamiento para tus dientes."
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Primera visita."
+          }
+        ],
+        [
+          {
+            "text": "Fluorización a partir de los 6 años. Es una capa de flúor en forma de gel que se coloca sobre los dientes para reforzar el esmalte."
+          }
+        ],
+        [
+          {
+            "text": "Ortodoncia fija, brackets metálicos, estéticos o interceptiva."
+          }
+        ],
+        [
+          {
+            "text": "Ortodoncia removible, Invisaling, interceptiva o Myobrace (para corregir los hábitos que no dejan desarrollar el crecimiento correcto tanto del maxilar como de la mandíbula)"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si tienes cualquier duda, ¡consúltanos!",
+          "href": "/contacto/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2022-08-28T09:22:03+00:00",
+  "cover": "/media/b86fb4f8a7f4376debd5486eae506ba4a382bd5cd6a74f9f082c9ae97fd8419e.webp"
+}

@@ -1,0 +1,388 @@
+{
+  "route": "odontopediatria",
+  "title": "Odontopediatría",
+  "seoTitle": "Odontopediatría Valencia - Clínica la Merced",
+  "description": "La finalidad de la Odontopediatría es evitar que los niños padezcan problemas más graves en la edad adulta. Durante su infancia, padres o tutores, con la",
+  "kind": "service",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "La finalidad de la Odontopediatría es evitar que los niños padezcan problemas más graves en la edad adulta. Durante su infancia, padres o tutores, con la ayuda del dentista, son responsables de transmitir al pequeño unos correctos hábitos de higiene para asegurar "
+        },
+        {
+          "text": "un estado bucodental saludable en el futuro.",
+          "bold": true
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Primera visita al dentista"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Se recomienda que la "
+        },
+        {
+          "text": "primera revisión dental de los niños",
+          "bold": true
+        },
+        {
+          "text": " se produzca cuando se haya cumplido el primer año de vida. En ella, el dentista revisará el crecimiento del maxilar y de la mandíbula, la correcta erupción de los dientes y descartará la presencia de patologías como la caries."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Además, los padres podrán recibir información sobre cómo conseguir que sus hijos adquieran una salud oral apropiada, resolverán dudas sobre la higiene y el cepillado dental, así como cuestiones relacionadas con determinadas prácticas que pueden resultar perjudiciales para un "
+        },
+        {
+          "text": "correcto desarrollo bucodental del niño.",
+          "bold": true
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "La etapa de los 0 a los 3 años se considera de carácter preventivo. En caso de no existir ningún problema, se recomienda una visita anual. Sin embargo, a partir de los 5 años, durante el periodo de recambio, es aconsejable hacer una revisión cada 6 meses."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/47ceb83d747bb0cf49e26f1aa39f5086e7f4e16fcef7b6a9cae24ac201b0b4a0.webp",
+      "alt": "",
+      "width": 373,
+      "height": 210
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Los tratamientos odontopediátricos"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "OBTURACIÓNES (Empastes)",
+          "bold": true
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "El tratamiento de caries dentales se realiza tanto en piezas definitivas como deciduas (de leche) y en ambos casos la prontitud del tratamiento garantiza una menor afectación y más seguridad de cara al mantenimiento de las piezas."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "En el caso de haber caries en piezas deciduas, es necesario tratarlas con el fin de evitar su destrucción o incluso infecciones que puedan afectar al germen de la pieza definitiva que se sitúa debajo."
+        },
+        {
+          "text": "",
+          "break": true
+        },
+        {
+          "text": " PULPO/PULPECTOMÍA",
+          "bold": true
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Cuando una caries afecta a la zona interna de un diente, se trata en dos fases; en primer lugar, la pulpa (nervio), cauterizando la primera parte del nervio (pulpotomía) para que el diente mantenga parte de la vitalidad o completamente (pulpectomía) cuando el nervio ya está necrótico."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "En segundo lugar, se reconstruye la parte del diente afectado por caries."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "EXTRACCIONES",
+          "bold": true
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Cuando las piezas tanto definitivas como deciduas no se pueden mantener debemos recurrir a su retirada."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "MANTENEDORES DE ESPACIO",
+          "bold": true
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Cuando se pierde un diente deciduo (de leche) es importante valorar la cercanía del diente definitivo y, si su erupción no es inminente, es necesario colocar un mantenedor de espacio para que los dientes de los lados no ocupen el espacio de la pieza que tendrá que erupcionar."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": " "
+        },
+        {
+          "text": "ENSEÑANZA Y SEGUIMIENTO DE HIGIENE",
+          "bold": true
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "La base de la salud bucal es un buen mantenimiento, por ello, desde muy pequeñitos enseñamos a nuestros pacientes técnicas de higiene con simuladores, reveladores de placa, etc."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "SELLADORES DE FISURAS",
+          "bold": true
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Es el método preventivo de caries más efectivo en molares; se trata del recubrimiento de las zonas más profundas de la parte oclusal (con la que se mastica), de tal forma que no se acumulen tantos restos y que los que se pudieran acumular se retiren mejor con el cepillado."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "APLICACIÓN DE FLÚOR",
+          "bold": true
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": " ",
+          "bold": true
+        },
+        {
+          "text": "Este método se lleva a cabo para fortalecer el esmalte dental y prevenir la caries."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Mejoramos tu Sonrisa"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "¿Desea obtener una consulta o un chequeo para identificar el tipo de tratamiento dental que necesita? Simplemente llámenos o envíe el formulario aquí."
+        }
+      ]
+    },
+    {
+      "type": "divider"
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": " "
+        },
+        {
+          "text": " +34 96 352 66 60 "
+        },
+        {
+          "text": " "
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": " "
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "info@lamercedclinica.com",
+          "href": "mailto:info@lamercedclinica.com"
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": " "
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": " "
+        },
+        {
+          "text": " +34 625 44 23 36 "
+        },
+        {
+          "text": " "
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": " "
+        },
+        {
+          "text": " Pide tu cita ",
+          "href": "tel:+34625442336"
+        },
+        {
+          "text": " "
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": " +34 625 44 23 36 - 963 52 66 60 "
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": " "
+        },
+        {
+          "text": " Plaça de la Mercè, 4, pta 2 46001 Valencia "
+        },
+        {
+          "text": " "
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": " "
+        },
+        {
+          "text": " De lunes a viernes: "
+        },
+        {
+          "text": " "
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": " 09.30 – 13:30 16:00 – 20:00 "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": " "
+        },
+        {
+          "text": " ",
+          "href": "/contacto/"
+        },
+        {
+          "text": " ",
+          "href": "/contacto/"
+        },
+        {
+          "text": "Solicita tu cita",
+          "href": "/contacto/"
+        },
+        {
+          "text": " ",
+          "href": "/contacto/"
+        },
+        {
+          "text": " ",
+          "href": "/contacto/"
+        },
+        {
+          "text": " "
+        }
+      ]
+    }
+  ],
+  "cover": "/media/47ceb83d747bb0cf49e26f1aa39f5086e7f4e16fcef7b6a9cae24ac201b0b4a0.webp"
+}

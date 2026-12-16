@@ -1,0 +1,144 @@
+{
+  "route": "salud-dental/la-merced-clinica-dental-recuerda-que",
+  "title": "La Merced Clínica Dental recuerda que... - Clínica la Merced",
+  "seoTitle": "La Merced Clínica Dental recuerda que... - Clínica la Merced",
+  "description": "Una de las cosas que nos hacen ver radiantes es lucir una bonita sonrisa, pero esta no es bonita por sí sola, sino que necesita ciertos cuidados.",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Desde La Merced Clínica Dental queremos recordar que..."
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Una de las cosas que nos hacen ver radiantes es lucir una bonita sonrisa, pero esta no es bonita por sí sola, sino que necesita ciertos cuidados."
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "images": [
+        {
+          "type": "image",
+          "src": "/media/7d992d67263df4b3c7ff05314d2b96ea67c206ed91b705c0ebd68431e6a539c4.webp",
+          "alt": "La Merced recuerda que..."
+        },
+        {
+          "type": "image",
+          "src": "/media/164f59893a052745ea5a5a9792661da8b175e84fd94b6fdead2949117cebf7ab.webp",
+          "alt": "La_Merced_recuerda_que1"
+        },
+        {
+          "type": "image",
+          "src": "/media/23b785e298ee2152526184df3e2aff6aa8adc5d52034eada38adb286feabb0d9.webp",
+          "alt": "La_Merced_recuerda_que3"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Por eso "
+        },
+        {
+          "text": "La Merced Clínica Dental ",
+          "bold": true
+        },
+        {
+          "text": "queremos recordarte que los dientes son para masticar alimentos y no para realizar funciones no adecuadas como:"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Abrir envolturas."
+          }
+        ],
+        [
+          {
+            "text": "Quitar nudos."
+          }
+        ],
+        [
+          {
+            "text": "Abrir botellas."
+          }
+        ],
+        [
+          {
+            "text": "Cortarte las uñas."
+          }
+        ],
+        [
+          {
+            "text": "Partir nueces."
+          }
+        ],
+        [
+          {
+            "text": "Cortar hilos."
+          }
+        ],
+        [
+          {
+            "text": "Cortar cinta adhesiva."
+          }
+        ],
+        [
+          {
+            "text": "Morder lápices."
+          }
+        ],
+        [
+          {
+            "text": "Romper caramelos o hielo."
+          }
+        ],
+        [
+          {
+            "text": "Sujetar llaves"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si tienes cualquier duda, ¡consúltanos!",
+          "href": "/contacto/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2022-11-01T09:50:00+00:00",
+  "cover": "/media/bced07fe39d129abb0e4d5560c5e1bb090cd5165bfa7f2a4a4905a71ca136ba2.webp"
+}

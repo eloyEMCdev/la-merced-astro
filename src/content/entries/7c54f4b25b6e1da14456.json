@@ -1,0 +1,156 @@
+{
+  "route": "salud-dental/semana-vegetariana",
+  "title": "Semana vegetariana - Clínica la Merced",
+  "seoTitle": "Semana vegetariana - Clínica la Merced",
+  "description": "Si entre tus propósitos de este año ha habido un cambio en tu estilo de vida y tu alimentación, no olvides valorar tu estado actual de salud y céntrate en",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¡Estamos En La Semana Vegetariana!"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si entre tus propósitos de este año ha habido un cambio en tu estilo de vida y tu alimentación, no olvides valorar tu estado actual de salud y céntrate en cuidarte.",
+          "bold": true
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Cuando se pasa a un estilo de vida vegetariano, conviene informarse bien acerca de cuestiones a tener en cuenta para que la salud no se vea negativamente afectada. Este tipo de dietas se caracterizan por dejar a un lado alimentos de origen animal, en ocasiones sólo la carne pero a menudo también productos tan integrados en nuestras dietas habituales como los huevos y los lácteos. "
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/72e46024a7fc975f5fb016b9dfb1d071923f7327289690af8a975e66db603bf9.webp",
+      "alt": "",
+      "width": 1024,
+      "height": 1024,
+      "caption": "LA MERCED clínica dental"
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Por qué los veganos pueden ver su salud bucodental afectada?"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Estas carencias nutricionales pueden tener consecuencias para la salud bucodental, en concreto "
+        },
+        {
+          "text": "enfermedades de las encías como la gingivitis o periodontitis.",
+          "bold": true
+        },
+        {
+          "text": " Esto se atribuye a los "
+        },
+        {
+          "text": "bajos niveles de vitamina D y calcio",
+          "bold": true
+        },
+        {
+          "text": " al que pueden estar expuestas las personas que eligen este tipo de dietas, consecuencia de la ausencia de productos como la leche, huevos o pescado. Estos nutrientes tienen una acción positiva sobre la pérdida ósea y la inflamación sistémica, ambos claros síntomas de la gingivitis y la periodontitis."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Una opción "
+        },
+        {
+          "text": "para contrarrestar",
+          "bold": true
+        },
+        {
+          "text": " los riesgos a través del consumo de otros productos ricos en vitamina D o calcio como los "
+        },
+        {
+          "text": "frutos secos, la soja o las verduras de hojas verdes.",
+          "bold": true
+        },
+        {
+          "text": " También se puede "
+        },
+        {
+          "text": "considerar el consumo regular de complejos vitamínicos.",
+          "bold": true
+        },
+        {
+          "text": " La "
+        },
+        {
+          "text": "exposición frecuente al sol",
+          "bold": true
+        },
+        {
+          "text": " para que nuestro organismo produzca "
+        },
+        {
+          "text": "vitamina D",
+          "bold": true
+        },
+        {
+          "text": " y una "
+        },
+        {
+          "text": "correcta higiene bucodental.",
+          "bold": true
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Es conveniente considerar la opción de consultar a un médico o especialista en nutrición para estar seguros de que no falte nada a la dieta. Y por supuesto, sería de utilidad comentar también con tu dentista ese tipo de cambios en los hábitos de alimentación para que recibas asesoramiento personalizado acerca de la mejor manera de integrar esta dieta en tu vida."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si tienes cualquier duda, ¡consúltanos!",
+          "href": "/contacto/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2022-10-01T15:40:58+00:00",
+  "cover": "/media/82cf5f2ec24bacba1065d1eb7423b0ce1d976c81c8e7d8187ce50afd00812138.webp"
+}

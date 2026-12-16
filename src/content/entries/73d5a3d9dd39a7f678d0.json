@@ -1,0 +1,879 @@
+{
+  "route": "apnea-del-sueno",
+  "title": "La apnea del sueño",
+  "seoTitle": "Apnea del sueño Valencia - Clínica la Merced 2022",
+  "description": "La apnea del sueño es un trastorno común en donde la respiración se interrumpe o se hace muy superficial durante las horas de sueño.",
+  "kind": "service",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "La "
+        },
+        {
+          "text": "apnea del sueño ",
+          "bold": true
+        },
+        {
+          "text": "es un "
+        },
+        {
+          "text": "trastorno",
+          "bold": true
+        },
+        {
+          "text": " común en donde la "
+        },
+        {
+          "text": "respiración ",
+          "bold": true
+        },
+        {
+          "text": "se interrumpe o se hace muy superficial "
+        },
+        {
+          "text": "durante las horas de sueño.",
+          "bold": true
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Hay personas que, además de roncar, sufren de manera repetida "
+        },
+        {
+          "text": "pausas de respiración",
+          "bold": true
+        },
+        {
+          "text": " cuya duración puede ser variable. Tienen mayor importancia médica aquellas cuya"
+        },
+        {
+          "text": " duración es superior a 10 segundos",
+          "bold": true
+        },
+        {
+          "text": ". Estas, en ocasiones pueden alcanzar los 60 o 120 segundos. Es característico de la apnea que dichas pausas "
+        },
+        {
+          "text": "se intercalen entre el ronquido",
+          "bold": true
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "La "
+        },
+        {
+          "text": "aparición de las apneas ",
+          "bold": true
+        },
+        {
+          "text": "se debe a la existencia de un colapso total o casi total (se habla entonces de hipoapneas) en el "
+        },
+        {
+          "text": "interior de la faringe.",
+          "bold": true
+        },
+        {
+          "text": " Las apneas suponen un cese transitorio de la respiración"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Qué peligro tiene la apnea del sueño?"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Los efectos de la apnea del sueño y "
+        },
+        {
+          "text": "las complicaciones más comunes ",
+          "bold": true
+        },
+        {
+          "text": "son el empeoramiento de la "
+        },
+        {
+          "text": "memoria",
+          "bold": true
+        },
+        {
+          "text": ", la atención o el comportamiento, así como la aparición de"
+        },
+        {
+          "text": " cardiopatía isquémica",
+          "bold": true
+        },
+        {
+          "text": ", "
+        },
+        {
+          "text": "ictus",
+          "bold": true
+        },
+        {
+          "text": ", hipertensión y la aparición de algunos tipos de tumores."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/e88e3ac9f0674794325e0509b658443a6eaab2881abbae349ce5805c5a93cc6c.webp",
+      "alt": "",
+      "width": 1016,
+      "height": 572
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Efectos de la apnea del sueño "
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "En general las patologías más comunes se pueden resumir en la siguiente lista:"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Excesiva somnolencia diurna"
+          }
+        ],
+        [
+          {
+            "text": "Aumento de riesgo de accidentabilidad de tránsito y laboral"
+          }
+        ],
+        [
+          {
+            "text": "Decaimiento, fatiga o falta de ánimo, depresión"
+          }
+        ],
+        [
+          {
+            "text": "Disminución de la concentración y memoria"
+          }
+        ],
+        [
+          {
+            "text": "Trastornos del ánimo e irritabilidad"
+          }
+        ],
+        [
+          {
+            "text": "Disminución de la libido e impotencia"
+          }
+        ],
+        [
+          {
+            "text": "Diabetes tipo 2"
+          }
+        ],
+        [
+          {
+            "text": "Obesidad"
+          }
+        ],
+        [
+          {
+            "text": " Insuficiencia cardíaca"
+          }
+        ],
+        [
+          {
+            "text": " Hipertensión (tensión arterial elevada)"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Beneficios del tratamiento"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Mayor comodidad",
+          "bold": true
+        },
+        {
+          "text": " que los tratamientos por las vías respiratorias y permiten dormir sin estar conectado a máquinas."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Mayor aceptación",
+          "bold": true
+        },
+        {
+          "text": " por parte del paciente al ser más cómodos y "
+        },
+        {
+          "text": "menos invasivos",
+          "bold": true
+        },
+        {
+          "text": " suelen tener una tasa de aceptación mayor que la de los dispositivos CPAP. Facilidad de transporte."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Menor riesgo",
+          "bold": true
+        },
+        {
+          "text": " que los tratamientos quirúrgicos a pesar de que requieren una"
+        },
+        {
+          "text": " revisión periódica por parte de un dentista ",
+          "bold": true
+        },
+        {
+          "text": "para comprobar que no ejerce efectos negativos sobre la dentición del paciente y el ajuste es óptimo, no supone un riesgo."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Los Dispositivos de Avance Mandibular no son aptos para casos graves de "
+        },
+        {
+          "text": "apnea del sueño",
+          "bold": true
+        },
+        {
+          "text": ", "
+        },
+        {
+          "text": "su eficacia ",
+          "bold": true
+        },
+        {
+          "text": "es superior en pacientes de"
+        },
+        {
+          "text": " apnea moderada y leve",
+          "bold": true
+        },
+        {
+          "text": ". Siempre recomendamos un estudio y diagnóstico realizado con profesionales cualificados."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Mejoramos Tu Sonrisa"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "¿Desea obtener una consulta o un chequeo para identificar el tipo de tratamiento dental que necesita? Simplemente llámenos o envíe el formulario aquí."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Visitanos en nuestras redes sociales.",
+          "bold": true,
+          "href": "https://www.instagram.com/lamercedclinicacom"
+        }
+      ]
+    },
+    {
+      "type": "divider"
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": " "
+        },
+        {
+          "text": " +34 96 352 66 60 "
+        },
+        {
+          "text": " "
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": " "
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "info@lamercedclinica.com",
+          "href": "mailto:info@lamercedclinica.com"
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": " "
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": " "
+        },
+        {
+          "text": " +34 625 44 23 36 "
+        },
+        {
+          "text": " "
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "La apnea del sueño es un trastorno común en donde la respiración se interrumpe o se hace muy superficial. Estas interrupciones pueden durar desde unos pocos segundos a minutos y pueden ocurrir más de 30 veces por hora."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "El tipo más común es la apnea obstructiva del sueño. Esta causa un colapso en las vías respiratorias o una obstrucción de ellas durante el sueño. Luego, la respiración vuelve con un ronquido o resoplido. La gente que padece de apnea suele roncar muy fuerte. De todos modos, no todas las personas que "
+        },
+        {
+          "text": "roncan",
+          "href": "https://medlineplus.gov/spanish/snoring.html"
+        },
+        {
+          "text": " tienen apnea."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Quién tiene más riesgo de sufrir apnea del sueño?"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Las personas que tienen más riesgo de sufrir apnea son:"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "hombres,"
+          }
+        ],
+        [
+          {
+            "text": "personas que tienen sobrepeso,"
+          }
+        ],
+        [
+          {
+            "text": "historia familiar "
+          }
+        ],
+        [
+          {
+            "text": "pequeñas vías respiratorias."
+          }
+        ],
+        [
+          {
+            "text": "Los niños con "
+          },
+          {
+            "text": "amígdalas",
+            "href": "https://medlineplus.gov/spanish/tonsillitis.html"
+          },
+          {
+            "text": " y "
+          },
+          {
+            "text": "adenoides",
+            "href": "https://medlineplus.gov/spanish/adenoids.html"
+          },
+          {
+            "text": " hinchadas también pueden sufrir de apnea."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "El diagnóstico se basa en su historia médica y familiar, un examen físico y en los resultados de un examen del sueño."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Qué tipos de apnea del sueño existen?"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Los principales tipo de apnea del sueño son:"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Apnea obstructiva del sueño",
+            "bold": true
+          },
+          {
+            "text": ": la más común. Se da cuando los músculos de la garganta se relajan."
+          }
+        ],
+        [
+          {
+            "text": "Apnea central del sueño",
+            "bold": true
+          },
+          {
+            "text": ": se produce cuando el cerebro no envía señales correctas a los músculos que controlan la respiración."
+          }
+        ],
+        [
+          {
+            "text": "Síndrome de apnea compleja del sueño",
+            "bold": true
+          },
+          {
+            "text": ": se produce cuando alguien sufre apnea central del sueño y apnea obstructiva del sueño."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Cuáles son los síntomas y signos de la apnea del sueño?"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Los signos y síntomas de la apnea obstructiva y la apnea central del sueño coinciden, por lo que a veces es más difícil determinar el tipo de apnea. Los signos y síntomas más comunes de la apnea obstructiva y la apnea central del sueño incluyen los siguientes:"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Ronquidos fuertes"
+          }
+        ],
+        [
+          {
+            "text": "Episodios en los que dejas de respirar durante el sueño (lo cual señala otra persona)"
+          }
+        ],
+        [
+          {
+            "text": "Jadeos al respirar durante el sueño"
+          }
+        ],
+        [
+          {
+            "text": "Despertarse con la boca seca"
+          }
+        ],
+        [
+          {
+            "text": "Dolor de cabeza por la mañana"
+          }
+        ],
+        [
+          {
+            "text": "Problemas para mantenerse dormido (insomnio)"
+          }
+        ],
+        [
+          {
+            "text": "Sensación de sueño excesiva durante el día (hipersomnia)."
+          }
+        ],
+        [
+          {
+            "text": "Dificultad para prestar atención mientras estás despierto"
+          }
+        ],
+        [
+          {
+            "text": "Irritabilidad"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Qué tratamiento se usa para la apnea?"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "El tratamiento más apropiado para la apnea, aunque los ronquidos, sean por sí solos o acompañados de apneas de carácter leve o moderado, pueden ser tratados de modo efectivo con el DAM, el tratamiento más costo-efectivo en los casos graves de SAOS son los dispositivos de presión positiva continua de la vía aérea superior, también llamados CPAP, que deben ser debidamente controlados por el personal médico de las Unidades de Sueño hospitalarias."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Cómo prevenir la apnea del sueño?"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "En la mayoría de los casos, seguir medidas sencillas como:"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Abandonar el consumo de alcohol (sobre todo por la noche)"
+          }
+        ],
+        [
+          {
+            "text": "Tener horarios de sueño regulares "
+          }
+        ],
+        [
+          {
+            "text": "Mejorar la postura al dormir (dormir de lado)"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Esto ayuda a mejorar la sintomatología de la apnea del sueño."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "En los pacientes obesos será muy importante perder peso y si la apnea del sueño se debe a la presencia de pólipos nasales o a hipertrofia de las adenoides o amígdalas, puede ser de ayuda la corrección quirúrgica de la nasofaringe por parte del otorrinolaringólogo."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Se puede tratar la apnea del sueño en niños?"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "image",
+      "src": "/media/a72be046855eea952d81944c56f2031fbae2c705cb3e4e9bc16dbbb43d23eba2.webp",
+      "alt": "Apnea del sueño en niños",
+      "width": 480,
+      "height": 348
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Un niño con SAOS atraviesa momentos, mientras duerme, en los que el aire no fluye a los pulmones de forma normal. La apnea del sueño puede afectar la calidad de vida de su hijo. Si no se trata, tarde o temprano puede causar problemas graves, pudiéndose ver afectado el crecimiento de algunos niños. La apnea del sueño también puede empeorar otras afecciones médicas y con el tiempo causar presión arterial alta y aumentar el riego de sufrir una enfermedad cardiaca."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Cuáles son las causas más frecuentes del SAOS en niños?"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Las causas más frecuentes del SAOS en niños son:"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Amígdalas y/o adenoides grandes"
+          }
+        ],
+        [
+          {
+            "text": "Obesidad"
+          }
+        ],
+        [
+          {
+            "text": "Problemas del tono muscular"
+          }
+        ],
+        [
+          {
+            "text": "Síndromes genéticos"
+          }
+        ],
+        [
+          {
+            "text": "Alteraciones Oseas (maxilar estrecho y/o mandíbula pequeña)"
+          }
+        ],
+        [
+          {
+            "text": "Respiración oral u otros hábitos"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Cuál es el tratamiento de la apnea del sueño en niños?"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Una alternativa puede ser la terapia con presión aérea positiva continua (CPAP), o dispositivo de asistencia respiratoria que administra una presión de aire constante a la boca y la nariz., ayudando a mantener abiertas las vías respiratorias, y evitando así las apneas."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "El CPAP puede ser el tratamiento de primera elección en los casos de apnea del sueño en niños (SAOS) importante que no se deben a hipertrofia adenoamigdalar, sino a obesidad o a anomalías craneofaciales no operables, o si el SAOS persiste después de la adenoamigdalectomía."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Por otro lado se pueden modificar los hábitos y modificar la estructura de la boca con "
+        },
+        {
+          "text": "la terapia miofuncional Myobrace@.",
+          "href": "/terapia-miofuncional/",
+          "bold": true
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": " "
+        },
+        {
+          "text": " Pide tu cita ",
+          "href": "tel:+34625442336"
+        },
+        {
+          "text": " "
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": " +34 625 44 23 36 - 963 52 66 60 "
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": " "
+        },
+        {
+          "text": " Plaça de la Mercè, 4, pta 2 46001 Valencia "
+        },
+        {
+          "text": " "
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": " "
+        },
+        {
+          "text": " De lunes a viernes: "
+        },
+        {
+          "text": " "
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": " 09.30 – 13:30 16:00 – 20:00 "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": " "
+        },
+        {
+          "text": " ",
+          "href": "/contacto/"
+        },
+        {
+          "text": " ",
+          "href": "/contacto/"
+        },
+        {
+          "text": "Solicita tu cita",
+          "href": "/contacto/"
+        },
+        {
+          "text": " ",
+          "href": "/contacto/"
+        },
+        {
+          "text": " ",
+          "href": "/contacto/"
+        },
+        {
+          "text": " "
+        }
+      ]
+    }
+  ],
+  "cover": "/media/e88e3ac9f0674794325e0509b658443a6eaab2881abbae349ce5805c5a93cc6c.webp"
+}

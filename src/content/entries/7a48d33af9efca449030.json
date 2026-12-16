@@ -1,0 +1,88 @@
+{
+  "route": "salud-dental/no-olvides-cuidar-tus-encias-tanto-como-tus-dientes",
+  "title": "No olvides cuidar tus encías tanto como tus dientes. - Clínica la Merced",
+  "seoTitle": "No olvides cuidar tus encías tanto como tus dientes. - Clínica la Merced",
+  "description": "Aunque cuides al máximo la salud de tus dientes, es fundamental que también pongas el foco de 𝐚𝐭𝐞𝐧𝐜𝐢ó𝐧 𝐞𝐧 𝐭𝐮𝐬 𝐞𝐧𝐜í𝐚𝐬.",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "No olvides cuidar tus encías tanto como tus dients."
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Aunque cuides al máximo la salud de tus dientes, es fundamental que también pongas el foco de 𝐚𝐭𝐞𝐧𝐜𝐢ó𝐧 𝐞𝐧 𝐭𝐮𝐬 𝐞𝐧𝐜í𝐚𝐬."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/016cbc4ee40fd9d1463769bafc1c05a37ed7633d2f0abadaeeaf76e0cbe94fbd.webp",
+      "alt": "",
+      "width": 1024,
+      "height": 1024,
+      "caption": "LA MERCED clínica dental"
+    },
+    {
+      "type": "divider"
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "El tejido blando que cubre la raíz de tus piezas es bastante delicado, por lo que es fundamental no descuidarlo. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Por ello, te recomendamos 𝐜𝐞𝐩𝐢𝐥𝐥𝐚𝐫𝐥𝐨 𝐚 𝐝𝐢𝐚𝐫𝐢𝐨 𝐝𝐞 𝐟𝐨𝐫𝐦𝐚 𝐬𝐮𝐚𝐯𝐞 𝐩𝐞𝐫𝐨 𝐞𝐱𝐡𝐚𝐮𝐬𝐭𝐢𝐯𝐚𝐦𝐞𝐧𝐭𝐞. Y, si notas cualquier síntoma extraño en tus encías, como inflamación, enrojecimiento, sangrado continuado o, incluso, una ligera retracción, es importante que te pongas en contacto con nosotras."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "La prevención es la clave ante una enfermedad Periodontal."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si tienes dudas ¡consúltanos!",
+          "href": "/contacto/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2022-08-18T11:16:48+00:00",
+  "cover": "/media/73b40c1ad859eacb5280929af82b7d39a6f0bd6ff99937cc57cf7d480256197f.webp"
+}

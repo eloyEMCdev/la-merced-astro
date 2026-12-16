@@ -1,0 +1,286 @@
+{
+  "route": "salud-dental/disenamos-tu-sonrisa",
+  "title": "Diseñamos tu sonrisa - Clínica la Merced",
+  "seoTitle": "Diseñamos tu sonrisa - Clínica la Merced",
+  "description": "¡Luce tu nueva sonrisa!",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Diseñamos tu sonrisa"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "¡Luce tu nueva sonrisa!"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Ortodoncistas especializados."
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Somos un equipo con amplia experiencia profesional en las últimas tendencias y tecnologías en la odontología. Una muestra continua de vocación y entrega a la profesión."
+        },
+        {
+          "text": "",
+          "break": true
+        },
+        {
+          "text": "Toda una vida dedicada a los tratamientos dentales más modernos y efectivos que da como resultado que nuestros pacientes confíen en nuestra profesionalidad y experiencia en un ambiente cómodo y familiar."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "DRA. MAR TORRELLA – Especialista en ortodoncia."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "DRA. BEGOÑA COMPANY – Especialista en ortodoncia."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "DRA. CLAUDIA MARTÍNEZ – Especialista en implantología y cirugía oral."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "DRA. MARTINA TRIDUO – Especialista en odontopediatría."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "DRA. LAURA GARCÍA – Especialista en estética dental y diseño de la sonrisa."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "INMA MARTÍNEZ – Higienista bucodental."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "LOLA RAMÓN – Directora de administración."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/d89099452f96ad8a28f67b60c602fcbd19925a871418f7555a9b30d81a44010f.webp",
+      "alt": "",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "type": "image",
+      "src": "/media/2fa78eda5e0251463110b45a8f9be89337c06cf1c05b97287eaccffb8d35d9d6.webp",
+      "alt": "",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Variedad de tratamientos de ortodoncia estéticos.",
+          "href": "/trataminetosdentales/"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Odontología conservadora y restauradora.",
+            "href": "/odontologia-conservadora-y-endodoncia/"
+          }
+        ],
+        [
+          {
+            "text": "Periodoncia.",
+            "href": "/periodoncia/"
+          }
+        ],
+        [
+          {
+            "text": "Endodoncia.",
+            "href": "/medicina-oral-valencia/"
+          }
+        ],
+        [
+          {
+            "text": "Estética dental.",
+            "href": "/estetica-dental/"
+          }
+        ],
+        [
+          {
+            "text": "Implantología.",
+            "href": "/implantes-dentales-protesis-valencia/"
+          }
+        ],
+        [
+          {
+            "text": "Cirugía oral.",
+            "href": "/cirugia-oral-y-maxilofacial-valencia/"
+          }
+        ],
+        [
+          {
+            "text": "Blanqueamiento.",
+            "href": "/blanqueamiento/"
+          }
+        ],
+        [
+          {
+            "text": "Apnea del sueño.",
+            "href": "/apnea-del-sueno/"
+          }
+        ],
+        [
+          {
+            "text": "Bruxismo.",
+            "href": "/bruxismo-2/"
+          }
+        ],
+        [
+          {
+            "text": "Terapia Miofuncional.",
+            "href": "/terapia-miofuncional/"
+          }
+        ],
+        [
+          {
+            "text": "Ortodoncia y ortopedia dentofacial.",
+            "href": "/ortodoncia-convencional/"
+          }
+        ],
+        [
+          {
+            "text": "Ortodoncia invisible.",
+            "href": "/ortodoncia-invisible/"
+          }
+        ],
+        [
+          {
+            "text": "Odontopediatría.",
+            "href": "/odontopediatria/"
+          }
+        ],
+        [
+          {
+            "text": "Ácido hialurónico.",
+            "href": "/acido-hialuronico/"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Blanqueamiento dental."
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tras una revisión y valoración del estado bucal se determina si el paciente es apto para la realización del tratamiento. Utilizamos una técnica combinada, en clínica y en casa, con varias revisiones a lo largo el proceso para asegurarnos de que todo esté correcto e ir valorando los cambios de color."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/a9bc5124f28e319e42d7801c057c595108712b9acae0b021a28ed5cfe920d11e.webp",
+      "alt": "",
+      "width": 1024,
+      "height": 575
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Rejuvenecimiento facial sin necesidad de cirugía."
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "image",
+      "src": "/media/9d7cc97023e8215391898534381bd0860d92eced6012ca3f8b5bac28c181e1e4.webp",
+      "alt": "",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Debido a los beneficios que ofrecen a la estética facial y a la armonización del rostro, los odontólogos pueden completar una rehabilitación dental con tratamientos de ácido hialurónico en el tercio inferior del rostro, es decir, en labios, mentón y mandíbula. La intención es mejorar la estética para que la restauración dental sea más beneficiosa para el paciente."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2022-08-18T10:15:54+00:00",
+  "cover": "/media/e6a6e071ef4ccc3330dd45e213065ff0de7c02fe20461603d9305676327d99a8.webp"
+}

@@ -1,0 +1,273 @@
+{
+  "route": "salud-dental/habitos-de-higiene-bucodental-en-en-trabajo",
+  "title": "Hábitos de higiene bucodental en en trabajo. - Clínica la Merced",
+  "seoTitle": "Hábitos de higiene bucodental en en trabajo. - Clínica la Merced",
+  "description": "La higiene bucodental en el trabajo es esencial para mantener una buena salud oral y prevenir enfermedades bucales. 4 de cada 10 españoles no mantiene sus",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Hábitos de higiene en el trabajo."
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "La higiene bucodental en el trabajo es esencial para mantener una buena salud oral y prevenir enfermedades bucales. 4 de cada 10 españoles no mantiene sus hábitos de higiene bucodentales en el trabajo."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/e9d9bf07b3194af0148179855e9a3ff29a1230cf981ad0c6da5c59dd5262decb.webp",
+      "alt": "",
+      "width": 819,
+      "height": 1024,
+      "caption": "LA MERCED clínica dental"
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "No cepillarse los dientes en el trabajo puede acarrear varios problemas bucodentales, entre ellos:"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        [
+          {
+            "text": "Mal aliento",
+            "bold": true
+          },
+          {
+            "text": ": Si no se eliminan las partículas de comida y las bacterias de la boca, pueden generar mal aliento."
+          }
+        ],
+        [
+          {
+            "text": "Caries",
+            "bold": true
+          },
+          {
+            "text": ": La acumulación de placa bacteriana en los dientes puede provocar la formación de caries dentales."
+          }
+        ],
+        [
+          {
+            "text": "Gingivitis",
+            "bold": true
+          },
+          {
+            "text": ": La gingivitis es una inflamación de las encías que puede producirse por la acumulación de placa bacteriana y restos de alimentos en la línea de las encías."
+          }
+        ],
+        [
+          {
+            "text": "Periodontitis",
+            "bold": true
+          },
+          {
+            "text": ": Si la gingivitis no se trata, puede evolucionar a una periodontitis, que es una enfermedad inflamatoria crónica que afecta a los tejidos de soporte de los dientes y puede llevar a la pérdida de piezas dentales."
+          }
+        ],
+        [
+          {
+            "text": "Placa bacteriana",
+            "bold": true
+          },
+          {
+            "text": ": Si no se elimina correctamente la placa bacteriana, ésta se puede acumular en los dientes y provocar enfermedades periodontales y caries dentales."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Por lo tanto, es importante mantener una buena higiene bucodental en el trabajo para prevenir estos problemas y mantener una buena salud bucal en general."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Algunas medidas que se pueden tomar incluyen:"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        [
+          {
+            "text": "Cepillado dental: Es importante que los trabajadores tengan cepillos de dientes y pasta dental para que puedan cepillarse los dientes después de las comidas."
+          }
+        ],
+        [
+          {
+            "text": "Enjuague bucal: El uso de enjuague bucal después del cepillado puede ayudar a eliminar las bacterias y refrescar el aliento."
+          }
+        ],
+        [
+          {
+            "text": "Hilo dental: El hilo dental es esencial para limpiar las áreas entre los dientes que el cepillo no puede alcanzar."
+          }
+        ],
+        [
+          {
+            "text": "Evitar alimentos que dañan los dientes: Es importante evitar alimentos azucarados y bebidas gaseosas en el trabajo, ya que pueden causar caries y otros problemas dentales."
+          }
+        ],
+        [
+          {
+            "text": "Visitas regulares al dentista: Los empleadores pueden promover la salud bucal de sus trabajadores al proporcionarles tiempo libre para visitar al dentista y cubrir los gastos de la consulta."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Al seguir estas medidas, los trabajadores pueden mantener una buena salud bucal y prevenir problemas dentales en el futuro."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si tienes cualquier duda, ¡consúltanos!",
+          "href": "/contacto/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nuestro equipo"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Somos un"
+        },
+        {
+          "text": " equipo",
+          "bold": true
+        },
+        {
+          "text": " con una "
+        },
+        {
+          "text": "dilatada experiencia",
+          "bold": true
+        },
+        {
+          "text": " profesional en las últimas tendencias y técnicas odontológicas. Un patrón continuo de ocupación y devoción a la profesión. Un compromiso de por vida para brindar el tratamiento dental más avanzado y efectivo permite a nuestros pacientes confiar en nuestro profesionalismo y experiencia en un ambiente cómodo y familiar."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "DRA. MAR TORRELLA",
+          "bold": true
+        },
+        {
+          "text": " – Especialista en ortodoncia."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "DRA. MARTINA TRIDUO",
+          "bold": true
+        },
+        {
+          "text": " – Especialista en odontopediatría."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "DRA. LAURA GARCÍA",
+          "bold": true
+        },
+        {
+          "text": " – Especialista en estética dental y diseño de la sonrisa."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "INMA MARTÍNEZ",
+          "bold": true
+        },
+        {
+          "text": " – Higienista bucodental."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "LOLA RAMÓN",
+          "bold": true
+        },
+        {
+          "text": " – Directora de administración."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/398e19d14e7eea954ff0392287d9f8f8ea08174ccad608142b0a41e7f71406e8.webp",
+      "alt": "",
+      "width": 819,
+      "height": 1024
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2023-04-10T07:56:45+00:00",
+  "cover": "/media/9af9da24b8c1659ed05ae5fda58c0162db98d4818ff55f8a18583e06e2f7ff34.webp"
+}

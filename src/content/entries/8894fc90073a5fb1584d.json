@@ -1,0 +1,84 @@
+{
+  "route": "salud-dental/feliz-dia-mundial-del-higienista",
+  "title": "Feliz Día Mundial Del Higienista. - Clínica la Merced",
+  "seoTitle": "Feliz Día Mundial Del Higienista. - Clínica la Merced",
+  "description": "El 17 de junio se celebra el \"𝐃í𝐚 𝐌𝐮𝐧𝐝𝐢𝐚𝐥 𝐝𝐞𝐥 𝐇𝐢𝐠𝐢𝐞𝐧𝐢𝐬𝐭𝐚\" fecha del nacimiento del 𝐃𝐫. 𝐅𝐨𝐧𝐞𝐬 que fue el primero en acuñar el término para referirse al",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¡Felíz Día Mundial Del Higienista!"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "El 17 de junio se celebra el «𝐃í𝐚 𝐌𝐮𝐧𝐝𝐢𝐚𝐥 𝐝𝐞𝐥 𝐇𝐢𝐠𝐢𝐞𝐧𝐢𝐬𝐭𝐚» fecha del nacimiento del 𝐃𝐫. 𝐅𝐨𝐧𝐞𝐬 que fue el primero en acuñar el término para referirse al profesional asistente que se especializa en la limpieza y el tratamiento preventivo."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/623a649b11903d3cd5cead0e37cfeef577d6bd05af2554956ddb2c56ca8e40c1.webp",
+      "alt": "",
+      "width": 526,
+      "height": 526,
+      "caption": "LA MERCED clínica dental"
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Este día se lleva celebrando desde 1913, año en que fundó la primera escuela de higienistas junto a Irene Newman (la primera higienista dental)."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "En España se creó la titulación en 1986 y, hoy en día, no se entendería la labor de la clínica dental sin la colaboración de los higienistas dentales como un pilar fundamental de su trabajo, tanto en los aspectos diagnósticos como terapéuticos e incluso organizativos de la consulta."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Desde 𝐋𝐚 𝐌𝐞𝐫𝐜𝐞𝐝 𝐂𝐥í𝐧𝐢𝐜𝐚 𝐃𝐞𝐧𝐭𝐚𝐥, reconocemos, valoramos y potenciamos la figura del higienista dental, proporcionándole una formación específica y adecuada, así como una atención personalizada a sus exigencias y demandas."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "¡Feliz día!"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2022-08-18T10:52:13+00:00",
+  "cover": "/media/623a649b11903d3cd5cead0e37cfeef577d6bd05af2554956ddb2c56ca8e40c1.webp"
+}

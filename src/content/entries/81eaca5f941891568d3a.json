@@ -1,0 +1,155 @@
+{
+  "route": "salud-dental/acompanando-el-crecimiento-dental",
+  "title": "Acompañando el crecimiento dental - Clínica la Merced",
+  "seoTitle": "Acompañando el crecimiento dental - Clínica la Merced",
+  "description": " ",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Acompañando el crecimiento dental "
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Medir el crecimiento de los dientes por edad:"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "En "
+        },
+        {
+          "text": "La Merced clínica dental",
+          "bold": true
+        },
+        {
+          "text": " tratamos de asegurar su desarrollo en cada etapa, maximizar su potencial, eliminar los factores inhibidores del crecimiento y promover aquellos que son fisiológicamente beneficiosos."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/648b7830217a6a2e105ff51c777252ba9b454743891c1aaf224a8398658a6b2f.webp",
+      "alt": "Acompañando el crecimiento dental",
+      "width": 819,
+      "height": 1024,
+      "caption": "LA MERCED clínica dental"
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Los tratamientos tardíos",
+          "bold": true
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "En muchos casos vemos niños con dientes que crecen mal, pero nos dicen que esperemos para ver cómo evoluciona y luego ya se solucionará. Pero la mayoría de veces, si ya existe una disfunción y, por lo tanto, una desalineación, solo continuará y empeorará con el tiempo. El tratamiento tardío solo puede corregir esto parcialmente, ya que las deformidades óseas están bien establecidas y las deficiencias funcionales y los malos hábitos son más difíciles de corregir con la edad."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "La fisiología marca el camino",
+          "bold": true
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si plantamos un árbol joven y está expuesto a un viento fuerte, el estímulo equivocado hace que el tronco se deforme, cuando llegue a un árbol adulto, el tronco estará torcido y no podrá repararse. En algunos casos graves, el macetero puede incluso romperse. Desde una edad temprana podemos colocarle una guía o incluso una malla para ayudarlo a crecer y evitar una deformación irreparable del torso. Es el mejor símil para explicar lo que ocurre con el crecimiento de los dientes."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Esperamos o actuamos cuanto antes?",
+          "bold": true
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si vemos a un niño o niña de tres años y ya presenta una malfunción, debemos actuar cuanto antes. Las asimetrías óseas y musculares bien instauradas, pueden ser irreversibles."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "En "
+        },
+        {
+          "text": "La Merced clínica dental",
+          "bold": true
+        },
+        {
+          "text": " se diagnostica y se trata de forma preventiva adecuadamente a la edad del paciente, lo antes posible."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si estás pensando en hacerte una revisión o revisar a un niño pequeño de tu familia, te animamos a que tomes medidas. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si tienes dudas ¡consúltanos!",
+          "href": "/contacto/",
+          "bold": true
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2022-12-28T17:06:32+00:00",
+  "cover": "/media/a42c17087339cc22a6b6ca97608a0edb0e4c4837e50406f92560550390776470.webp"
+}

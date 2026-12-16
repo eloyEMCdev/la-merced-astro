@@ -1,0 +1,101 @@
+{
+  "route": "salud-dental/dia-internacional-del-cafe",
+  "title": "Día Internacional Del Café - Clínica la Merced",
+  "seoTitle": "Día Internacional Del Café - Clínica la Merced",
+  "description": "Mejora tu día con un breve descanso para tomar café.",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¡Día Internacional del Café!"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Mejora tu día con un breve descanso para tomar café."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/d4eddb6e467b13baa7721545eb04aa0df07ad6b053f235565100497cff450b57.webp",
+      "alt": "",
+      "width": 1024,
+      "height": 1024,
+      "caption": "LA MERCED clínica dental"
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Es la segunda bebida más consumida en el mundo después del agua. El café puede acelerar el metabolismo de una persona entre un 3% a un 11% y además sabemos que el 𝐜𝐚𝐟é nos puede 𝐦𝐚𝐧𝐜𝐡𝐚r 𝐥𝐨𝐬 𝐝𝐢𝐞𝐧𝐭𝐞𝐬, pero manteniendo una dieta equilibrada y sin olvidar 𝐫𝐞𝐚𝐥𝐢𝐳𝐚𝐫 𝐮𝐧𝐚 𝐜𝐨𝐫𝐫𝐞𝐜𝐭𝐚 𝐡𝐢𝐠𝐢𝐞𝐧𝐞 𝐛𝐮𝐜𝐚𝐥 𝐭𝐫𝐚𝐬 𝐜𝐚𝐝𝐚 𝐜𝐨𝐦𝐢𝐝𝐚, no podemos privarnos de tomar un cafecito."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Para mantener los dientes blancos ta ayudará un buen 𝐝𝐞𝐧𝐭í𝐟𝐫𝐢𝐜𝐨 y 𝐜𝐨𝐥𝐮𝐭𝐨𝐫𝐢𝐨 en el cepillado, así como el 𝐡𝐢𝐥𝐨 𝐝𝐞𝐧𝐭𝐚𝐥. Además, nunca está de más 𝐩𝐫𝐨𝐠𝐫𝐚𝐦𝐚𝐫 𝐮𝐧𝐚 𝐯𝐞𝐳 𝐚𝐥 𝐚ñ𝐨 𝐮𝐧𝐚 𝐡𝐢𝐠𝐢𝐞𝐧𝐞 𝐛𝐮𝐜𝐚𝐥."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si también 𝐭𝐞 𝐡𝐚𝐬 𝐩𝐥𝐚𝐧𝐭𝐞𝐚𝐝𝐨 𝐫𝐞𝐚𝐥𝐢𝐳𝐚𝐫 𝐮𝐧 𝐛𝐥𝐚𝐧𝐪𝐮𝐞𝐚𝐦𝐢𝐞𝐧𝐭𝐨 𝐝𝐞𝐧𝐭𝐚𝐥, no dudes en ponerte en contacto con nosotros."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Y ahora, una curiosidad más…"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "¿Sabías que en Japón existe un café que posee una piscina donde bañarte en esta bebida? Se llama Yunessun Spa Resort. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si tienes cualquier duda, ¡consúltanos!",
+          "href": "/contacto/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2022-10-01T09:00:00+00:00",
+  "cover": "/media/b697e1e96431cf35226dfd0d93fc066d1c21dbb561f52e8c0be35204217c6c88.webp"
+}

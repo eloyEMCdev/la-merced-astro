@@ -1,0 +1,211 @@
+{
+  "route": "salud-dental/la-dra-laura-garcia-nos-habla-de-las-nuevas-tecnologias-del-escaner-intraoral",
+  "title": "La Dra Laura García nos habla de las nuevas tecnologías del escáner intraoral - Clínica la Merced",
+  "seoTitle": "La Dra Laura García nos habla de las nuevas tecnologías del escáner intraoral - Clínica la Merced",
+  "description": "El escáner intraoral 3D, utilizado para el tratamiento de ortodoncia, sirve para obtener impresiones digitales en 3D.",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "La Dra. Laura García nos habla de las nuevas tecnologías de escáner intraoral."
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "El escáner intraoral 3D, utilizado para el tratamiento de ortodoncia, sirve para obtener impresiones digitales en 3D."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "En odontología, como en otras disciplinas, la incorporación de las nuevas tecnologías a la práctica diaria es fundamental. Este mismo hecho trae importantes beneficios tanto para el paciente como para el odontólogo. Los avances tecnológicos han facilitado el diagnóstico, el tratamiento más predecible y los resultados más válidos."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/e4fe822ca3e7673bfb4b997811dd0b5218cb760e21516037f02ed8ffe4b718bf.webp",
+      "alt": "Nuevas tecnologías intraoral",
+      "width": 819,
+      "height": 1024,
+      "caption": "LA MERCED clínica dental"
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Debido a su importancia en la práctica, en"
+        },
+        {
+          "text": " La Merced Clínica Dental",
+          "bold": true
+        },
+        {
+          "text": ", siempre elegimos utilizar los últimos desarrollos relevantes para las especialidades con las que trabajamos."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Qué es un escáner intraoral en 3D?"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Un escáner intraoral 3D es un dispositivo que nos permite obtener una impresión digital en 3D de la boca de una persona."
+        },
+        {
+          "text": "",
+          "break": true
+        },
+        {
+          "text": "",
+          "break": true
+        },
+        {
+          "text": "Este dispositivo se utiliza cuando un paciente está en tratamiento de ortodoncia y necesitamos registrar su boca para determinar el punto de inicio del procedimiento. Si alguna vez ha tenido un tratamiento de ortodoncia, sabe que se requiere una investigación exhaustiva, que incluye fotografías, radiografías e impresiones bucales, antes de comenzar el tratamiento."
+        },
+        {
+          "text": "",
+          "break": true
+        },
+        {
+          "text": "",
+          "break": true
+        },
+        {
+          "text": "Tradicionalmente, el método para obtener estas impresiones consiste en colocar una cubeta de pasta en la boca del paciente. Actualmente ya no usamos este formulario en nuestra clínica y lo hemos reemplazado con un escáner."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Cómo se utiliza este escáner?"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Para realizar el escaneo, un profesional coloca un lápiz con una cámara incorporada por toda la boca del paciente. Al mismo tiempo, la cámara envía una imagen 3D a la pantalla."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "De esta manera, puede ver en tiempo real todas las imperfecciones y correcciones que se deben realizar durante la alineación y oclusión de los dientes."
+        },
+        {
+          "text": "",
+          "break": true
+        },
+        {
+          "text": "",
+          "break": true
+        },
+        {
+          "text": "Cuando el profesional ha terminado de pasar el lápiz por todas las superficies de los dientes del paciente, el sistema crea un mapa completo de la reconstrucción bucal."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Para qué sirve el escáner intraoral en 3D?"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "En primer lugar, el uso es muy beneficioso para el paciente, ya que evita la clásica impresión, muy incómoda o incómoda para muchas personas, porque provoca náuseas y sensación de ahogo. En segundo lugar, el papel del escáner intraoral 3D es muy importante para el tratamiento de ortodoncia con brackets linguales Incognito o alineadores Invisalign, ya que puede enviar una impresión digital al fabricante."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Dado que el transporte se realiza electrónicamente, el proceso de producción y el inicio del procesamiento son más rápidos. Esto se debe a que los moldes no se envían realmente a Alemania, en el caso de Incognito, ni a EE. UU., en el caso de Invisalign. De esta forma, el fabricante recibe el correo inmediatamente."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "En tercer lugar, la precisión y el control del escáner es muy bueno porque tiene su propia evaluación para evitar que el escaneo se complete hasta que se pruebe que se completa el 100 %."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Al ser un método tan exacto, se evita tener que llevar a cabo nuevas impresiones, retoques o ajustes. "
+        },
+        {
+          "text": "El dispositivo no solo brinda mayor comodidad, sino que también permite que los pacientes comiencen el tratamiento de ortodoncia lo antes posible."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "A su vez, es una poderosa herramienta que promueve la previsibilidad, precisión y eficiencia del tratamiento."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si tienes cualquier duda, ¡consúltanos!",
+          "href": "/contacto/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2023-02-06T12:21:02+00:00",
+  "cover": "/media/9f0c34c06226aa7242a1af8c953ced4abe41eb246072132fc1a9e6b1d96bc263.webp"
+}

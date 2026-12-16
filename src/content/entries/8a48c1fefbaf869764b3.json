@@ -1,0 +1,137 @@
+{
+  "route": "salud-dental/pasta-con-fluor",
+  "title": "Pasta con flúor - Clínica la Merced",
+  "seoTitle": "Pasta con flúor - Clínica la Merced",
+  "description": "Hoy queremos hablarte de la pasta dental porque hay muchas inquietudes al respecto. ",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Pasta con flúor"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Hoy queremos hablarte de la pasta dental porque hay muchas inquietudes al respecto."
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "images": [
+        {
+          "type": "image",
+          "src": "/media/e4dac9cfd105b614a3e1e5af95500910ee33cd6fb582f45f9dbc1342ac978c43.webp",
+          "alt": "pasta_con_flúor1"
+        },
+        {
+          "type": "image",
+          "src": "/media/bcc4a8b4800ec1d2b3d82f00a0b7068e519a06856b94b357d095202c5604a92a.webp",
+          "alt": "pasta_con_flúor2"
+        },
+        {
+          "type": "image",
+          "src": "/media/2a1876aa09bb00bd317291f49748ec59c5f6a5a4e2cf54e1f5cee4c545b221ce.webp",
+          "alt": "pasta_con_flúor3"
+        },
+        {
+          "type": "image",
+          "src": "/media/1d57863f8e7c3735c72afc24460e52c64e73637e138f002255b6f46f6c385f08.webp",
+          "alt": "solicita cita"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Mira estas imágenes en las que te contamos desde cuándo empezar a usarla y si debe tener flúor o no."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "La pasta con flúor"
+        },
+        {
+          "text": " ayuda a prevenir la caries",
+          "bold": true
+        },
+        {
+          "text": ", "
+        },
+        {
+          "text": "remineraliza el esmalte",
+          "bold": true
+        },
+        {
+          "text": ", "
+        },
+        {
+          "text": "impregna la saliva de flúor",
+          "bold": true
+        },
+        {
+          "text": " y "
+        },
+        {
+          "text": "ayuda a revitalizar todos los dientes,",
+          "bold": true
+        },
+        {
+          "text": " y su uso es "
+        },
+        {
+          "text": "recomendado a partir del primer año",
+          "bold": true
+        },
+        {
+          "text": " de vida."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Recuerda que en nuestra clínica la higienista te enseña la forma correcta de cuidar tu dentadura. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si tienes cualquier duda, ¡consúltanos!",
+          "href": "/contacto/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2022-10-01T15:47:31+00:00",
+  "cover": "/media/9173ae9164cfbabb87a8ece3f5f09b329d74f8d45ef8e5dc28f27dbe1737a149.webp"
+}
