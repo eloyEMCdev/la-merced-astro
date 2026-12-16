@@ -1,0 +1,225 @@
+{
+  "route": "salud-dental/brackets-esteticos",
+  "title": "Brackets estéticos - Clínica la Merced",
+  "seoTitle": "Brackets estéticos - Clínica la Merced",
+  "description": "¡Luce tu nueva sonrisa!",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Brackets estéticos."
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "¡Luce tu nueva sonrisa!"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Cada boca es diferente y tiene una necesidades específicas en lo referido a 𝐨𝐜𝐥𝐮𝐬𝐢ó𝐧 -𝐦𝐨𝐫𝐝𝐢𝐝𝐚- 𝐲 𝐚𝐥𝐢𝐧𝐞𝐚𝐦𝐢𝐞𝐧𝐭𝐨 𝐝𝐞𝐧𝐭𝐚𝐥."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Gracias a la 𝐢𝐧𝐯𝐞𝐫𝐬𝐢ó𝐧 𝐭𝐞𝐜𝐧𝐨𝐥ó𝐠𝐢𝐜𝐚 que realizamos en 𝐋𝐚 𝐌𝐞𝐫𝐜𝐞𝐝 𝐂𝐥𝐢𝐧𝐢𝐜𝐚 𝐃𝐞𝐧𝐭𝐚𝐥, la realización del 𝐞𝐬𝐭𝐮𝐝𝐢𝐨 de ortodoncia es muy cómodo para la persona, pues 𝐬𝐞 𝐫𝐞𝐚𝐥𝐢𝐳𝐚 í𝐧𝐭𝐞𝐠𝐫𝐚𝐦𝐞𝐧𝐭𝐞 𝐞𝐧 𝐧𝐮𝐞𝐬𝐭𝐫𝐚𝐬 𝐢𝐧𝐬𝐭𝐚𝐥𝐚𝐜𝐢𝐨𝐧𝐞𝐬.."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/9b0890169b1d62d741723e7a51e8887616b1af85d8b001183d5355cd0316f502.webp",
+      "alt": "brackets_estéticos",
+      "width": 1024,
+      "height": 1024,
+      "caption": "LA MERCED clínica dental"
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Ortodoncistas especializados."
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Los "
+        },
+        {
+          "text": "brackets estéticos",
+          "bold": true
+        },
+        {
+          "text": " son un avance más en el tratamiento de ortodoncia, ya que esta técnica utiliza brackets transparentes que se obtienen simulando el color de los dientes. Por eso se llaman brackets estéticos. Los brackets estéticos son accesorios, al igual que sus antecesores metálicos. Se cementan en los dientes y su función es alinear los dientes, corregir la mordida y la sobremordida y aportar mejoras estéticas. En este caso, están hechos de materiales difíciles de ver a simple vista y están ocultos."
+        },
+        {
+          "text": "",
+          "break": true
+        },
+        {
+          "text": "",
+          "break": true
+        },
+        {
+          "text": "A medida que la ortodoncia se ha comenzado a utilizar en pacientes adultos en los últimos años, han surgido nuevas necesidades a cubrir, como la necesidad de aparatos discretos. Por ello, también se están utilizando otros materiales para la fabricación de brackets sin metal, que pueden aportar soluciones estéticas a los pacientes durante todo el proceso de tratamiento."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nuestro equipo"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Somos "
+        },
+        {
+          "text": "un equipo",
+          "bold": true
+        },
+        {
+          "text": " con una "
+        },
+        {
+          "text": "dilatada experiencia",
+          "bold": true
+        },
+        {
+          "text": " profesional en las últimas tendencias y técnicas odontológicas. Un patrón continuo de ocupación y devoción a la profesión. Un compromiso de por vida para brindar el tratamiento dental más avanzado y efectivo permite a nuestros pacientes confiar en nuestro profesionalismo y experiencia en un ambiente cómodo y familiar."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "DRA. MAR TORRELLA",
+          "bold": true
+        },
+        {
+          "text": " – Especialista en ortodoncia."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "DRA. BEGOÑA COMPANY",
+          "bold": true
+        },
+        {
+          "text": " – Especialista en ortodoncia."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "DRA. CLAUDIA MARTÍNEZ",
+          "bold": true
+        },
+        {
+          "text": " – Especialista en implantología y cirugía oral."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "DRA. MARTINA TRIDUO",
+          "bold": true
+        },
+        {
+          "text": " – Especialista en odontopediatría."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "DRA. LAURA GARCÍA",
+          "bold": true
+        },
+        {
+          "text": " – Especialista en estética dental y diseño de la sonrisa."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "INMA MARTÍNEZ",
+          "bold": true
+        },
+        {
+          "text": " – Higienista bucodental."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "LOLA RAMÓN",
+          "bold": true
+        },
+        {
+          "text": " – Directora de administración."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/d89099452f96ad8a28f67b60c602fcbd19925a871418f7555a9b30d81a44010f.webp",
+      "alt": "",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2022-10-19T16:31:10+00:00",
+  "cover": "/media/3dece68f468e87c891151258ced8d9e362de898ddade80e1a639bdf40ffa28db.webp"
+}

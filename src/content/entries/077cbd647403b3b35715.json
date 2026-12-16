@@ -1,0 +1,222 @@
+{
+  "route": "salud-dental/dia-de-la-madre",
+  "title": "¡Día de la madre! - Clínica la Merced",
+  "seoTitle": "¡Día de la madre! - Clínica la Merced",
+  "description": "𝐋𝐀 𝐌𝐄𝐑𝐂𝐄𝐃 𝐜𝐥í𝐧𝐢𝐜𝐚 𝐝e𝐧𝐭𝐚𝐥 te ofrece regalar una mejor sonrisa. 𝐕𝐢𝐬𝐢𝐭𝐚, 𝐡𝐢𝐠𝐢𝐞𝐧𝐞 𝐲 𝐛𝐥𝐚𝐧𝐪𝐮𝐞𝐚𝐦𝐢𝐞𝐧𝐭𝐨 𝐝𝐞𝐧𝐭𝐚𝐥 con un 𝟏𝟎% 𝐝𝐞 𝐝𝐞𝐬𝐜𝐮𝐞𝐧𝐭𝐨. Consúltanos en 𝐋𝐀 𝐌𝐄𝐑𝐂𝐄𝐃",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "¡FELIZ DÍA DE LA MADRE! "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "¿QUÉ LE REGALAMOS A MAMÁ?"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/365cc422d2180331432b7d640a7a2621b01da7b749a502b40d92981a3042f41a.webp",
+      "alt": "",
+      "width": 819,
+      "height": 1024,
+      "caption": "LA MERCED clínica dental"
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "𝐋𝐀 𝐌𝐄𝐑𝐂𝐄𝐃 𝐜𝐥í𝐧𝐢𝐜𝐚 𝐝e𝐧𝐭𝐚𝐥 te ofrece regalar una mejor sonrisa."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "𝐕𝐢𝐬𝐢𝐭𝐚, 𝐡𝐢𝐠𝐢𝐞𝐧𝐞 𝐲 𝐛𝐥𝐚𝐧𝐪𝐮𝐞𝐚𝐦𝐢𝐞𝐧𝐭𝐨 𝐝𝐞𝐧𝐭𝐚𝐥 con un 𝟏𝟎% 𝐝𝐞 𝐝𝐞𝐬𝐜𝐮𝐞𝐧𝐭𝐨. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Consúltanos en 𝐋𝐀 𝐌𝐄𝐑𝐂𝐄𝐃 𝐜𝐥í𝐧𝐢𝐜𝐚 𝐝e𝐧𝐭𝐚𝐥 hasta el 𝟑𝟏 𝐝𝐞 𝐦𝐚𝐲𝐨."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "𝐁𝐋𝐀𝐍𝐐𝐔𝐄𝐀𝐌𝐈𝐄𝐍𝐓𝐎 𝐃𝐄𝐍𝐓𝐀𝐋"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Con 𝐏𝐡𝐢𝐥𝐢𝐩𝐬 𝐙𝐨𝐨𝐦 𝐖𝐡𝐢𝐭𝐞𝐒𝐩𝐞𝐞𝐝, puedes lograr una sonrisa más blanca con tan sólo una sesión en 𝐋𝐚 𝐌𝐞𝐫𝐜𝐞𝐝 𝐜𝐥í𝐧𝐢𝐜𝐚 𝐝𝐞𝐧𝐭𝐚𝐥."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Es un tratamiento de 𝐛𝐥𝐚𝐧𝐪𝐮𝐞𝐚𝐦𝐢𝐞𝐧𝐭𝐨 𝐝𝐞𝐧𝐭𝐚𝐥 𝐚𝐝𝐦𝐢𝐧𝐢𝐬𝐭𝐫𝐚𝐝𝐨 𝐩𝐨𝐫 𝐞𝐥 𝐩𝐫𝐨𝐟𝐞𝐬𝐢𝐨𝐧𝐚𝐥 𝐝𝐞𝐧𝐭𝐚𝐥."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Hay muchas causas que decoloran, las más usuales el envejecimiento y el consumo de sustancias como café, té, bebidas de cola, tabaco…"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Pueden beneficiarse del blanqueamiento dental casi todos. La Dra. Mar Torrella podrá determinar si eres apto para este procedimiento."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si tienes cualquier duda, ¡consúltanos!",
+          "href": "/contacto/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nuestro equipo"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Somos un"
+        },
+        {
+          "text": " equipo",
+          "bold": true
+        },
+        {
+          "text": " con una "
+        },
+        {
+          "text": "dilatada experiencia",
+          "bold": true
+        },
+        {
+          "text": " profesional en las últimas tendencias y técnicas odontológicas. Un patrón continuo de ocupación y devoción a la profesión. Un compromiso de por vida para brindar el tratamiento dental más avanzado y efectivo permite a nuestros pacientes confiar en nuestro profesionalismo y experiencia en un ambiente cómodo y familiar."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "DRA. MAR TORRELLA",
+          "bold": true
+        },
+        {
+          "text": " – Especialista en ortodoncia."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "DRA. MARTINA TRIDUO",
+          "bold": true
+        },
+        {
+          "text": " – Especialista en odontopediatría."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "DRA. LAURA GARCÍA",
+          "bold": true
+        },
+        {
+          "text": " – Especialista en estética dental y diseño de la sonrisa."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "INMA MARTÍNEZ",
+          "bold": true
+        },
+        {
+          "text": " – Higienista bucodental."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "LOLA RAMÓN",
+          "bold": true
+        },
+        {
+          "text": " – Directora de administración."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/398e19d14e7eea954ff0392287d9f8f8ea08174ccad608142b0a41e7f71406e8.webp",
+      "alt": "",
+      "width": 819,
+      "height": 1024
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2023-04-24T07:52:33+00:00",
+  "cover": "/media/32aae3d9a093adff8bf21d8167c729d02b249376e7ed5cc7de914844d244eb68.webp"
+}

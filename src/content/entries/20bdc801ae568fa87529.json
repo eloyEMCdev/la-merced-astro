@@ -1,0 +1,94 @@
+{
+  "route": "salud-dental/tips-para-llevar-a-tu-hijo-al-dentista",
+  "title": "Tips para llevar a tu hijo al dentista - Clínica la Merced",
+  "seoTitle": "Tips para llevar a tu hijo al dentista - Clínica la Merced",
+  "description": "Llevar por primera vez a los peques al dentista no suele ser una tarea fácil.",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Tips para llevar a tu hijo al dentista."
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Llevar por primera vez a los peques al dentista no suele ser una tarea fácil. "
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "images": [
+        {
+          "type": "image",
+          "src": "/media/2719b50deb4d174c889a977696eacab340ef27a9e208eae1344d6d2fbd42dc2e.webp",
+          "alt": "niños_cómodos_dentista"
+        },
+        {
+          "type": "image",
+          "src": "/media/8192ecd9d9a60375f5e5e4c214033f42e1487d3b4ba40d58ce69ad91e42dd46a.webp",
+          "alt": "niños_cómodos_dentista2"
+        },
+        {
+          "type": "image",
+          "src": "/media/4409cd4570f14fae6e48205bf13b186d838e1d6309ccf08e080685886698657d.webp",
+          "alt": "niños_cómodos_dentista3"
+        },
+        {
+          "type": "image",
+          "src": "/media/1d57863f8e7c3735c72afc24460e52c64e73637e138f002255b6f46f6c385f08.webp",
+          "alt": "solicita cita"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Por ello, queremos daros unas pequeñas recomendaciones para ayudar a los chiquitines a empezar a familiarizarse con el dentista e inculcarles la importancia del cuidado de la salud bucal."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Háblale de nuestra sala infantil en la que hemos instalado 𝐮𝐧𝐚 𝐦𝐞𝐬𝐚 𝐭á𝐜𝐭𝐢𝐥 𝐝𝐞 𝐣𝐮𝐞𝐠𝐨𝐬, en la que pueden participar hasta cuatro usuarios simultáneos, con juegos didácticos y divertidos para diferentes edades. Una solución interactiva que nos ha permitido crear una estancia agradable y unas esperas más divertidas, haciendo que las visitas sean un momento relajado, alegre y entretenido."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si tienes cualquier duda, ¡consúltanos!",
+          "href": "/contacto/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2022-08-28T09:25:39+00:00",
+  "cover": "/media/3f2db447f1ba94300d2ec2c063506b45d5677a4b3128590dc261ccccd7ef4e44.webp"
+}

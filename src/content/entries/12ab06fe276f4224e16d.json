@@ -1,0 +1,132 @@
+{
+  "route": "salud-dental/que-problema-puede-causar-una-caries",
+  "title": "¿Qué problema puede causar una caries? - Clínica la Merced",
+  "seoTitle": "¿Qué problema puede causar una caries? - Clínica la Merced",
+  "description": "¡Cuidado con las caries! Protege tu sonrisa y tu salud bucal",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Qué problemas puede causar una caries?"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "¡Cuidado con las caries! Protege tu sonrisa y tu salud bucal"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "La salud bucal es un aspecto fundamental de nuestro bienestar general, y uno de los problemas más comunes que enfrentamos es la temida caries. Estas pequeñas cavidades en los dientes pueden causar una serie de complicaciones que van más allá de un simple dolor. Es por eso que hoy queremos hablarte sobre la importancia de prevenir y tratar las caries a tiempo, para mantener una sonrisa radiante y una boca saludable."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Las caries son el resultado de una combinación de factores, entre ellos, la presencia de bacterias en la boca, la ingesta frecuente de alimentos y bebidas azucaradas, una higiene bucal deficiente y la falta de visitas regulares a La Merced clínica dental. Estas bacterias se alimentan de los azúcares presentes en nuestra dieta y producen ácidos que dañan el esmalte dental, abriendo paso a la formación de caries."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "El problema con las caries es que, en sus etapas iniciales, suelen ser asintomáticas, lo que significa que podemos tener una caries sin saberlo. A medida que avanzan, pueden causar dolor, sensibilidad y otros problemas más graves, como infecciones e incluso la pérdida de dientes. Por eso es crucial adoptar medidas preventivas y actuar de manera temprana ante cualquier signo de caries."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/de571f7768f1e02c311582181d2e85685638e62aa8300e5ad82e83268fe488af.webp",
+      "alt": "",
+      "width": 819,
+      "height": 1024,
+      "caption": "LA MERCED clínica dental"
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Una caries puede causar varios problemas en la salud bucal. Aquí te menciono algunos:"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        [
+          {
+            "text": "Dolor: Una caries puede provocar dolor en el diente afectado, especialmente cuando se consume alimentos o bebidas calientes, frías o azucaradas. Este dolor puede variar en intensidad y duración."
+          }
+        ],
+        [
+          {
+            "text": "Sensibilidad dental: Las caries pueden hacer que los dientes se vuelvan sensibles al calor, al frío e incluso al tacto. Esta sensibilidad puede dificultar el consumo de alimentos y bebidas en ciertos casos."
+          }
+        ],
+        [
+          {
+            "text": "Infección: Si la caries no se trata a tiempo, puede llegar a afectar el nervio del diente y causar una infección en la pulpa dental. Esto puede resultar en un dolor intenso, hinchazón y la formación de un absceso dental."
+          }
+        ],
+        [
+          {
+            "text": "Daño en el esmalte dental: Las caries comienzan afectando el esmalte dental, que es la capa externa y protectora del diente. Si no se trata, la caries puede avanzar y debilitar el esmalte, lo que lleva a un mayor riesgo de fracturas y daños más severos en el diente."
+          }
+        ],
+        [
+          {
+            "text": "Pérdida del diente: En casos avanzados, una caries no tratada puede llevar a la pérdida del diente afectado. Esto puede afectar la masticación, el habla y la apariencia estética de una persona."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Por lo tanto, es importante mantener una buena higiene bucal, visitarnos regularmente y tratar las caries de manera oportuna para prevenir estos problemas y preservar la salud de los dientes."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si tienes cualquier duda, ¡consúltanos!",
+          "href": "/contacto/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2023-05-16T07:25:53+00:00",
+  "cover": "/media/9f957e59ff28987cf29335b6c30edb9c1469b56968fa5a5e45a321ca54ce2b9b.webp"
+}

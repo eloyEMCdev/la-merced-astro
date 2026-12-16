@@ -1,0 +1,146 @@
+{
+  "route": "salud-dental/ferula-de-descarga-2",
+  "title": "Férula de descarga - Clínica la Merced",
+  "seoTitle": "Férula de descarga - Clínica la Merced",
+  "description": "El bruxismo es una condición en la que una persona aprieta o rechina los dientes de manera involuntaria, generalmente durante la noche mientras duerme. El",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Qué es el bruxismo?"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "El bruxismo es una condición en la que una persona aprieta o rechina los dientes de manera involuntaria, generalmente durante la noche mientras duerme. El bruxismo puede tener varias causas, incluyendo el estrés, la ansiedad, la mala alineación de los dientes o la mandíbula, y ciertos medicamentos."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/67197b43769d0c2ad234e3cd09744f3cefcd1d32371d2a066d58b677643fd830.webp",
+      "alt": "",
+      "width": 819,
+      "height": 1024,
+      "caption": "LA MERCED clínica dental"
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "El bruxismo puede causar dolor de cabeza, dolor de mandíbula y oídos, y desgaste dental. Si el bruxismo no se trata, también puede provocar daño permanente en los dientes y otros problemas de salud bucal."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "El tratamiento del bruxismo depende de la causa subyacente y puede incluir terapia conductual, el uso de protectores bucales nocturnos, y la corrección de la alineación dental o de la mandíbula. Es importante abordar el bruxismo lo antes posible para prevenir daños adicionales en los dientes y mantener una buena salud bucal."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Férula de descarga"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "La férula de descarga es un dispositivo dental que se utiliza para tratar el bruxismo. Esta férula se coloca en la boca antes de dormir y actúa como un amortiguador entre los dientes superiores e inferiores, evitando el rechinamiento y el apretamiento involuntario de los dientes durante la noche."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "El uso de la férula de descarga ayuda a proteger los dientes del desgaste y la fractura causados por el bruxismo, y también puede aliviar los dolores de cabeza y mandibulares asociados con esta condición."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si crees que padeces bruxismo en "
+        },
+        {
+          "text": "La Merced clínica dental ",
+          "href": "/contacto/",
+          "bold": true
+        },
+        {
+          "text": " evaluaremos exhaustivamente tu salud bucal y realizaremos una evaluación del bruxismo. Examinaremos los dientes y la mandíbula para determinar si la férula de descarga es la mejor opción de tratamiento."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si determinamos que la férula de descarga es necesaria, realizaremos un "
+        },
+        {
+          "text": "escaneo intraoral para obtener una imagen digital tridimensional de la boca, con la que obtendremos"
+        },
+        {
+          "text": " mayor precisión, menos incomodidad y tiempo de tratamiento más rápido."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "A partir de la imagen digital tridimensional de la boca, se diseñará la férula dental utilizando un software especializado. S"
+        },
+        {
+          "text": "e fabrica la férula utilizando técnicas de impresión 3D. La "
+        },
+        {
+          "text": "ajustaremos y probaremos en la boca para asegurar que se ajusta correctamente y se siente cómoda. Finalmente, daremos instrucciones sobre cómo usar y cuidar adecuadamente la férula."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si tienes cualquier duda, ¡consúltanos!",
+          "href": "/contacto/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2023-02-28T07:15:24+00:00",
+  "cover": "/media/863dded208fe4ba79af4018f6e9e1dd6407744859e1df3fb683633b6b8c48df6.webp"
+}

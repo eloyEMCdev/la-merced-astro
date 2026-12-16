@@ -1,0 +1,151 @@
+{
+  "route": "salud-dental/ferula-de-descarga",
+  "title": "Férula de descarga - Clínica la Merced",
+  "seoTitle": "Férula de descarga - Clínica la Merced",
+  "description": "El bruxismo es la acción inconsciente de apretar o rechinar los dientes. Es un movimiento involuntario de los músculos masticatorios que se produce",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Cómo sé si necesito una férula de descarga?"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "El bruxismo es la acción inconsciente de apretar o rechinar los dientes. Es un movimiento involuntario de los músculos masticatorios que se produce normalmente cuando dormimos, es un esfuerzo físico o actividades que requieren concentración."
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "images": [
+        {
+          "type": "image",
+          "src": "/media/5e28d4f17b16b5782538c76e82715285040dde57f15b306ab6af97f07a5e701d.webp",
+          "alt": "Férula"
+        },
+        {
+          "type": "image",
+          "src": "/media/836adc648ffa182ee1b9bfb5d383c34406703a596e30f17c2b45a9bad17063c3.webp",
+          "alt": "Ferula_11"
+        },
+        {
+          "type": "image",
+          "src": "/media/b8ea626acfa1c6cd0740639287deed4dab8ec6345bac4c67f9646a60657a7ee7.webp",
+          "alt": "Férula_12"
+        },
+        {
+          "type": "image",
+          "src": "/media/beb8ce19b5a1fb3bcbddde4b1bde8c41d47f6068ffd04fa4e0d3e76a7237ff1d.webp",
+          "alt": "Férula_13"
+        },
+        {
+          "type": "image",
+          "src": "/media/384277e0d1134f452156f4d765d4ac38f1d82c1a21ae52ccc14b69f40d11de3a.webp",
+          "alt": "Férula_14"
+        },
+        {
+          "type": "image",
+          "src": "/media/43c2d633026f94f65f62ec95c2980b820638658767a807ff5155e9ee8915f13d.webp",
+          "alt": "Férula_15"
+        },
+        {
+          "type": "image",
+          "src": "/media/2d5e12709af509291dd66eced75d4caedaceda7a5531d8df0dfda26c0b7d3e39.webp",
+          "alt": "Férula_16"
+        },
+        {
+          "type": "image",
+          "src": "/media/f289b391051b3faa53271a769cd1a4779f0c3350a484e228e1ffe3a329804106.webp",
+          "alt": "Férula_17"
+        },
+        {
+          "type": "image",
+          "src": "/media/d18238826377164157161c61096845df31864cb4591b329ef5e858c4a4618a27.webp",
+          "alt": "Férula_18"
+        },
+        {
+          "type": "image",
+          "src": "/media/da7ba138f557e4a052d96b7b26eb038c2ef8d9be07c2a36cedc79be37035879e.webp",
+          "alt": "Férula_19"
+        },
+        {
+          "type": "image",
+          "src": "/media/317a02a3d8c4bf4e09fd5523a87ceff03378b620c42accf12625764c98308b9c.webp",
+          "alt": "Férula_20"
+        },
+        {
+          "type": "image",
+          "src": "/media/c8027693b10e5ffde5a193883b695fc792c2e02605ff7fb766efbb35baef38c3.webp",
+          "alt": "Vapear y tu salud bucodental"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Cómo tratar el bruxismo?"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Para tratar el bruxismo y aliviar sus síntomas existen diferentes tratamientos, y el más habitual es el uso de las férulas de descarga."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "La férula de descarga es un protector dental que tiene como objetivo impedir que los dientes de la arcada superior e inferior contacten. Tiene muchos beneficios: ayuda a relajar los músculos mandibulares, protege los dientes frente al desgaste y protege la articulación temporomandibular. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Debe usarse de manera continuada cada noche. Son diseñadas y fabricadas a medida y deben revisarse y ajustarse periódicamente."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si tienes cualquier duda, ¡consúltanos!",
+          "href": "/contacto/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2022-12-07T09:16:13+00:00",
+  "cover": "/media/510be7e782de02936cfd69427eeb1e64aacd57ec288df649e556e527ce10e025.webp"
+}

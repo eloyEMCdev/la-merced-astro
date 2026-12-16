@@ -1,0 +1,207 @@
+{
+  "route": "salud-dental/afecta-el-cambio-de-hora-a-nuestra-salud-bucodental",
+  "title": "¿Afecta el cambio de hora a nuestra salud bucodental? - Clínica la Merced",
+  "seoTitle": "¿Afecta el cambio de hora a nuestra salud bucodental? - Clínica la Merced",
+  "description": "La primavera comenzó, de forma oficial, este lunes, 20 de marzo, a las 22.24h.,y como ya sabes, en unos días tendremos que modificar nuestros relojes.",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Afecta el cambio de hora a nuestra salud bucodental?"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "La"
+        },
+        {
+          "text": " primavera ",
+          "bold": true
+        },
+        {
+          "text": "comenzó, de forma oficial, este lunes, 20 de marzo, a las 22.24h.,y como ya sabes, en unos días tendremos que modificar nuestros relojes."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Como es habitual, el primer "
+        },
+        {
+          "text": "cambio de hora",
+          "bold": true
+        },
+        {
+          "text": " del año se produce el "
+        },
+        {
+          "text": "último domingo del mes de marzo.",
+          "bold": true
+        },
+        {
+          "text": "En concreto, los relojes tendrán que ajustarse a"
+        },
+        {
+          "text": " las 02:00 h. ",
+          "bold": true
+        },
+        {
+          "text": "de la madrugada del "
+        },
+        {
+          "text": "sábado 25 ",
+          "bold": true
+        },
+        {
+          "text": "al"
+        },
+        {
+          "text": " domingo 26 de marzo. ",
+          "bold": true
+        },
+        {
+          "text": "Se adelanta una hora, a las "
+        },
+        {
+          "text": "02:00 h. ",
+          "bold": true
+        },
+        {
+          "text": "pasará a ser"
+        },
+        {
+          "text": " las 3:00 h.",
+          "bold": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/694830e330c97c37370d5470ced06c02602740e7f8ace5a0bf286ca82d19dc84.webp",
+      "alt": "",
+      "width": 819,
+      "height": 1024,
+      "caption": "LA MERCED clínica dental"
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Cómo afecta a nuestra salud bucodental el cambio de hora?"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "El cambio de hora puede afectar nuestra salud bucodental de varias maneras. Uno de los efectos más notables es el "
+        },
+        {
+          "text": "cambio en los patrones de sueño,",
+          "bold": true
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "que puede afectar nuestra higiene bucal y la salud de nuestras encías y dientes.",
+          "bold": true
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Cuando estamos cansados o estresados, podemos ser más propensos a saltarnos nuestra rutina de cuidado bucal, como cepillarnos los dientes y usar hilo dental regularmente. Esto puede aumentar el "
+        },
+        {
+          "text": "riesgo de caries, enfermedades de las encías y mal aliento.",
+          "bold": true
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Además, el cambio de hora puede afectar nuestros "
+        },
+        {
+          "text": "niveles de energía y estado de ánimo,",
+          "bold": true
+        },
+        {
+          "text": " lo que también puede influir en nuestros "
+        },
+        {
+          "text": "hábitos alimentarios y el consumo de bebidas",
+          "bold": true
+        },
+        {
+          "text": " que pueden ser perjudiciales para nuestros dientes, como los refrescos y los zumos de frutas azucarados."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Por lo tanto, "
+        },
+        {
+          "text": "es importante mantener una buena higiene bucal y mantener una dieta saludable y equilibrada,",
+          "bold": true
+        },
+        {
+          "text": " independientemente de la hora del día o la temporada del año. También es recomendable visitar "
+        },
+        {
+          "text": "LA MERCED clínica dental",
+          "href": "/contacto/",
+          "bold": true
+        },
+        {
+          "text": " regularmente para detectar y tratar cualquier problema dental a tiempo."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si tienes cualquier duda, ¡consúltanos!",
+          "href": "/contacto/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2023-03-22T11:15:29+00:00",
+  "cover": "/media/f54396ac6cd8d5cdc69d1b7e8ce8740f3d0d37b9fade0a6cc4b640a93ce8ea08.webp"
+}

@@ -1,0 +1,93 @@
+{
+  "route": "salud-dental/el-mejor-momento-para-visitar-a-un-dentista-es-cuando-no-te-duele-nada",
+  "title": "El mejor momento para visitar a un dentista es cuando no te duele nada. - Clínica la Merced",
+  "seoTitle": "El mejor momento para visitar a un dentista es cuando no te duele nada. - Clínica la Merced",
+  "description": "Una revisión dental regular es importante porque ayuda a mantener los dientes y las encías saludables.  Lo ideal es realizar una visita dental al menos",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "El mejor momento para visitarnos es cuando no te duele nada."
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Una revisión dental regular es importante porque ayuda a mantener los dientes y las encías saludables. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Lo ideal es realizar una visita dental al menos una vez al año o incluso una cada 6 meses. Aun así es recomendable seguir el criterio del profesional según la situación de cada uno."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/7a418ddcc54753901da3c4a6fd2b82c92f398c19bd653c352b7e6606338c467d.webp",
+      "alt": "",
+      "width": 1024,
+      "height": 1024,
+      "caption": "LA MERCED clínica dental"
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Estas visitas regulares al dentista consisten principalmente en una revisión y examen de la boca revisando si hay caries, placa o sarro en algún diente. Si el profesional viera necesario se realizaría un examen radiográfico que permite ver lo que sucede en la parte interna de los dientes para encontrar y diagnosticar problemas que pueden ser invisibles a simple vista."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "En el caso de necesitarlo. se concertaría una segunda cita para la realización de una limpieza dental que consiste en retirar el sarro acumulado entre los dientes, seguida de un pulido que eliminará las manchas superficiales presentes en los dientes."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Los problemas orales pueden desarrollarse y progresar extremadamente rápido, muchas veces sin que se perciba sintomatología alguna, por ello, visitar al dentista con regularidad y seguir las buenas prácticas diarias de higiene bucal en el hogar, ayudan a mantener los dientes y las encías sanos."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si tienes cualquier duda, ¡consúltanos!",
+          "href": "/contacto/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2022-08-28T09:51:50+00:00",
+  "cover": "/media/a6d5b69594c78e0c4dc0d2f0c6b489c3cd753b93bc73573ab6d3e682e8f372b1.webp"
+}

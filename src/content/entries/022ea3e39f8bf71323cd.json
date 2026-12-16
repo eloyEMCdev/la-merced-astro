@@ -1,0 +1,138 @@
+{
+  "route": "salud-dental/el-color-de-la-lengua-se-relaciona-con-tu-salud",
+  "title": "El color de la lengua se relaciona con tu salud - Clínica la Merced",
+  "seoTitle": "El color de la lengua se relaciona con tu salud - Clínica la Merced",
+  "description": "El color de la lengua puede proporcionar cierta información sobre la salud de nuestro cuerpo. Una lengua sana suele ser rosada y tener una capa blanca fina en",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "El color de la lengua se relaciona con tu salud."
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "El color de la lengua puede proporcionar cierta información sobre la salud de nuestro cuerpo. Una lengua sana suele ser rosada y tener una capa blanca fina en su superficie. Sin embargo, el color de la lengua puede variar dependiendo de diversos factores, como la alimentación, la medicación o algunas enfermedades."
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "images": [
+        {
+          "type": "image",
+          "src": "/media/1683d566eae8d46a5020a76bdd719e4f90c31afd9e89d62fc2d95c03ffc61aac.webp",
+          "alt": "Colores de la lengua y tu salud."
+        },
+        {
+          "type": "image",
+          "src": "/media/d90231674e847c85a5a2c993e10be4a5328887e7dce110114bbe1262e689b74f.webp",
+          "alt": "Colores de la lengua y tu salud."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "El color, superficie y textura de la lengua, pueden verse alterados como consecuencia de una lesión, una higiene oral deficiente o medicamentos, déficit de vitaminas, o una enfermedad…"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Una lengua sana debe tener color rosa pálido, apariencia suave, debe estar limpia, húmeda y brillante, con unas pequeñas protuberancias (papilas) en su superficie que son las responsables del sentido del gusto."
+          }
+        ],
+        [
+          {
+            "text": "Una lengua partida puede ser her hereditario y benigno pero también estrés o diabetes."
+          }
+        ],
+        [
+          {
+            "text": "Una lengua con heridas, si no te mordiste puede ser herpes."
+          }
+        ],
+        [
+          {
+            "text": "Una lengua con capa blanca y pegajosa es causada por la aparición de infecciones. Posibles causas: Candidiasis oral (hongos), liquen plano oral, leocaplasia, mala higiene oral, tabaco, alcohol, sequedad bucal, respirar por la boca, deshidratación, sífilis, problemas de estómago, enfermedades hepáticas."
+          }
+        ],
+        [
+          {
+            "text": "Lengua demasiado roja. Deficiencia de ácido fólico, vitamina B12 o hierro. También puede ser fiebre, enfermedad de Kawasaki, escarlatina…"
+          }
+        ],
+        [
+          {
+            "text": "Una lengua con mancha roja puede significar problemas en el corazón."
+          }
+        ],
+        [
+          {
+            "text": "Una lengua marrón o con manchas negras puede estar relacionado con una higiene oral deficiente, sequedad bucal, tabaco, toma de antibióticos, algunos colutorios bucales, café, medicamentos que contienen bismuto para problemas de stómago, anemia o en casos extremos leucemia."
+          }
+        ],
+        [
+          {
+            "text": "Una lengua con capa amarilla significa demasiadas bacterias en la boca."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Aunque el color de la lengua no es un diagnóstico definitivo, puede proporcionar pistas importantes sobre nuestra salud. Si tienes alguna preocupación sobre el estado de tu lengua, es recomendable consultar a un médico o a nosotras en "
+        },
+        {
+          "text": "LA MERCED clínica dental",
+          "href": "/contacto/",
+          "bold": true
+        },
+        {
+          "text": " para una evaluación más precisa."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si tienes cualquier duda, ¡consúltanos!",
+          "href": "/contacto/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2023-03-22T08:16:54+00:00",
+  "cover": "/media/d747452d44bcece3e61b9971a4944ed959b5daf8cb6bed70058ccf6cf64e28f7.webp"
+}

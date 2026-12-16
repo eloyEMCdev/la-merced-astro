@@ -1,0 +1,169 @@
+{
+  "route": "salud-dental/evitar-la-erosion-dental-es-posible",
+  "title": "Evitar la erosión dental es posible. - Clínica la Merced",
+  "seoTitle": "Evitar la erosión dental es posible. - Clínica la Merced",
+  "description": "En La Merced Clínica Dental, nos preocupamos por tu salud bucal y queremos brindarte algunos consejos para evitar la erosión dental. ¡Sigue leyendo y descubre",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Evitar la erosión dental es posible."
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "En La Merced Clínica Dental, nos preocupamos por tu salud bucal y queremos brindarte algunos consejos para evitar la erosión dental. ¡Sigue leyendo y descubre cómo proteger tu sonrisa!"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/69e8f38ad7bc21637c95a023c3c67f08870e63b5d88f8cfaaa5ab102b4054ee7.webp",
+      "alt": "",
+      "width": 819,
+      "height": 1024,
+      "caption": "LA MERCED clínica dental"
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Qué es la erosión dental?"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "La erosión dental es un proceso gradual de desgaste del esmalte dental causado principalmente por la exposición frecuente y prolongada a ácidos. El esmalte dental es la capa protectora y más externa de los dientes, y su función es resguardarlos de las bacterias y los daños. Sin embargo, los ácidos presentes en los alimentos, las bebidas y otros factores pueden corroer y debilitar este esmalte, lo que resulta en la erosión dental."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "La erosión dental puede ser el resultado de diferentes factores, como el consumo excesivo de bebidas carbonatadas, jugos cítricos, bebidas deportivas o el abuso de alimentos ácidos. Además, el reflujo ácido, los trastornos alimentarios, el bruxismo (apretar o rechinar los dientes) y el uso inapropiado de productos dentales también pueden contribuir a la erosión dental."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Cuáles son los síntomas?"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Los síntomas de la erosión dental incluyen sensibilidad dental, decoloración de los dientes, bordes ásperos, pérdida de esmalte y aumento del riesgo de caries. Es importante tratar la erosión dental a tiempo, ya que, si no se aborda, puede provocar complicaciones más graves, como la exposición de la dentina y la necesidad de tratamientos más invasivos, como empastes o coronas."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Cómo podemos prevenirlo?"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Para prevenir la erosión dental, es fundamental tener una buena higiene oral, limitar el consumo de alimentos y bebidas ácidas, utilizar productos dentales con flúor y visitar regularmente al dentista para revisiones y limpiezas profesionales. Asimismo, es esencial mantener una alimentación equilibrada y evitar comportamientos como el rechinar de dientes."
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        [
+          {
+            "text": "Limita el consumo de alimentos y bebidas ácidas: Los alimentos y bebidas con un alto contenido ácido, como los cítricos, los refrescos y el vinagre, pueden erosionar el esmalte dental. Intenta reducir su consumo y enjuaga tu boca con agua después de ingerirlos."
+          }
+        ],
+        [
+          {
+            "text": "Bebe agua: El agua ayuda a neutralizar los ácidos presentes en tu boca y a mantener un equilibrio saludable. Además, estimula la producción de saliva, que es un defensor natural de tus dientes."
+          }
+        ],
+        [
+          {
+            "text": "No te cepilles inmediatamente después de consumir alimentos ácidos: El ácido ablanda el esmalte dental, y cepillarse de inmediato puede dañarlo aún más. Espera al menos 30 minutos antes de cepillarte los dientes para permitir que el esmalte se remineralice."
+          }
+        ],
+        [
+          {
+            "text": "Utiliza un cepillo de dientes de cerdas suaves: Los cepillos de cerdas duras pueden dañar el esmalte dental y contribuir a la erosión. Opta por un cepillo de cerdas suaves y cepíllate los dientes suavemente durante dos minutos, dos veces al día."
+          }
+        ],
+        [
+          {
+            "text": "Usa pasta dental con flúor: El flúor fortalece el esmalte dental y ayuda a prevenir la erosión. Elige una pasta dental con flúor y asegúrate de que tenga el sello de aprobación de tu asociación dental local."
+          }
+        ],
+        [
+          {
+            "text": "Evita el rechinar de dientes: El bruxismo, el hábito de apretar o rechinar los dientes, puede desgastar el esmalte y contribuir a la erosión dental. Si sufres de bruxismo, habla con tu dentista para obtener un protector bucal que proteja tus dientes durante la noche."
+          }
+        ],
+        [
+          {
+            "text": "Programa revisiones regulares: Visitar a tu dentista de confianza en La Merced Clínica Dental es fundamental para mantener una buena salud bucal. Tu dentista puede detectar signos tempranos de erosión dental y ofrecerte un plan de tratamiento adecuado."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Recuerda, la prevención es la clave para evitar la erosión dental. Sigue estos consejos y mantén una buena higiene oral para preservar tu sonrisa radiante y saludable. Si tienes alguna pregunta o necesitas asesoramiento adicional, no dudes en visitarnos en La Merced Clínica Dental. ¡Estaremos encantados de ayudarte a cuidar de tu salud bucal!"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si tienes cualquier duda, ¡consúltanos!",
+          "href": "/contacto/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2023-07-13T08:02:21+00:00",
+  "cover": "/media/65a9d1163b56a88d481e16a5c442de4b05e21c34331aa6a566b19f478ccb5e9b.webp"
+}

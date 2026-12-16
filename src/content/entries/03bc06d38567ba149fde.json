@@ -1,0 +1,340 @@
+{
+  "route": "salud-dental/conoces-las-enfermedades-de-las-encias",
+  "title": "¿Conoces las enfermedades de las encías? - Clínica la Merced",
+  "seoTitle": "¿Conoces las enfermedades de las encías? - Clínica la Merced",
+  "description": "Aunque cuides al máximo la salud de tus dientes, es fundamental que también pongas el foco de 𝐚𝐭𝐞𝐧𝐜𝐢ó𝐧 𝐞𝐧 𝐭𝐮𝐬 𝐞𝐧𝐜í𝐚𝐬.",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Conoces las enfermedades de las encías?"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "No olvides cuidar tus encías tanto como tus dientes."
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Aunque cuides al máximo la salud de tus dientes, es fundamental que también pongas el foco de 𝐚𝐭𝐞𝐧𝐜𝐢ó𝐧 𝐞𝐧 𝐭𝐮𝐬 𝐞𝐧𝐜í𝐚𝐬."
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "images": [
+        {
+          "type": "image",
+          "src": "/media/90628b0b12b9f9673a0a57f013c759acc446afa41584119652245bb236437376.webp",
+          "alt": "Enfermedades encías"
+        },
+        {
+          "type": "image",
+          "src": "/media/8eafca1257bf3fea61a8623e2a17bb811447a3922dc89ad2f6df6d73c5778d6d.webp",
+          "alt": "Enfermedades_encias2"
+        },
+        {
+          "type": "image",
+          "src": "/media/16c255d3fcfa22a62186f19e72891afa485399bf39bd1b79d3b003d37c74b5a4.webp",
+          "alt": "Enfermedades_encias3"
+        },
+        {
+          "type": "image",
+          "src": "/media/8cf931933214b12293a8438f8ee2a55ba6f261fe15cc7927cecfe6a8e869c7bf.webp",
+          "alt": "Enfermedades_encias4"
+        },
+        {
+          "type": "image",
+          "src": "/media/a8d53cc0f04652992aab86b134529c16333368df0434c500d0f77e228f67eaa9.webp",
+          "alt": "Enfermedades_encias5"
+        },
+        {
+          "type": "image",
+          "src": "/media/e15cd704de8038ab20372d40d378f0305865b84d09c41dcc0083a84b3b6221f4.webp",
+          "alt": "Enfermedades_encias6"
+        },
+        {
+          "type": "image",
+          "src": "/media/3beff9db31ff9a1c62e173bfefb8699a7e6e5f82d8cbad5d62f56438c43c9b6b.webp",
+          "alt": "Enfermedades_encias7"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Cuáles son las enfermedades de las encías?"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Las enfermedades de las encías son aquellas producidas por la acumulación del sarro y de la placa bacteriana en las encías."
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Gingivitis, si la inflamación ocurre en las encías."
+          }
+        ],
+        [
+          {
+            "text": "Periodontitis, cuando la inflamación ocurre en los huesos que recubren los dientes."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "El tejido blando que cubre la raíz de tus piezas es bastante delicado, por lo que es fundamental no descuidarlo. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Por ello, te recomendamos 𝐜𝐞𝐩𝐢𝐥𝐥𝐚𝐫𝐥𝐨 𝐚 𝐝𝐢𝐚𝐫𝐢𝐨 𝐝𝐞 𝐟𝐨𝐫𝐦𝐚 𝐬𝐮𝐚𝐯𝐞 𝐩𝐞𝐫𝐨 𝐞𝐱𝐡𝐚𝐮𝐬𝐭𝐢𝐯𝐚𝐦𝐞𝐧𝐭𝐞. Y, si notas cualquier síntoma extraño en tus encías, como inflamación, enrojecimiento, sangrado continuado o, incluso, una ligera retracción, es importante que te pongas en contacto con nosotras."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "La prevención es la clave ante una enfermedad Periodontal."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Cuáles son las características?"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Gingivitis"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Es una inflamación reversible de las encías."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Sus características clínicas son:"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Cambio en su color."
+          }
+        ],
+        [
+          {
+            "text": "Inflamación de la línea de las encías."
+          }
+        ],
+        [
+          {
+            "text": "Sangrado durante la limpieza."
+          }
+        ],
+        [
+          {
+            "text": "La profundidad de las grietas de las encías no debe exceder los 3 mm."
+          }
+        ],
+        [
+          {
+            "text": "Las adherencias de las encías permanecen sin cambios."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Periodontitis"
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Destrucción irreversible de los tejidos periodontales."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Sus características clínicas son:"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Encía inflamada."
+          }
+        ],
+        [
+          {
+            "text": "Sangrado en el cepillado."
+          }
+        ],
+        [
+          {
+            "text": "Destrucción del epitelio de unión y pérdida de adhesión gingival."
+          }
+        ],
+        [
+          {
+            "text": "Pérdida de hueso alveolar."
+          }
+        ],
+        [
+          {
+            "text": "Movilidad dentaria y dientes flojos."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Factores que las potencias..."
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Higiene dental deficiente."
+          }
+        ],
+        [
+          {
+            "text": "Consumo de tabaco."
+          }
+        ],
+        [
+          {
+            "text": "Mal nutrición."
+          }
+        ],
+        [
+          {
+            "text": "Mal posición dental."
+          }
+        ],
+        [
+          {
+            "text": "Enfermedades crónicas / diabetes."
+          }
+        ],
+        [
+          {
+            "text": "Inmunodeficiencias."
+          }
+        ],
+        [
+          {
+            "text": "Alteraciones hormonales."
+          }
+        ],
+        [
+          {
+            "text": "Fármacos."
+          }
+        ],
+        [
+          {
+            "text": "Factores genéticos."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si tienes dudas ¡consúltanos!",
+          "href": "/contacto/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2022-10-24T16:56:05+00:00",
+  "cover": "/media/742dbc9384a99671a2977cd7dbe7eb180d68200f99245befcab414356cf0e726.webp"
+}

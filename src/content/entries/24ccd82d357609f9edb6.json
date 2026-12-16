@@ -1,0 +1,134 @@
+{
+  "route": "salud-dental/flemon-dental",
+  "title": "Flemón dental - Clínica la Merced",
+  "seoTitle": "Flemón dental - Clínica la Merced",
+  "description": "Se trata de una patología que suele provocar un dolor muy intenso. El flemón dental es una constante consulta en la clínica y la mayoría llega a ser motivo de",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "FLEMÓN DENTAL"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Por qué aparece y cómo podemos curarlo?"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "image",
+      "src": "/media/a943f7a746a0e4d0db8c8d92008921784300e39982d4f27824438b5ecebcb639.webp",
+      "alt": "",
+      "width": 1024,
+      "height": 1024,
+      "caption": "LA MERCED clínica dental"
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Se trata de una patología que suele provocar un dolor muy intenso."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "El flemón dental es una constante consulta en la clínica y la mayoría llega a ser motivo de urgencia."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "¿por qué se producen?"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "El flemón es una infección del diente o de los tejidos que lo rodean que puede originar la pérdida del diente si no se trata a tiempo."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Es un cúmulo de pus o de material infectado que se produce junto a un diente o muela que no logra encontrar salida. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Las variadas causas por las que se producen son las siguientes:"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "-Caries no tratada."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "-Traumatismos: cuando un diente se rompe o sufre un golpe (sin llegar a romperse) se puede dañar el nervio provocando una necrosis pulpar con presencia de flemón. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "-Los pacientes que tienen enfermedad periodontal grave y no están en tratamiento tienen flemones alrededor del diente y tienen riesgo de que se produzca una pérdida de la pieza."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si tienes cualquier duda, ¡consúltanos!",
+          "href": "/contacto/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2022-08-19T09:51:56+00:00",
+  "cover": "/media/fbfe9b594a89c5897528f2b114a78b7bd0bfef9f678ec84ea3346e2b9683d7e0.webp"
+}

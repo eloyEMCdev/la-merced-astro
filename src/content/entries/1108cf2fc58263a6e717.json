@@ -1,0 +1,88 @@
+{
+  "route": "salud-dental/la-saliva",
+  "title": "La saliva. - Clínica la Merced",
+  "seoTitle": "La saliva. - Clínica la Merced",
+  "description": "La saliva es fundamental para mantener los tejidos húmedos y favorecer la limpieza bucal.",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "La saliva."
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "La saliva es fundamental para mantener los tejidos húmedos y favorecer la limpieza bucal."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/e1cfd839d98721b74d6e85b088dc1f0c408ec38291d0cda0818138868c63ceab.webp",
+      "alt": "",
+      "width": 1024,
+      "height": 1024,
+      "caption": "LA MERCED clínica dental"
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "La falta de saliva conlleva a una mayor propensión de desarrollar caries, dificultad para saborear los alimentos, tragar o incluso hablar, boca pastosa, sequedad de garganta, labios agrietados, lengua áspera y mal aliento."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si bien la cantidad de saliva es importante, también lo es la calidad de la misma, ya que cada uno de sus componentes desempeña una serie de funciones."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Existen una serie de situaciones fisiológicas que reducen la secreción salival como son la edad, el número de dientes presentes en la boca, el sexo, el peso corporal o el momento del día."
+        }
+      ]
+    },
+    {
+      "type": "divider"
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si tienes cualquier duda, ¡consúltanos!",
+          "href": "/contacto/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2022-08-18T11:44:44+00:00",
+  "cover": "/media/d67bb8590a245b2491d97f1619524a9cbc2cd0bf1ac6f9def2f3add1d5310753.webp"
+}

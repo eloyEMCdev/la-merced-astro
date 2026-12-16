@@ -1,0 +1,123 @@
+{
+  "route": "salud-dental/mantener-la-higiene-de-tu-boca",
+  "title": "Mantener la higiene de tu boca - Clínica la Merced",
+  "seoTitle": "Mantener la higiene de tu boca - Clínica la Merced",
+  "description": "Tips de La Merced Clínica Dental.",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Cómo mantener la higiene de tu boca?"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tips de "
+        },
+        {
+          "text": "La Merced Clínica Dental.",
+          "href": "/",
+          "bold": true
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Cepillarte muy fuerte NO hará que tus dientes queden más limpios."
+          }
+        ],
+        [
+          {
+            "text": "Tener disciplina con tu higiene bucal es mejor que endeudarte para corregir consecuencias."
+          }
+        ],
+        [
+          {
+            "text": "Humedecer tu cepillo antes de cepillarte es tan eficiente como mojar la escoba para barrer."
+          }
+        ],
+        [
+          {
+            "text": "Cepillarte sin usar hilo dental es como bañarse sin jabón."
+          }
+        ],
+        [
+          {
+            "text": "Debes cepillarte para eliminar la suciedad, no para eliminar el mal aliento."
+          }
+        ],
+        [
+          {
+            "text": "No olvides limpiar tu lengua frotando suavemente desde el fondo hasta la punta con un cepillo de dientes o un raspador de dientes."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si tienes dudas ¡consúltanos!"
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "images": [
+        {
+          "type": "image",
+          "src": "/media/4b98b2fa242b2e05002be50b07c658f144fd9d70820d6952f2eb997958fa7dfc.webp",
+          "alt": "Higiene boca1"
+        },
+        {
+          "type": "image",
+          "src": "/media/2a86b354ec3602daccc9f526c65d3b94ea026ff28747d7fb68aa6fd4da974de2.webp",
+          "alt": "Higiene boca2"
+        },
+        {
+          "type": "image",
+          "src": "/media/5ea2f34f567cca1d2d2cbe28491ab382604236bc147a57088e2bac57db6c01c3.webp",
+          "alt": "Higiene boca3"
+        },
+        {
+          "type": "image",
+          "src": "/media/d2931a871fa2f12d6407b855fc71fa270eb866ec229afa5a0c4fd5f2ead2d9fe.webp",
+          "alt": "Higiene boca4"
+        },
+        {
+          "type": "image",
+          "src": "/media/09908f25ea9c0a8a403d5e12b371bd04a4b9a222c2dc76f103beaaa5d48c1ec3.webp",
+          "alt": "Higiene boca5"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2022-08-18T10:27:19+00:00",
+  "cover": "/media/8545c01c675e2ddf861d5641a86fd7c0c7d5aaba2399803492de33bba0f1e93f.webp"
+}

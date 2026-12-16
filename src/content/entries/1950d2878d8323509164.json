@@ -1,0 +1,189 @@
+{
+  "route": "salud-dental/que-enfermedades-son-las-mas-frecuentes-en-ninos",
+  "title": "¿Qué enfermedades son las más frecuentes en niños? - Clínica la Merced",
+  "seoTitle": "¿Qué enfermedades son las más frecuentes en niños? - Clínica la Merced",
+  "description": "En La Merced clínica dental nos preocupamos por la salud bucodental de los más pequeños y queremos explicarte qué enfermedades son las más frecuentes en los",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Qué enfermedades son las más frecuentes en los niños?"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "En "
+        },
+        {
+          "text": "La Merced clínica dental",
+          "bold": true
+        },
+        {
+          "text": " nos preocupamos por la salud bucodental de los más pequeños y queremos explicarte qué enfermedades son las más frecuentes en los niños. Existen varias enfermedades bucodentales que pueden afectar a los niños. Las más comunes son:"
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "images": [
+        {
+          "type": "image",
+          "src": "/media/466f6dd6ce98e69e17a1317df4eb1266a3b3e4d7d36588317a014bf9d20320f5.webp",
+          "alt": "Enfermedades frecuentes niños"
+        },
+        {
+          "type": "image",
+          "src": "/media/ae322020f5c1a88076054d51e7b8a0f28558012635fd0daf24df60158f6ef51f.webp",
+          "alt": "Enfermedades_frecuentes_niños2"
+        },
+        {
+          "type": "image",
+          "src": "/media/366dbfe1f564c667a5c509425e12e1d3033f74adf9d16d079e5fee8a27d1b92a.webp",
+          "alt": "Enfermedades_frecuentes_niños3"
+        },
+        {
+          "type": "image",
+          "src": "/media/1fa8a8730840c0ff8efed19fe5ece7ce953bbb6b4a8e34f687c6d3a1b977abb4.webp",
+          "alt": "Enfermedades_frecuentes_niños4"
+        },
+        {
+          "type": "image",
+          "src": "/media/233ceb0ecddbba19977405a9879029aa16d564ecef97bde3af9830120053f313.webp",
+          "alt": "Enfermedades_frecuentes_niños5"
+        },
+        {
+          "type": "image",
+          "src": "/media/873fa8a96b61512383e0d0e887a21853ddf1d406185a516159b33484e7a235a3.webp",
+          "alt": "Enfermedades_frecuentes_niños6"
+        },
+        {
+          "type": "image",
+          "src": "/media/838b6a538e7aeccf383ac642fc3209f1ae36d9270ed3e1d0c72054c4d5515a9d.webp",
+          "alt": "Enfermedades_frecuentes_niños7"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        [
+          {
+            "text": "Caries dental:",
+            "bold": true
+          },
+          {
+            "text": " Es una enfermedad infecciosa que se produce por la acumulación de bacterias en la superficie dental. Puede afectar a los dientes de leche y a los dientes permanentes de los niños."
+          }
+        ],
+        [
+          {
+            "text": "Enfermedad de las encías:",
+            "bold": true
+          },
+          {
+            "text": " También conocida como "
+          },
+          {
+            "text": "gingivitis",
+            "bold": true
+          },
+          {
+            "text": ", se produce cuando las encías se inflaman debido a la acumulación de placa bacteriana. Si no se trata, puede evolucionar a "
+          },
+          {
+            "text": "periodontitis",
+            "bold": true
+          },
+          {
+            "text": ", una enfermedad más grave que puede provocar la pérdida de piezas dentales."
+          }
+        ],
+        [
+          {
+            "text": "Maloclusión dental:",
+            "bold": true
+          },
+          {
+            "text": " Se produce cuando los dientes están mal alineados o no encajan correctamente. Esto puede dificultar la masticación y la pronunciación, y en algunos casos puede requerir tratamiento ortodóntico."
+          }
+        ],
+        [
+          {
+            "text": "Dientes supernumerarios:",
+            "bold": true
+          },
+          {
+            "text": " Son dientes adicionales que pueden aparecer en la boca de los niños. Pueden causar problemas de alineación dental y pueden requerir extracción."
+          }
+        ],
+        [
+          {
+            "text": "Dientes ausentes:",
+            "bold": true
+          },
+          {
+            "text": " Algunos niños pueden nacer sin ciertos dientes, lo que puede provocar problemas de alineación dental y masticación."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Es importante que los niños visiten "
+        },
+        {
+          "text": "La Merced clínica dental",
+          "href": "/contacto/",
+          "bold": true
+        },
+        {
+          "text": " regularmente para prevenir y tratar estas y otras enfermedades bucodentales. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "También es fundamental que los niños mantengan una buena higiene bucal, cepillando sus dientes al menos dos veces al día y usando hilo dental regularmente."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si tienes cualquier duda, ¡consúltanos!",
+          "href": "/contacto/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2023-02-20T11:30:14+00:00",
+  "cover": "/media/d7253dab1ca0472a36cfd4f0aeb8904694d8aac0d4b221f13ae4cac5b40f9c94.webp"
+}
