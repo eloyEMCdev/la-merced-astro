@@ -1,0 +1,283 @@
+{
+  "route": "salud-dental/por-que-duelen-los-dientes",
+  "title": "¿Por qué duelen los dientes? - Clínica la Merced",
+  "seoTitle": "¿Por qué duelen los dientes? - Clínica la Merced",
+  "description": "El dolor dental puede ser una experiencia extremadamente incómoda y debilitante. El dolor dental puede ser causado por varias razones, incluyendo caries",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Por qué duelen los dientes?"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "El dolor dental puede ser una experiencia extremadamente incómoda y debilitante. El dolor dental puede ser causado por varias razones, incluyendo caries dentales, infecciones dentales, lesiones en los dientes o las encías, o incluso problemas de sinusitis."
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "images": [
+        {
+          "type": "image",
+          "src": "/media/c425d5b2686a30b8086f7a9c3c39e633ad071de562be1cedbf33863e99150bd8.webp",
+          "alt": "¿Por qué duelen los dientes?"
+        },
+        {
+          "type": "image",
+          "src": "/media/f63ce5d1c03a515a3bf20e580310599d696b14eb846904d415e9d41c13e4efec.webp",
+          "alt": "Por_que_duelen_los_dientes2"
+        },
+        {
+          "type": "image",
+          "src": "/media/a559b0267ead235eab67bfa38ac54126491c94f38f25d4a06bbf61d4bfe0329d.webp",
+          "alt": "Por_que_duelen_los_dientes3"
+        },
+        {
+          "type": "image",
+          "src": "/media/9f03f812ef43ddad100b27cb48fd4ada6c733080a3cca11e72c8f70f31da0bd8.webp",
+          "alt": "Por_que_duelen_los_dientes4"
+        },
+        {
+          "type": "image",
+          "src": "/media/0dd6a871be0cd15c832408fca261120c1fef8d5301748836baedb5eeaaa0669c.webp",
+          "alt": "Por_que_duelen_los_dientes5"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Los síntomas pueden incluir dolor punzante, sensibilidad dental, hinchazón y enrojecimiento de las encías, fiebre y dolor de cabeza."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "El tratamiento del dolor dental depende de la causa subyacente del dolor. Si la causa es una caries dental, puede ser necesario un tratamiento dental, como la colocación de una obturación o una corona. Si la causa es una infección dental, puede ser necesario un tratamiento con antibióticos. Los analgésicos también pueden ayudar a aliviar el dolor dental temporalmente."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "La mejor manera de prevenir el dolor dental es mantener una buena higiene dental, que incluye cepillarse los dientes dos veces al día, usar hilo dental diariamente y visitar al dentista regularmente para chequeos y limpiezas."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Cuáles son las causas?"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "El dolor dental puede tener múltiples causas y varía mucho en cuanto a su gravedad."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Entre las causas más frecuentes se encuentran las caries profundas, infecciones y recesiones gingivales, fractura dental, elevada sensibilidad dental, infecciones en la raíz del diente, bruxismo o problemas en la musculatura de la articulación temporomandibular."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Cuándo un dolor es una emergencia?"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Siempre que tengas dolor debes consultarnos para realizar un diagnóstico adecuado. Si experimentas algunos de estos signos, solicita una consulta urgente:"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Hinchazón en la cara o el cuello."
+          }
+        ],
+        [
+          {
+            "text": "Pus visible drenando en la boca, cara o cuello."
+          }
+        ],
+        [
+          {
+            "text": "Ganglio inflamado cerca de un diente infectado."
+          }
+        ],
+        [
+          {
+            "text": "Disminución de la capacidad de abrir o cerrar la boca."
+          }
+        ],
+        [
+          {
+            "text": "Traumatismo en la cara o los dientes."
+          }
+        ],
+        [
+          {
+            "text": "Fiebre o malestar."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si tienes cualquier duda, ¡consúltanos!",
+          "href": "/contacto/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nuestro equipo"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Somos un"
+        },
+        {
+          "text": " equipo",
+          "bold": true
+        },
+        {
+          "text": " con una "
+        },
+        {
+          "text": "dilatada experiencia",
+          "bold": true
+        },
+        {
+          "text": " profesional en las últimas tendencias y técnicas odontológicas. Un patrón continuo de ocupación y devoción a la profesión. Un compromiso de por vida para brindar el tratamiento dental más avanzado y efectivo permite a nuestros pacientes confiar en nuestro profesionalismo y experiencia en un ambiente cómodo y familiar."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "DRA. MAR TORRELLA",
+          "bold": true
+        },
+        {
+          "text": " – Especialista en ortodoncia."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "DRA. MARTINA TRIDUO",
+          "bold": true
+        },
+        {
+          "text": " – Especialista en odontopediatría."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "DRA. LAURA GARCÍA",
+          "bold": true
+        },
+        {
+          "text": " – Especialista en estética dental y diseño de la sonrisa."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "INMA MARTÍNEZ",
+          "bold": true
+        },
+        {
+          "text": " – Higienista bucodental."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "LOLA RAMÓN",
+          "bold": true
+        },
+        {
+          "text": " – Directora de administración."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/398e19d14e7eea954ff0392287d9f8f8ea08174ccad608142b0a41e7f71406e8.webp",
+      "alt": "",
+      "width": 819,
+      "height": 1024
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2023-03-29T07:41:13+00:00",
+  "cover": "/media/9c089b5cd5bb40591ce01187945c81d111c9b5c36ae64762bef79d7107f8d54c.webp"
+}

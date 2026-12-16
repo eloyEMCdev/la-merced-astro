@@ -1,0 +1,142 @@
+{
+  "route": "salud-dental/𝐋𝐀-𝐌𝐄𝐑𝐂𝐄𝐃-𝐜𝐥i𝐧𝐢𝐜𝐚-𝐝𝐞ntal",
+  "title": "𝐋𝐀 𝐌𝐄𝐑𝐂𝐄𝐃 𝐜𝐥í𝐧𝐢𝐜𝐚 𝐝𝐞𝐧𝐭𝐚𝐥 - Clínica la Merced",
+  "seoTitle": "𝐋𝐀 𝐌𝐄𝐑𝐂𝐄𝐃 𝐜𝐥í𝐧𝐢𝐜𝐚 𝐝𝐞𝐧𝐭𝐚𝐥 - Clínica la Merced",
+  "description": "Somos una Clínica Dental en el centro de Valencia, especializada con Ortodoncia de niños, adolescentes y adultos.Especializados en casos complejos y casos",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "image",
+      "src": "/media/84c2a2c8a7f53c2a2a29e5fba6a1cb6492efac98a7b6b7228161594fcfc62744.webp",
+      "alt": "",
+      "width": 1024,
+      "height": 768,
+      "caption": "LA MERCED clínica dental"
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Hola!"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Somos una Clínica Dental en el centro de Valencia, especializada con Ortodoncia de niños, adolescentes y adultos."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Especializados en casos complejos y casos combinados con cirugía ortognática."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Para nuestro equipo de «La Merced clínica dental» es importante ofrecer a cada paciente lo que necesita."
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Cada paciente tiene unas necesidades y un plan de tratamiento diferente. Tratamientos totalmente individualizados donde la clave es el diagnóstico."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Conoce a la"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Dra. Mar Torrella de «La Merced clínica dental»"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "¡Hola!"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Soy "
+        },
+        {
+          "text": "Mar Torrella",
+          "bold": true
+        },
+        {
+          "text": " y practico de manera exclusiva la Ortodoncia, diseño de la sonrisa y terapia «Miofuncional», lo que me permite estar dedicada plenamente a esta especialidad."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Mi pasión por esta profesión me hace sacar mi instinto por aprender y por estar en la vanguardia de la Ortodoncia, lo que me hacen estar en formación continuamente."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Cuento con más de 20 años de experiencia y nuestra clínica está altamente equipada, siempre dando una atención especializada y un servicio de buena calidad."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/dcc095a96db908bb4cb8f2e73240d709063143b8ae956f5090efc11a218e4efe.webp",
+      "alt": "Clínica Dental La Merced Valencia Doctora Mar Torrella Ortodoncias",
+      "width": 768,
+      "height": 1024,
+      "caption": "Dra. Mar Torrella"
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2022-02-12T09:00:45+00:00",
+  "cover": "/media/c176d78023de2a7c46391a6925f45066086666f50ed4d1c289f442b46879a056.webp"
+}

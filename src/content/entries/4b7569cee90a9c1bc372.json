@@ -1,0 +1,126 @@
+{
+  "route": "salud-dental/vapear-y-tu-salud-bucodental",
+  "title": "Vapear y tu salud bucodental - Clínica la Merced",
+  "seoTitle": "Vapear y tu salud bucodental - Clínica la Merced",
+  "description": "El uso de vapers se presenta como una opción a las tradicionales fórmulas del tabaco y que serviría para dejar de fumar. Y no hay nada más alejado de la",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Vapear y tu salud bucodental"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "El daño a las encías, la nueva enfermedad del vapeador."
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "gallery",
+      "images": [
+        {
+          "type": "image",
+          "src": "/media/ed52622b83987edc49c6862fcf66d2f4021804883580dac84d827bfb5ee22607.webp",
+          "alt": "Vapear"
+        },
+        {
+          "type": "image",
+          "src": "/media/66eaade8e48ce555750339f7782cde260186a88e5d59a5b2636d79bc6535ed54.webp",
+          "alt": "Vapear y tu salud bucodental"
+        },
+        {
+          "type": "image",
+          "src": "/media/fc60fb499d60e4626015d5e1e420bbc941147e06cb783479d85abb0d8721c96d.webp",
+          "alt": "Vapear y tu salud bucodental"
+        },
+        {
+          "type": "image",
+          "src": "/media/a7af2ad5b22b11f137f4f98028a64f9f168839600c2ec58d5df97fd0f2db9522.webp",
+          "alt": "Vapear y tu salud bucodental"
+        },
+        {
+          "type": "image",
+          "src": "/media/0a77c92defcfb6fd0673e0034897c4a87bb24727b938fe5324880128ab29f3e5.webp",
+          "alt": "Vapear y tu salud bucodental"
+        },
+        {
+          "type": "image",
+          "src": "/media/51913dc7bf9d039a957577ae0784e5bbf8a7a288d5dd43e76d75ebdfe06df7b2.webp",
+          "alt": "Vapear y tu salud bucodental"
+        },
+        {
+          "type": "image",
+          "src": "/media/c8027693b10e5ffde5a193883b695fc792c2e02605ff7fb766efbb35baef38c3.webp",
+          "alt": "Vapear y tu salud bucodental"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "El uso de vapers se presenta como una opción a las tradicionales fórmulas del tabaco y que serviría para dejar de fumar. Y no hay nada más alejado de la realidad."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Los cigarrillos electrónicos y el vapeo no suponen una alternativa sana al tabaco. No han demostrado eficacia a la hora de dejar de fumar ni han eliminado el daño en los fumadores."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Además de los efectos neumológicos atribuidos a estos productos, un nuevo estudio señala el daño directo en la cavidad oral, en la boca. El uso regular modifica la flora bacteriana de la boca y propicia el desarrollo de la enfermedad de las encías o periodontitis."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Estos productos se publicitan como inocuos, sin embargo suponen un riesgo para la salud, tanto el uso como la exposición al aerosol que emiten. Los datos disponibles hasta ahora apuntan a un posible efecto sobre el aumento de riesgo de cáncer oral y un claro efecto sobre las enfermedades periodontales."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si tienes cualquier duda, ¡consúltanos!",
+          "href": "/contacto/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2022-12-06T19:27:43+00:00",
+  "cover": "/media/a009d9813d0a66a315ca783d0fa18386c03fda7e727a6ee5b51b69f9817d65d7.webp"
+}

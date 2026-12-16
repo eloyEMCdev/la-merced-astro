@@ -1,0 +1,257 @@
+{
+  "route": "salud-dental/mitos-sobre-el-blanqueamiento-dental",
+  "title": "Mitos sobre el blanqueamiento dental - Clínica la Merced",
+  "seoTitle": "Mitos sobre el blanqueamiento dental - Clínica la Merced",
+  "description": "Cuando se trata de blanqueamiento dental, existen muchos mitos y creencias erróneas que pueden causar confusión en las personas. Es importante conocer y",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Mitos sobre el blanqueamiento dental."
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Cuando se trata de blanqueamiento dental, existen muchos mitos y creencias erróneas que pueden causar confusión en las personas. Es importante conocer y entender estos mitos para poder tomar una decisión informada sobre si el blanqueamiento dental es adecuado para ti. En este sentido, es importante mencionar que hay mucha información en internet y que no siempre es confiable. Por eso, es esencial acudir a "
+        },
+        {
+          "text": "La Merced clínica dental",
+          "bold": true
+        },
+        {
+          "text": " para obtener información precisa y personalizada sobre el blanqueamiento dental. "
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/c15296e5cba37567b8467c9718b00f8766de5b740cc00da94e775c9dae2e5569.webp",
+      "alt": "",
+      "width": 819,
+      "height": 1024,
+      "caption": "LA MERCED clínica dental"
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Aquí te mencionamos algunos mitos comunes sobre el blanqueamiento dental para ayudarte a aclarar cualquier duda o confusión que puedas tener."
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        [
+          {
+            "text": "«El blanqueamiento dental debilita los dientes»",
+            "bold": true
+          },
+          {
+            "text": ": Esto es "
+          },
+          {
+            "text": "falso",
+            "bold": true
+          },
+          {
+            "text": ". El blanqueamiento dental no debilita ni daña los dientes si se realiza correctamente siguiendo las instrucciones del dentista."
+          }
+        ],
+        [
+          {
+            "text": "«El blanqueamiento dental es doloroso»",
+            "bold": true
+          },
+          {
+            "text": ": Aunque algunos pacientes pueden experimentar una sensibilidad temporal en los dientes durante el proceso de blanqueamiento, "
+          },
+          {
+            "text": "no debería causar dolor si se hace de forma adecuada.",
+            "bold": true
+          }
+        ],
+        [
+          {
+            "text": "«El blanqueamiento dental dura para siempre»",
+            "bold": true
+          },
+          {
+            "text": ": Lamentablemente, esto "
+          },
+          {
+            "text": "no es cierto",
+            "bold": true
+          },
+          {
+            "text": ". El blanqueamiento dental es un tratamiento temporal que requiere mantenimiento y puede durar de seis meses a dos años dependiendo de cada persona."
+          }
+        ],
+        [
+          {
+            "text": "«El blanqueamiento dental daña el esmalte»",
+            "bold": true
+          },
+          {
+            "text": ": El blanqueamiento dental "
+          },
+          {
+            "text": "no daña el esmalte dental si lo hace un dentista",
+            "bold": true
+          },
+          {
+            "text": " y se utiliza un producto seguro."
+          }
+        ],
+        [
+          {
+            "text": "«El blanqueamiento dental es solo para personas con dientes muy manchados»",
+            "bold": true
+          },
+          {
+            "text": ": El blanqueamiento dental puede ser beneficioso "
+          },
+          {
+            "text": "para cualquier persona",
+            "bold": true
+          },
+          {
+            "text": " que desee mejorar el aspecto de sus dientes, independientemente del grado de manchas que tengan."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si tienes cualquier duda, ¡consúltanos!",
+          "href": "/contacto/"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Nuestro equipo"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Somos un"
+        },
+        {
+          "text": " equipo",
+          "bold": true
+        },
+        {
+          "text": " con una "
+        },
+        {
+          "text": "dilatada experiencia",
+          "bold": true
+        },
+        {
+          "text": " profesional en las últimas tendencias y técnicas odontológicas. Un patrón continuo de ocupación y devoción a la profesión. Un compromiso de por vida para brindar el tratamiento dental más avanzado y efectivo permite a nuestros pacientes confiar en nuestro profesionalismo y experiencia en un ambiente cómodo y familiar."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "DRA. MAR TORRELLA",
+          "bold": true
+        },
+        {
+          "text": " – Especialista en ortodoncia."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "DRA. MARTINA TRIDUO",
+          "bold": true
+        },
+        {
+          "text": " – Especialista en odontopediatría."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "DRA. LAURA GARCÍA",
+          "bold": true
+        },
+        {
+          "text": " – Especialista en estética dental y diseño de la sonrisa."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "INMA MARTÍNEZ",
+          "bold": true
+        },
+        {
+          "text": " – Higienista bucodental."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "LOLA RAMÓN",
+          "bold": true
+        },
+        {
+          "text": " – Directora de administración."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/398e19d14e7eea954ff0392287d9f8f8ea08174ccad608142b0a41e7f71406e8.webp",
+      "alt": "",
+      "width": 819,
+      "height": 1024
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2023-04-19T08:48:45+00:00",
+  "cover": "/media/2c8a89ad860d1e7729f6c74066c187c0511e693a775c02d608519e53e27c0040.webp"
+}

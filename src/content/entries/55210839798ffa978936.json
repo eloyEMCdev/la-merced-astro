@@ -1,0 +1,342 @@
+{
+  "route": "salud-dental/dia-mundial-del-otaku",
+  "title": "Día Mundial Del Otaku - Clínica la Merced",
+  "seoTitle": "Día Mundial Del Otaku - Clínica la Merced",
+  "description": "Los aficionados al manga y al anime están de enhorabuena porque hoy 15 de diciembre, se celebra el Día Mundial del Otaku, una celebración que, aunque no es",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Día Mundial Del Otaku."
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Los aficionados al manga y al anime están de enhorabuena porque hoy"
+        },
+        {
+          "text": " 15 de diciembre, se celebra el Día Mundial del Otaku",
+          "bold": true
+        },
+        {
+          "text": ", una celebración que, aunque no es oficial, está muy extendida en redes sociales."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Qué es un otaku?"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "El término se usa para referirse a alguien que tiene una afición relacionada con el manga o el anime, aunque también se usa para describir a alguien a quien le gusta el cosplay (del sinónimo en inglés de costume play o vestirse), refiriéndose a una persona a la que le gusta vestir. especialmente como pasatiempo con personajes relacionados con videojuegos, manga o anime."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": " ¿Cuántos selfies te tomas al día vestido de tu personaje favorito? ¿En una semana? ¿Te gusta tu sonrisa o piensas que podría mejorar? Tal vez con ortodoncia (brackets, invisalign, carillas, blanqueamiento dental o rejuvenecimiento facial sin necesidad de cirugía…)."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "¡Luce tu nueva sonrisa!"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Cada boca es diferente y tiene una necesidades específicas en lo referido a 𝐨𝐜𝐥𝐮𝐬𝐢ó𝐧 -𝐦𝐨𝐫𝐝𝐢𝐝𝐚- 𝐲 𝐚𝐥𝐢𝐧𝐞𝐚𝐦𝐢𝐞𝐧𝐭𝐨 𝐝𝐞𝐧𝐭𝐚𝐥."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Gracias a la 𝐢𝐧𝐯𝐞𝐫𝐬𝐢ó𝐧 𝐭𝐞𝐜𝐧𝐨𝐥ó𝐠𝐢𝐜𝐚 que realizamos en 𝐋𝐚 𝐌𝐞𝐫𝐜𝐞𝐝 𝐂𝐥𝐢𝐧𝐢𝐜𝐚 𝐃𝐞𝐧𝐭𝐚𝐥, la realización del 𝐞𝐬𝐭𝐮𝐝𝐢𝐨 de ortodoncia es muy cómodo para la persona, pues 𝐬𝐞 𝐫𝐞𝐚𝐥𝐢𝐳𝐚 í𝐧𝐭𝐞𝐠𝐫𝐚𝐦𝐞𝐧𝐭𝐞 𝐞𝐧 𝐧𝐮𝐞𝐬𝐭𝐫𝐚𝐬 𝐢𝐧𝐬𝐭𝐚𝐥𝐚𝐜𝐢𝐨𝐧𝐞𝐬.."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/3ae534356757fad41e7fea8c9640194c50a5f05c0a0160623dc0c0fabac8fb3b.webp",
+      "alt": "Día Mundial del Otaku",
+      "width": 819,
+      "height": 1024
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Variedad de tratamientos de ortodoncia estéticos.",
+          "href": "/trataminetosdentales/"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Odontología conservadora y restauradora.",
+            "href": "/odontologia-conservadora-y-endodoncia/"
+          }
+        ],
+        [
+          {
+            "text": "Periodoncia.",
+            "href": "/periodoncia/"
+          }
+        ],
+        [
+          {
+            "text": "Endodoncia.",
+            "href": "/medicina-oral-valencia/"
+          }
+        ],
+        [
+          {
+            "text": "Estética dental.",
+            "href": "/estetica-dental/"
+          }
+        ],
+        [
+          {
+            "text": "Implantología.",
+            "href": "/implantes-dentales-protesis-valencia/"
+          }
+        ],
+        [
+          {
+            "text": "Cirugía oral.",
+            "href": "/cirugia-oral-y-maxilofacial-valencia/"
+          }
+        ],
+        [
+          {
+            "text": "Blanqueamiento.",
+            "href": "/blanqueamiento/"
+          }
+        ],
+        [
+          {
+            "text": "Apnea del sueño.",
+            "href": "/apnea-del-sueno/"
+          }
+        ],
+        [
+          {
+            "text": "Bruxismo.",
+            "href": "/bruxismo-2/"
+          }
+        ],
+        [
+          {
+            "text": "Terapia Miofuncional.",
+            "href": "/terapia-miofuncional/"
+          }
+        ],
+        [
+          {
+            "text": "Ortodoncia y ortopedia dentofacial.",
+            "href": "/ortodoncia-convencional/"
+          }
+        ],
+        [
+          {
+            "text": "Ortodoncia invisible.",
+            "href": "/ortodoncia-invisible/"
+          }
+        ],
+        [
+          {
+            "text": "Odontopediatría.",
+            "href": "/odontopediatria/"
+          }
+        ],
+        [
+          {
+            "text": "Ácido hialurónico.",
+            "href": "/acido-hialuronico/"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Ortodoncistas especializados."
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Somos un equipo con amplia experiencia profesional en las últimas tendencias y tecnologías en la odontología. Una muestra continua de vocación y entrega a la profesión."
+        },
+        {
+          "text": "",
+          "break": true
+        },
+        {
+          "text": "Toda una vida dedicada a los tratamientos dentales más modernos y efectivos que da como resultado que nuestros pacientes confíen en nuestra profesionalidad y experiencia en un ambiente cómodo y familiar."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "DRA. MAR TORRELLA – Especialista en ortodoncia."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "DRA. BEATRIZ CLEMENTE – Especialista en ortodoncia."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "DRA. CLAUDIA MARTÍNEZ – Especialista en implantología y cirugía oral."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "DRA. MARTINA TRIDUO – Especialista en odontopediatría."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "DRA. LAURA GARCÍA – Especialista en estética dental y diseño de la sonrisa."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "INMA MARTÍNEZ – Higienista bucodental."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "LOLA RAMÓN – Directora de administración."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/faaeedd34ba855d3793d3e66261c50712cbbc162618d400c72d57f24dd498c77.webp",
+      "alt": "Equipo la Merced",
+      "width": 819,
+      "height": 1024
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Blanqueamiento dental."
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tras una revisión y valoración del estado bucal se determina si el paciente es apto para la realización del tratamiento. Utilizamos una técnica combinada, en clínica y en casa, con varias revisiones a lo largo el proceso para asegurarnos de que todo esté correcto e ir valorando los cambios de color."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/a9bc5124f28e319e42d7801c057c595108712b9acae0b021a28ed5cfe920d11e.webp",
+      "alt": "",
+      "width": 1024,
+      "height": 575
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Rejuvenecimiento facial sin necesidad de cirugía."
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "image",
+      "src": "/media/9d7cc97023e8215391898534381bd0860d92eced6012ca3f8b5bac28c181e1e4.webp",
+      "alt": "",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Debido a los beneficios que ofrecen a la estética facial y a la armonización del rostro, los odontólogos pueden completar una rehabilitación dental con tratamientos de ácido hialurónico en el tercio inferior del rostro, es decir, en labios, mentón y mandíbula. La intención es mejorar la estética para que la restauración dental sea más beneficiosa para el paciente."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2022-12-07T09:44:05+00:00",
+  "cover": "/media/046a24e7d464c4f1c4bce0cbc89ee4351751f9cfa2b40d28a2718c55d9826d77.webp"
+}

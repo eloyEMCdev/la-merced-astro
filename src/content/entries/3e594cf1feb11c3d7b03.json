@@ -1,0 +1,148 @@
+{
+  "route": "salud-dental/tipos-de-mordida",
+  "title": "Tipos de mordida - Clínica la Merced",
+  "seoTitle": "Tipos de mordida - Clínica la Merced",
+  "description": "Existen varios tipos de mordida, algunos de los más comunes son:",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¡Tipos de mordida!"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Existen varios tipos de mordida, algunos de los más comunes son:"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        [
+          {
+            "text": "Mordida ideal: Los dientes superiores se superponen ligeramente a los inferiores, permitiendo que las puntas de los dientes inferiores toquen la parte posterior de los dientes superiores."
+          }
+        ],
+        [
+          {
+            "text": "Mordida abierta: Los dientes superiores e inferiores no se tocan cuando la boca está cerrada."
+          }
+        ],
+        [
+          {
+            "text": "Mordida cruzada: Los dientes inferiores están en una posición más adelantada que los dientes superiores, o viceversa."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "4. Sobremordida: Los dientes superiores cubren los dientes inferiores en exceso, lo que puede aumentar el riesgo de lesiones dentales y mandibulares."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "5. Submordida: Los dientes inferiores sobresalen más allá de los dientes superiores, lo que también puede causar problemas en la mandíbula y en la salud dental en general."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Cada tipo de mordida puede tener diferentes grados de severidad y pueden afectar la salud dental y la apariencia de la sonrisa. Si tienes alguna inquietud sobre tu mordida o la de tus hijos, es importante consultar en "
+        },
+        {
+          "text": "La Merced clínica dental",
+          "bold": true
+        },
+        {
+          "text": " para una evaluación y tratamiento si es necesario."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Por qué es importante tener una buena mordida?"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Una buena mordida, también conocida como una oclusión adecuada, es importante por varias razones:"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        [
+          {
+            "text": "Función adecuada de los dientes: Una buena mordida permite que los dientes superiores e inferiores se encajen correctamente, lo que facilita la masticación y la digestión de los alimentos. Si hay problemas de mordida, como una mordida cruzada o sobremordida, puede dificultar la masticación y llevar a problemas digestivos."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "2. Salud bucal: Una buena mordida también puede ayudar a prevenir la caries dental y las enfermedades de las encías, ya que permite que los dientes se limpien adecuadamente. Si los dientes no se tocan correctamente, pueden acumularse alimentos y bacterias en las áreas de difícil acceso, lo que aumenta el riesgo de caries y enfermedades de las encías."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "3. Salud general: Una mordida inadecuada también puede causar dolor en la mandíbula, dolores de cabeza, trastornos del sueño y otros problemas de salud. Si la mordida no es adecuada, puede ejercer una presión adicional sobre la mandíbula y los músculos de la cabeza y el cuello, lo que puede llevar a dolores y molestias."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "En resumen, una buena mordida es importante porque ayuda a garantizar una función adecuada de los dientes, la salud bucal y la salud general en general. Si tiene problemas de mordida, es importante buscar tratamiento con un dentista o un ortodoncista para corregirlos y evitar problemas de salud a largo plazo."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2023-02-18T10:03:27+00:00",
+  "cover": "/media/76d6596c67fd06835d35cd8e6c95b197b2836638bf53da3cd7301289bbb13bae.webp"
+}

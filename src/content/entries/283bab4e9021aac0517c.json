@@ -1,0 +1,312 @@
+{
+  "route": "ortodoncia-invisible",
+  "title": "Ortodoncia invisible",
+  "seoTitle": "Ortodoncia invisible Valencia - Clínica la Merced",
+  "description": "La ortodoncia invisible es un nuevo y avanzado tratamiento que consigue corregir los defectos de los dientes sin la necesidad de emplear los clásicos",
+  "kind": "service",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "La "
+        },
+        {
+          "text": "ortodoncia invisible",
+          "bold": true
+        },
+        {
+          "text": " es un nuevo y avanzado tratamiento que consigue corregir los defectos de los dientes sin la necesidad de emplear los clásicos brackets. La técnica de la ortodoncia invisible se basa en la creación de unos alineadores o férulas transparentes que se ajustan perfecta e individualmente a cada uno de los dientes."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Este moderno tratamiento se ha convertido en la alternativa más usada por aquellos pacientes que no quieren llevar brackets y están buscando solución a sus problemas de desviación en la posición de los dientes, apiñamiento, sobremordida, etc."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "El mayor adelanto de este tratamiento, y la gran diferencia con la ortodoncia convencional, es que los alineadores no son fijos ni van adheridos a los dientes, así que pueden quitarse para comer y para cepillarse los dientes. Además, están hechos de un material transparente que los hace muy discretos y prácticamente invisibles a simple vista."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Ventajas de la ortodoncia invisible"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "La "
+        },
+        {
+          "text": "ortodoncia invisible",
+          "bold": true
+        },
+        {
+          "text": " es un nuevo y avanzado tratamiento que consigue corregir los defectos de los dientes sin la necesidad de emplear los clásicos brackets. La técnica de la ortodoncia invisible se basa en la creación de unos alineadores o férulas transparentes que se ajustan perfecta e individualmente a cada uno de los dientes."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Este moderno tratamiento se ha convertido en la alternativa más usada por aquellos pacientes que no quieren llevar brackets y están buscando solución a sus problemas de desviación en la posición de los dientes, apiñamiento, sobremordida, etc."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Al igual que la ortodoncia convencional mediante brackets, la ortodoncia invisible busca recuperar el equilibrio entre la función de la boca y la distribución de los dientes, junto a la mejora estética de la dentadura. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Este tipo de ortodoncia tiene unas ventajas que hacen de ella uno de las mejores y más deseadas soluciones ortodóncicas:"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Mejor estética y mayor discreción",
+            "bold": true
+          },
+          {
+            "text": ". Esta es una de las mayores ventajas para muchos pacientes. Los alineadores transparentes son prácticamente imperceptibles a la vista, ya que en la gran mayoría de casos la férula transparente es lo único que se necesita. Esto hace que este tratamiento sea el más estético y discreto que existe en la actualidad, ya que consigue grandes resultados sin afectar la apariencia y la sonrisa del paciente."
+          }
+        ],
+        [
+          {
+            "text": "Mejor higiene bucodental",
+            "bold": true
+          },
+          {
+            "text": ". Para evitar su daño y deterioro, las férulas se deben quitar antes de cada comida o para realizar una limpieza y cepillado de los dientes. Este hecho se convierte en una gran ventaja, ya que evita que restos de comida puedan quedar atrapados en los alineadores, a diferencia de lo que sucedía con los brackets tradicionales, lo que permite mantener una higiene dental óptima durante el proceso de corrección."
+          }
+        ],
+        [
+          {
+            "text": "Comodidad durante el tratamiento",
+            "bold": true
+          },
+          {
+            "text": ". Otra de las grandes ventajas de este sistema es que el alineador no está sujeto a los dientes. Al tratarse de una ortodoncia no fija, el paciente puede descansar durante unos minutos al día. Aunque, eso sí, para conseguir un resultado óptimo en el tiempo determinado, se recomienda llevar los alineadores un mínimo de 20 horas diarias. "
+          }
+        ],
+        [
+          {
+            "text": "Menos molestias durante el tratamiento",
+            "bold": true
+          },
+          {
+            "text": ". La ortodoncia invisible utiliza una moderna técnica que corrige la posición de los dientes de una forma más suave, aunque más rápida, que los tratamientos clásicos. Esto crea menos molestias y dolores al paciente durante el proceso de alineamiento y corrección dental."
+          }
+        ],
+        [
+          {
+            "text": "Evita el desgaste dental",
+            "bold": true
+          },
+          {
+            "text": ". Al igual que otros tratamientos, gracias a que la dentadura se posiciona correctamente, ayuda a que los dientes encajen perfectamente, protegiéndolos del desgaste de su esmalte provocado por una mala mordida y por desviaciones."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/5208343be122dc7ddc5fdd55cbd30089b3c5e823d0310b69b1cf46365369e2eb.webp",
+      "alt": "",
+      "width": 338,
+      "height": 189
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Mejoramos tu Sonrisa"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "¿Desea obtener una consulta o un chequeo para identificar el tipo de tratamiento dental que necesita? Simplemente llámenos o envíe el formulario aquí."
+        }
+      ]
+    },
+    {
+      "type": "divider"
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": " "
+        },
+        {
+          "text": " +34 96 352 66 60 "
+        },
+        {
+          "text": " "
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": " "
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "info@lamercedclinica.com",
+          "href": "mailto:info@lamercedclinica.com"
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": " "
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": " "
+        },
+        {
+          "text": " +34 625 44 23 36 "
+        },
+        {
+          "text": " "
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": " "
+        },
+        {
+          "text": " Pide tu cita ",
+          "href": "tel:+34625442336"
+        },
+        {
+          "text": " "
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": " +34 625 44 23 36 - 963 52 66 60 "
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": " "
+        },
+        {
+          "text": " Plaça de la Mercè, 4, pta 2 46001 Valencia "
+        },
+        {
+          "text": " "
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": " "
+        },
+        {
+          "text": " De lunes a viernes: "
+        },
+        {
+          "text": " "
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": " 09.30 – 13:30 16:00 – 20:00 "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": " "
+        },
+        {
+          "text": " ",
+          "href": "/contacto/"
+        },
+        {
+          "text": " ",
+          "href": "/contacto/"
+        },
+        {
+          "text": "Solicita tu cita",
+          "href": "/contacto/"
+        },
+        {
+          "text": " ",
+          "href": "/contacto/"
+        },
+        {
+          "text": " ",
+          "href": "/contacto/"
+        },
+        {
+          "text": " "
+        }
+      ]
+    }
+  ],
+  "cover": "/media/7224ca36dd885c93c40a4dc64145b7221e8676b7c7e8a4ddd1bb558d88778a06.webp"
+}

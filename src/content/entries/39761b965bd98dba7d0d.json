@@ -1,0 +1,157 @@
+{
+  "route": "salud-dental/por-que-sellar-los-dientes",
+  "title": "¿Por qué sellar los dientes? - Clínica la Merced",
+  "seoTitle": "¿Por qué sellar los dientes? - Clínica la Merced",
+  "description": "El sellado de los dientes de un niño es el método más efectivo para la prevención de caries.",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Por qué sellar los dientes?"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "El "
+        },
+        {
+          "text": "sellado de los dientes",
+          "bold": true
+        },
+        {
+          "text": " de un niño es el método más efectivo para la prevención de caries."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/accaa7d2dd4775cb203cbc5c4fd0e6a1390625552b626a053118f0d99747d941.webp",
+      "alt": "Sellar los dientes",
+      "width": 1024,
+      "height": 1024,
+      "caption": "LA MERCED clínica dental"
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Para qué protegemos el esmalte?"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Es fácil de entender, protegemos el esmalte dental del niño, cosa que hacemos "
+        },
+        {
+          "text": "cuando los molares e incisivos recién están saliendo. ",
+          "bold": true
+        },
+        {
+          "text": "¿Sabes por qué? Los dientes permanentes disueltos aún no están completamente formados y el esmalte todavía es muy débil. Esta es la razón por la cual las "
+        },
+        {
+          "text": "caries",
+          "bold": true
+        },
+        {
+          "text": " en los dientes permanentes de los niños son tan comunes. Todos sabemos que la caries dental dura toda la vida, y si puede mantenerla a raya, es bueno para sus hijos. Si desea evitar la caries en su hijo, ¡el empaste dental es absolutamente la mejor estrategia "
+        },
+        {
+          "text": "a partir de los 6 años",
+          "bold": true
+        },
+        {
+          "text": "!"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Usted sabe que es importante sellar contra las caries en la superficie de los dientes, pero para mantener la salud bucal, sigue siendo"
+        },
+        {
+          "text": " importante que su hijo practique una buena higiene bucal",
+          "bold": true
+        },
+        {
+          "text": ":"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Cepillado de dientes tres veces al día (mañana, tarde y noche)."
+          }
+        ],
+        [
+          {
+            "text": "Cepillo suave y pasta con flúor, adecuada a su edad."
+          }
+        ],
+        [
+          {
+            "text": "Revisiones anuales para revisar el sellado y que no haya ningún otro problema."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Una "
+        },
+        {
+          "text": "boca sin caries es un seguro para que la dentición de tu hijo dure muchos años,",
+          "bold": true
+        },
+        {
+          "text": " muy sana, y ya sabes que ayuda a cerrar los dientes porque es una medida preventiva muy eficaz."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si tienes cualquier duda, ¡consúltanos!",
+          "href": "/contacto/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2022-10-19T15:48:34+00:00",
+  "cover": "/media/118f4c569252436782934600a2a7ef1fe8309e6e022522274a7059555b45d367.webp"
+}

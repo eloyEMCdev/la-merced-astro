@@ -1,0 +1,655 @@
+{
+  "route": "periodoncia",
+  "title": "Periodoncia",
+  "seoTitle": "▷ Periodoncia Valencia - Clínica la Merced 2022 🦷",
+  "description": "Periodontitis, infección bacteriana producida por bacterias de la boca la placa bacteriana y el sarro. La Merced periodoncia tratamientos dentales.",
+  "kind": "service",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "La enfermedad periodontal es una infección bacteriana que destruye los tejidos de soporte de los dientes (encía, ligamento periodontal y hueso)."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "En su versión inicial se presenta como "
+        },
+        {
+          "text": "gingivitis",
+          "href": "https://www.caredent.es/tratamientos-dentales/periodoncia/gingivitis"
+        },
+        {
+          "text": ", pero cuando esta no se trata se conoce comúnmente como "
+        },
+        {
+          "text": "piorrea",
+          "bold": true
+        },
+        {
+          "text": ". En todas nuestras clínicas dentales contamos con especialistas capaces de tratar estas enfermedades, aunque como recomendamos a todos los pacientes de "
+        },
+        {
+          "text": "La",
+          "href": "https://www.caredent.es/quienes-somos"
+        },
+        {
+          "text": " Merced Clínica Dental, lo importante es mantener un perfecto cuidado bucodental, con revisiones dentales por lo menos una vez al año para evitar que cuando se acuda al especialista, el daño sea irreparable."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "La enfermedad periodontal, se produce por una predisposición genética (se hereda la predisposición a desarrollar la enfermedad) o por gérmenes en la boca. Normalmente la conjugación de ambos factores."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Qué síntomas tiene la Gingivitis?"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Normalmente, sólo se aprecian los síntomas cuando está muy avanzada la enfermedad ya que "
+        },
+        {
+          "text": "sangran las encías y se mueven los dientes",
+          "bold": true
+        },
+        {
+          "text": ". Por eso, desde La Merced Clínica Dental, recomendamos acudir a la consulta del especialista ante cualquier cambio en sus encías, sangrado en el cepillado o cualquier alteración en su cavidad bucal. Adelantándonos a la enfermedad podremos conseguir que el tratamiento sea más efectivo."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/0340cbb6a0a3132ece66884252be653bb233052ac84f7a673b31f25cebf6cdd5.webp",
+      "alt": "",
+      "width": 425,
+      "height": 239
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Qué es la Gingivitis?"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Es la "
+        },
+        {
+          "text": "primera fase de la infección",
+          "bold": true
+        },
+        {
+          "text": ", cuando sólo afecta a la encía, pero no hay destrucción de hueso. En esta fase la enfermedad todavía puede controlarse, acude a tu clínica dental cuando notes enrojecimiento o sangrado."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Qué consecuencias de la enfermedad periodontal?"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Se caen los dientes"
+          }
+        ],
+        [
+          {
+            "text": "Se pierde el hueso de la encía"
+          }
+        ],
+        [
+          {
+            "text": "Puede ocasionar infecciones en el corazón incluso infarto de miocardio"
+          }
+        ],
+        [
+          {
+            "text": "Infecciones musculares"
+          }
+        ],
+        [
+          {
+            "text": "Problemas articulares"
+          }
+        ],
+        [
+          {
+            "text": "Embarazadas: Riesgo de parto prematuro y recién nacidos de bajo peso"
+          }
+        ],
+        [
+          {
+            "text": "Problemas en otros órganos"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Mejoramos tu Sonrisa"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "¿Desea obtener una consulta o un chequeo para identificar el tipo de tratamiento dental que necesita? Simplemente llámenos o envíe el formulario aquí."
+        }
+      ]
+    },
+    {
+      "type": "divider"
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": " "
+        },
+        {
+          "text": " +34 96 352 66 60 "
+        },
+        {
+          "text": " "
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": " "
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "info@lamercedclinica.com",
+          "href": "mailto:info@lamercedclinica.com"
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": " "
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": " "
+        },
+        {
+          "text": " +34 625 44 23 36 "
+        },
+        {
+          "text": " "
+        }
+      ],
+      "level": 4
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "La periodoncia se encarga de la prevención y tratamiento de las enfermedades que afectan a los tejidos de alrededor del diente, principalmente el hueso y la encia. La primera fase de la enfermedad de las encías se conoce como gingivitis y es típica de las personas que no tienen unas medidas higiénicas correctas y no acuden a las revisiones dentales periódicas. El signo principal de la gingivitis es el sangrado de las encías durante el cepillado. La gingivitis también cursa con halitosis y enrojecimiento de las encías. Si la gingivitis se cronifica y no es tratada a tiempo, se convierte en periodontitis o piorrea. En la periodontitis existen una afectación no solo de la encía, sino también del hueso que sostiene los dientes. Este hueso empieza a reabsorberse, dando lugar a:"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Aparición de espacios negros entre los dientes"
+          }
+        ],
+        [
+          {
+            "text": "Movilidad de los dientes"
+          }
+        ],
+        [
+          {
+            "text": "Sensibilidad"
+          }
+        ],
+        [
+          {
+            "text": "Recesión de las encías, dando apariencia de dientes mas largos"
+          }
+        ],
+        [
+          {
+            "text": "Formación de bolsas periodontales"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "El resultado final de la periodontitis es la pérdida de los dientes. Es muy importante detectarla lo más rápido posible para conseguir un tratamiento efectivo."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Qué es la periodontitis?"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "La periodontitis también conocida antiguamente como Piorrea, se trata de una infección bacteriana producida por las bacterias existentes en la boca como la placa bacteriana y el sarro."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Estas bacterias producen la reabsorción de los tejidos de sostén del diente (hueso, ligamento y encía). Al perder sujeción, los dientes se mueven y finalmente se caen o requieren ser extraídos."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tenemos a médicos especialistas en periodoncia en nuestra clínica dental La Merced en Valencia."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Hay tratamiento para la periodontitis? ¿Se cura?"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Sí, la periodontitis tiene tratamiento en la c"
+        },
+        {
+          "text": "línica dental la Merced",
+          "href": "/salud-dental/𝐋𝐀-𝐌𝐄𝐑𝐂𝐄𝐃-𝐜𝐥i𝐧𝐢𝐜𝐚-𝐝𝐞ntal/"
+        },
+        {
+          "text": ", si se detecta en estadíos iniciales o moderados, nuestros doctores pueden evitar en estos casos que los dientes se pierdan. Hay casos en los que el estado es más avanzado, en los que podemos alargar la vida de los dientes. Si el deterioro es excesivo será necesario realizar la extracción de la pieza."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Cuales son las fases de la periodontitis?"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "image",
+      "src": "/media/8ce91dad6b6041c267c71bd8da41e095126694bfab6640e51a420c511825a242.webp",
+      "alt": "Periodoncia periodontitis fases Clínica La Merced Valencia",
+      "width": 632,
+      "height": 339
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "1. Gingivitis"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "El desarrollo de la enfermedad periodontal siempre va precedido de una fase de "
+        },
+        {
+          "text": "inflamación del tejido blando",
+          "bold": true
+        },
+        {
+          "text": " (gingiva), causado por la presencia de placa bacteriana. Si se prolonga en el tiempo, evoluciona hacia la destrucción del tejido duro (el hueso alveolar), especialmente en las personas que tienen algún tipo de susceptibilidad o predisposición genética. La gingivitis, con un tratamiento adecuado, es "
+        },
+        {
+          "text": "totalmente reversible.",
+          "bold": true
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "2. Periodontitis inicial"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si, como hemos apuntado en el apartado anterior, el acumulo de placa y el ataque de las bacterias persiste, "
+        },
+        {
+          "text": "la irritación e inflamación crónica producirá la destrucción, generalmente irreversible, del hueso que soporta el diente",
+          "bold": true
+        },
+        {
+          "text": ". En esta etapa, aparecen las bolsas periodontales y aumenta el surco de la encía. Llegados a este punto, se hace necesario seguir un "
+        },
+        {
+          "text": "tratamiento profesional",
+          "bold": true
+        },
+        {
+          "text": ". Tener unos buenos hábitos de higiene domésticos es fundamental, pero no suficiente, para evitar la progresión de la enfermedad."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "3. Periodontitis moderada"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Cuando no se consigue frenar la enfermedad periodontal inicial, esta seguirá su curso. La encía se va retrayendo y "
+        },
+        {
+          "text": "las bacterias llegan a destruir un tercio del hueso que soporta el diente",
+          "bold": true
+        },
+        {
+          "text": ". El tratamiento se hace cada vez más complicado, pudiendo precisar medidas quirúrgicas que aseguren la eliminación de las bacterias y factores locales implicados."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "4. Periodontitis avanzada"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "En esta fase de la enfermedad periodontal se ha producido una "
+        },
+        {
+          "text": "pérdida del nivel de inserción de más de la mitad de la superficie radicular",
+          "bold": true
+        },
+        {
+          "text": ". "
+        },
+        {
+          "text": "El diente puede adquirir",
+          "bold": true
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "movilidad e inestabilidad",
+          "bold": true
+        },
+        {
+          "text": " e, incluso, se puede producir la "
+        },
+        {
+          "text": "caída espontánea",
+          "bold": true
+        },
+        {
+          "text": " del mismo."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Cuales son los síntomas de la periodontitis?"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Síntomas de la enfermedad periodontal (fase inicial)"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "En los momentos iniciales de la enfermedad periodontal, los síntomas pueden ser muy sutiles",
+          "bold": true
+        },
+        {
+          "text": ". Suelen ser silentes, especialmente en los pacientes fumadores, en los que los efectos sobre la vascularización local del tabaco hacen que se inicie la enfermedad de forma inadvertida."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "En la fase inicial, los síntomas de la periodontitis normalmente son pocos y "
+        },
+        {
+          "text": "se pueden revertir si se diagnostican y se tratan de manera temprana, de aquí la",
+          "bold": true
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "importancia de acudir al dentista con regularidad.",
+          "bold": true
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        [
+          {
+            "text": "Inflamación y cambio de color en las encías. ",
+            "bold": true
+          },
+          {
+            "text": "Cuando se inflaman, las encías pueden presentar un color rojizo o violáceo."
+          }
+        ],
+        [
+          {
+            "text": "El síntoma clásico de una gingivitis es la aparición de sangrado de encías, especialmente en el momento del cepillado, cuando el paciente descubre al enjuagarse la presencia de sangre en su saliva."
+          }
+        ],
+        [
+          {
+            "text": "Mal aliento o halitosis",
+            "bold": true
+          },
+          {
+            "text": " provocado por las bacterias bucales presentes en la boca."
+          }
+        ],
+        [
+          {
+            "text": "Sensibilidad dentinaria.",
+            "bold": true
+          },
+          {
+            "text": " Ocasionalmente puede aparecer sensibilidad dentinaria (molestias al tomar cosas frías, calientes, dulces o ácidas)."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Síntomas de la enfermedad periodontal (fase moderada y avanzada)"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Una vez que ya se ha iniciado la periodontitis, el signo más importante es objetivado por el odontólogo al explorar la encía del paciente con un instrumento calibrado en milímetros que mide la profundidad del surco de la encía sobre el diente. Esto se conoce como "
+        },
+        {
+          "text": "sondaje periodontal",
+          "bold": true
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "o medición de la profundidad de sondaje",
+          "bold": true
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Una encía sana mide habitualmente no más de 3 milímetros. Si el sondaje nos da una medida superior, quiere decir que la encía está inflamada o bien que la inserción de la encía se ha desplazado verticalmente como consecuencia de una "
+        },
+        {
+          "text": "pérdida de tejido óseo",
+          "bold": true
+        },
+        {
+          "text": ". Esta situación, que caracteriza el paso de una gingivitis a una periodontitis, se confirma con radiografías, que nos corroboran si ha habido o no destrucción del hueso."
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        [
+          {
+            "text": "Raíz del diente descubierta.",
+            "bold": true
+          },
+          {
+            "text": " En la fases moderadas y avanzadas suelen verse dientes con mayor exposición de la corona clínica, provocada por la pérdida periférica del tejido. La mayor exposición del diente suele ir acompañada de una mayor sensibilidad dentinaria."
+          }
+        ],
+        [
+          {
+            "text": "Movilidad y cambio en la posición de los dientes.",
+            "bold": true
+          },
+          {
+            "text": " Al perder sujeción, los dientes se mueven y pueden cambiar su posición dentro de la boca."
+          }
+        ],
+        [
+          {
+            "text": "Molestias masticatorias ocasionales",
+            "bold": true
+          },
+          {
+            "text": ": especialmente si hay empaquetamiento interdental de alimentos en los espacios triangulares que surgen entre los dientes tras perder el tejido gingival en esas zonas."
+          }
+        ],
+        [
+          {
+            "text": "Flemones o infecciones",
+            "bold": true
+          },
+          {
+            "text": " de origen en la encía que pueden, incluso, supurar espontáneamente."
+          }
+        ]
+      ]
+    }
+  ],
+  "cover": "/media/0340cbb6a0a3132ece66884252be653bb233052ac84f7a673b31f25cebf6cdd5.webp"
+}

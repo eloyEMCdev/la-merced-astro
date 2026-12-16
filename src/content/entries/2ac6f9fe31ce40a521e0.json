@@ -1,0 +1,77 @@
+{
+  "route": "salud-dental/proveedor-certificado-del-sistema-myobrace",
+  "title": "Proveedor certificado del sistema \"Myobrace\". - Clínica la Merced",
+  "seoTitle": "Proveedor certificado del sistema \"Myobrace\". - Clínica la Merced",
+  "description": "Un nuevo sistema para los más pequeños de la casa.Así de contenta está nuestra paciente 𝐋𝐚𝐢𝐚 tras enseñarle a colocarse el \"𝐒𝐢𝐬𝐭𝐞𝐦𝐚 𝐌𝐲𝐨𝐛𝐫𝐚𝐜𝐞\". El \"𝐒𝐢𝐬𝐭𝐞𝐦𝐚",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "𝗟𝗮 𝗠𝗲𝗿𝗰𝗲𝗱 𝗖𝗹í𝗻𝗶𝗰𝗮 𝗗𝗲𝗻𝘁𝗮𝗹 es 𝐏𝐑𝐎𝐕𝐄𝐄𝐃𝐎𝐑 𝐂𝐄𝐑𝐓𝐈𝐅𝐈𝐂𝐀𝐃𝐎 𝐃𝐄𝐋 𝐒𝐈𝐒𝐓𝐄𝐌𝐀 𝐌𝐘𝐎𝐁𝐑𝐀𝐂𝐄."
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "image",
+      "src": "/media/b005d7fd4b9a8827cd361e97391527af0767676df6d48d6eb9c1b319e617fb00.webp",
+      "alt": "",
+      "width": 526,
+      "height": 526,
+      "caption": "LA MERCED clínica dental"
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Un nuevo sistema para los más pequeños de la casa."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Así de contenta está nuestra paciente 𝐋𝐚𝐢𝐚 tras enseñarle a colocarse el «𝐒𝐢𝐬𝐭𝐞𝐦𝐚 𝐌𝐲𝐨𝐛𝐫𝐚𝐜𝐞»."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "El «𝐒𝐢𝐬𝐭𝐞𝐦𝐚 𝐌𝐲𝐨𝐛𝐫𝐚𝐜𝐞» es para corregir los hábitos que no dejan desarrollar el crecimiento correcto tanto del maxilar como de la mandíbula, 𝘀𝗲 𝗯𝗮𝘀𝗮 𝗲𝗻 𝗹𝗮 «𝐓𝐞𝐫𝐚𝐩𝐢𝐚 𝐌𝐢𝐨𝐟𝐮𝐧𝐜𝐢𝐨𝐧𝐚𝐥» la cual corrigiendo la posición de la lengua restableciendo la respiración nasal, en vez de la oral, y el sellado labial es capaz de conseguir un desarrollo armónico de los maxilares para albergar a la dentición permanente y establecer una oclusión correcta."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si tienes dudas ¡consúltanos!",
+          "href": "/contacto/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2022-08-18T10:41:49+00:00",
+  "cover": "/media/b005d7fd4b9a8827cd361e97391527af0767676df6d48d6eb9c1b319e617fb00.webp"
+}

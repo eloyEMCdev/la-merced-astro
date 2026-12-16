@@ -1,0 +1,101 @@
+{
+  "route": "salud-dental/que-pasa-con-mis-dientes-si-no-los-lavo-por-la-noche",
+  "title": "¿Qué pasa con mis dientes si no los lavo por la noche? - Clínica la Merced",
+  "seoTitle": "¿Qué pasa con mis dientes si no los lavo por la noche? - Clínica la Merced",
+  "description": "Al dormir salivamos muy poco, el movimiento de la lengua, mejillas y labios es menor y la saliva es la encargada de limpiar nuestra boca de forma natural.",
+  "kind": "article",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/c708475e0df5609a8b505d43f857a3868067336a0fc01b2b8148881ccefb792c.webp",
+      "alt": "",
+      "width": 501,
+      "height": 498
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "¿Qué pasa con mis dientes si no los lavo por la noche?"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "gallery",
+      "images": [
+        {
+          "type": "image",
+          "src": "/media/74c5badf03fffae98bc70d55b32fa8fa4018f44fd592b7417b0346d877d74710.webp",
+          "alt": "¿Qué pasa con mis dientes si no los lavo por a noche?"
+        },
+        {
+          "type": "image",
+          "src": "/media/14b2e36a9fef38bac0fda9ca16014c00d0f97f71b888b456ab6bf9f017c98d65.webp",
+          "alt": "Que_pasa_con_mis_dientes_si_no_los_lavo_por_la_noche1"
+        },
+        {
+          "type": "image",
+          "src": "/media/cac8bc8db77aa90f4ac726adc19689460e3e2c079fcc83c78e8943da444d5ca3.webp",
+          "alt": "Que_pasa_con_mis_dientes_si_no_los_lavo_por_la_noche2"
+        },
+        {
+          "type": "image",
+          "src": "/media/7d75e51380f4c03330ffc569232d305aaa0ee3c18ea97415c7e6db2669ebffbb.webp",
+          "alt": "Que_pasa_con_mis_dientes_si_no_los_lavo_por_la_noche3"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Acostarnos sin lavarnos los dientes."
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Al dormir salivamos muy poco, el movimiento de la lengua, mejillas y labios es menor y la saliva es la encargada de limpiar nuestra boca de forma natural."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "La Merced Clínica Dental"
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "recomienda lavarse muy bien los dientes por las noches para tener una higiene bucal excelente."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Si tienes cualquier duda, ¡consúltanos!",
+          "href": "/contacto/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Tu salud dental en manos de la experiencia con más de veinte años diseñando sonrisas 👄",
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "published": "2022-11-01T14:14:42+00:00",
+  "cover": "/media/e6f1bcee5336091de8d019d22792db230077a01cbafee99a6f6108390d14e51d.webp"
+}
