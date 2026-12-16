@@ -1,0 +1,34 @@
+---
+const slides = [
+  ['0d65f83493c9dcabf917a657e2a02e95a245b0d701cfaf336652b3ffa69fcdf8', 'Tu salud dental en manos de la experiencia. Todos los servicios dentales para que muestres tu mejor sonrisa.'],
+  ['bafafc7d8f00d788dcc0238c1b274d89fffcfdc5b21c59bd6837d54b3ee892b3', ''],
+  ['49646f3b5e937a84223b146f0aca50c58b0da27d9e55a046d00d904bb69c5bc7', ''],
+  ['081ac04292707f962af1134becef51acf9f2342a191163171f9e005659a021d6', 'Buscando siempre como objetivo la solución que mejor se adapte a tus necesidades, contando con alta tecnología en equipamiento médico.'],
+];
+---
+<section class="carousel" aria-label="La Merced Clínica Dental" aria-roledescription="carrusel">
+  {slides.map(([image, caption], i) => <div data-clinic-slide hidden={i !== 0} role="group" aria-label={`${i+1} de 4`}>
+    <img src={`/media/${image}.webp`} alt="" width="1200" height="600" fetchpriority={i===0?'high':'auto'} />
+    {(i === 0 || caption) && <div class="caption">{i === 0 && <h1>Clínica Dental La Merced</h1>}{caption && <p>{caption}</p>}</div>}
+  </div>)}
+  <div class="controls" hidden><button data-prev aria-label="Imagen anterior">‹</button><button data-next aria-label="Imagen siguiente">›</button>
+    <div class="dots">{slides.map((_,i)=><button data-dot aria-label={`Mostrar imagen ${i+1}`} aria-pressed={i===0}>●</button>)}<button data-play aria-label="Pausar carrusel">Ⅱ</button></div>
+  </div>
+</section>
+<style>
+.carousel{position:relative;max-width:1200px;margin:0 auto;background:#f7f4f7;aspect-ratio:2;min-height:230px;overflow:hidden}.carousel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.caption{position:absolute;inset:auto 0 0;padding:2rem clamp(1rem,3vw,2rem) 2.8rem;background:linear-gradient(transparent,#fffffff0 38%);color:#232025}.caption h1{font-size:clamp(1.05rem,2.3vw,2rem);text-transform:uppercase;margin:0}.caption p{margin:.35em 0 0;font-size:clamp(.85rem,1.4vw,1.1rem)}button{cursor:pointer;background:#443044;color:white;border:0;border-radius:20px;min-width:32px;min-height:32px}.controls>[data-prev],.controls>[data-next]{position:absolute;top:42%;font-size:1.4rem}.controls>[data-prev]{left:.5rem}.controls>[data-next]{right:.5rem}.dots{position:absolute;bottom:.25rem;left:50%;transform:translateX(-50%);display:flex;gap:3px}.dots [aria-pressed=false]{background:#665965}.dots [aria-pressed=true]{outline:2px solid white;outline-offset:-4px}
+</style>
+<script>
+const root=document.querySelector<HTMLElement>('.carousel');
+if(root){
+  const slides=Array.from(root.querySelectorAll<HTMLElement>('[data-clinic-slide]'));
+  const dots=Array.from(root.querySelectorAll<HTMLButtonElement>('[data-dot]'));
+  const play=root.querySelector<HTMLButtonElement>('[data-play]')!;
+  let index=0, timer:number|undefined;
+  function show(n:number){index=(n+slides.length)%slides.length;slides.forEach((s,i)=>{s.hidden=i!==index;dots[i].setAttribute('aria-pressed',String(i===index))})}
+  function run(on:boolean){clearInterval(timer);timer=on?window.setInterval(()=>show(index+1),8000):undefined;play.textContent=on?'Ⅱ':'▶';play.setAttribute('aria-label',on?'Pausar carrusel':'Reproducir carrusel')}
+  function select(n:number){run(false);show(n)}
+  root.querySelector('[data-prev]')!.addEventListener('click',()=>select(index-1));root.querySelector('[data-next]')!.addEventListener('click',()=>select(index+1));dots.forEach((d,i)=>d.addEventListener('click',()=>select(i)));play.addEventListener('click',()=>run(timer===undefined));
+  root.querySelector<HTMLElement>('.controls')!.hidden=false;run(!matchMedia('(prefers-reduced-motion: reduce)').matches);
+}
+</script>

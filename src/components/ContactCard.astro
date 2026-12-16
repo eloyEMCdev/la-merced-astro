@@ -1,0 +1,13 @@
+---
+import site from '../data/site.json';
+interface Props { heading?: string; }
+const { heading = 'Reserva tu cita' } = Astro.props;
+---
+<aside class="contact-card">
+  <h2>{heading}</h2>
+  <p>{site.address}</p>
+  <p>{site.hours}</p>
+  <a class="button" href={site.phone}>Llamar a la clínica</a>
+  <a class="button button-secondary" href={`mailto:${site.email}`}>Escribir por correo</a>
+  <p style="margin-top:1rem;margin-bottom:0"><a href="/contacto/">Ver todos los datos de contacto</a></p>
+</aside>

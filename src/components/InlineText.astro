@@ -1,0 +1,10 @@
+---
+interface Run { text: string; href?: string; bold?: boolean; italic?: boolean; break?: boolean; }
+interface Props { content: Run[]; }
+const { content } = Astro.props;
+---
+{content.map((run) => run.break ? <br /> : run.href ? (
+  <a href={run.href} rel={/^https?:/.test(run.href) ? 'noopener' : undefined}>
+    {run.bold ? <strong>{run.italic ? <em>{run.text}</em> : run.text}</strong> : run.italic ? <em>{run.text}</em> : run.text}
+  </a>
+) : run.bold ? <strong>{run.italic ? <em>{run.text}</em> : run.text}</strong> : run.italic ? <em>{run.text}</em> : run.text)}

@@ -1,5 +1,5 @@
 # build output
-dist/
+/dist/
 # generated types
 .astro/
 
@@ -16,6 +16,17 @@ pnpm-debug.log*
 # environment variables
 .env
 .env.production
+
+# local deployment state and credentials
+.env.*
+!.env.example
+.wrangler/
+
+# WordPress backup archives and restore installers (never publish)
+*.zip
+*.daf
+*.sql
+*_installer.php
 
 # macOS-specific files
 .DS_Store

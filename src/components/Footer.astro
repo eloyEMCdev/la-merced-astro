@@ -1,0 +1,18 @@
+---
+import site from '../data/site.json';
+---
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="brand" href="/"><img src="/brand/logo.webp" width="250" height="83" alt={site.name} loading="lazy" /></a>
+      <p>{site.address}</p>
+      <p>{site.hours}</p>
+    </div>
+    <div><h2>La clínica</h2><nav aria-label="Enlaces del pie">{site.nav.slice(1).map((item) => <a href={item.href}>{item.label}</a>)}</nav></div>
+    <div><h2>Reserva tu cita</h2><p><a href={site.phone}>Llamar a la clínica</a></p><p><a href={`mailto:${site.email}`}>{site.email}</a></p><a class="button" href="/contacto/">Datos de contacto</a></div>
+  </div>
+  <div class="container footer-bottom">
+    <small>© {new Date().getFullYear()} {site.name}</small>
+    <nav aria-label="Información legal"><a href="/aviso-legal/">Aviso legal</a><a href="/politica-privacidad/">Privacidad</a><a href="/politica-de-cookies-ue-2/">Cookies</a></nav>
+  </div>
+</footer>

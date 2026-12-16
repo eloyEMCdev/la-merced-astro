@@ -1,0 +1,31 @@
+{
+  "name": "La Merced Clínica Dental",
+  "url": "https://lamercedclinica.com",
+  "email": "info@lamercedclinica.com",
+  "phone": "tel:+34625442336",
+  "address": "Plaça de la Mercè, 4, pta 2, 46001 Valencia",
+  "hours": "Lunes a viernes · 9:30–13:30 y 16:00–20:00",
+  "description": "Contacta con La Merced Clínica Dental en el centro de Valencia. Reserva tu primera visita gratuita, consulta horarios y ubicación en Plaça de la Mercè.",
+  "nav": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "La clínica",
+      "href": "/nuestraclinica/"
+    },
+    {
+      "label": "Tratamientos",
+      "href": "/trataminetosdentales/"
+    },
+    {
+      "label": "Salud dental",
+      "href": "/blog/"
+    },
+    {
+      "label": "Contacto",
+      "href": "/contacto/"
+    }
+  ]
+}

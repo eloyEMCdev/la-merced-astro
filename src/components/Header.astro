@@ -1,0 +1,20 @@
+---
+import site from '../data/site.json';
+const current = Astro.url.pathname;
+---
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/" aria-label={`${site.name} — inicio`}>
+      <img src="/brand/logo.webp" width="250" height="83" alt={site.name} fetchpriority="high" />
+    </a>
+    <nav class="desktop-nav" aria-label="Navegación principal">
+      {site.nav.map((item) => <a href={item.href} aria-current={current === item.href ? 'page' : undefined}>{item.label}</a>)}
+    </nav>
+    <details class="mobile-menu">
+      <summary aria-label="Menú de navegación"><span aria-hidden="true">☰</span><span>Menú</span></summary>
+      <nav aria-label="Navegación móvil">
+        {site.nav.map((item) => <a href={item.href} aria-current={current === item.href ? 'page' : undefined}>{item.label}</a>)}
+      </nav>
+    </details>
+  </div>
+</header>

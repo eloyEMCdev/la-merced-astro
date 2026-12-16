@@ -1,5 +1,5 @@
 {
-  "name": "site",
+  "name": "la-merced-astro",
   "type": "module",
   "version": "0.0.1",
   "engines": {
@@ -8,10 +8,17 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
+    "check": "astro check",
+    "check:dist": "node tools/check-native.mjs",
+    "test": "npm run build && node --test tests/*.test.mjs",
     "preview": "astro preview",
     "astro": "astro"
   },
   "dependencies": {
     "astro": "^7.5.1"
+  },
+  "devDependencies": {
+    "@astrojs/check": "0.9.12",
+    "typescript": "6.0.3"
   }
 }

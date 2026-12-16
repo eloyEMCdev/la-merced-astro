@@ -1,0 +1,30 @@
+---
+import ClinicCarousel from '../components/ClinicCarousel.astro';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+import ContentBlocks from '../components/ContentBlocks.astro';
+import PageCards from '../components/PageCards.astro';
+const entries = await getCollection('pages');
+const home = entries.find(({ data }) => data.route === '')?.data;
+if (!home) throw new Error('Missing native homepage content');
+const serviceOrder = ['ortodoncia-invisible', 'implantes-dentales-protesis-valencia', 'diseno-de-sonrisa-smile-design-valencia', 'apnea-del-sueno', 'odontopediatria', 'terapia-miofuncional'];
+const services = serviceOrder.map((route) => entries.find(({ data }) => data.route === route)).filter((entry) => entry !== undefined);
+const articles = entries.filter(({ data }) => data.kind === 'article').sort((a, b) => (b.data.published ?? '').localeCompare(a.data.published ?? '')).slice(0, 3);
+
+---
+<BaseLayout title={home.seoTitle} description={home.description}>
+  <ClinicCarousel />
+  <section class="trust-strip" aria-label="La clínica"><div class="container">
+    <div><strong>Financiamos tus tratamientos</strong><span>Consulta las opciones en la clínica.</span></div>
+    <div><strong>En el centro de Valencia</strong><span>Plaça de la Mercè, 4.</span></div>
+    <div><strong>Más de 20 años de experiencia</strong><span>La Merced Clínica Dental.</span></div>
+  </div></section>
+  <section class="section"><div class="container"><div class="section-heading"><h2>Tratamientos dentales</h2><a href="/trataminetosdentales/">Ver todos los tratamientos →</a></div><PageCards entries={services} /></div></section>
+  <section class="section section-soft"><div class="container"><details class="clinic-details"><summary>Conoce la clínica y nuestros tratamientos</summary><ContentBlocks blocks={home.blocks} /></details></div></section>
+  <section class="section"><div class="container"><div class="section-heading"><h2>Salud dental</h2><a href="/blog/">Todos los artículos →</a></div><PageCards entries={articles} /></div></section>
+</BaseLayout>
+
+<style>
+  .clinic-details summary { cursor: pointer; color: var(--color-primary, #5b445b); font-size: 1.4rem; font-weight: 650; padding-block: 1rem; }
+  .clinic-details[open] summary { margin-bottom: 1.5rem; }
+</style>

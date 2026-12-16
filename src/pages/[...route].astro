@@ -1,0 +1,54 @@
+---
+import { getCollection, type CollectionEntry } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ContentBlocks from '../components/ContentBlocks.astro';
+import PageCards from '../components/PageCards.astro';
+import ContactCard from '../components/ContactCard.astro';
+import site from '../data/site.json';
+
+export async function getStaticPaths() {
+  const entries = await getCollection('pages');
+  return entries.filter(({ data }) => data.route !== '').map((entry) => ({ params: { route: entry.data.route }, props: { entry } }));
+}
+interface Props { entry: CollectionEntry<'pages'>; }
+const { entry } = Astro.props;
+const page = entry.data;
+const entries = await getCollection('pages');
+const services = entries.filter(({ data }) => data.kind === 'service' && data.route !== 'trataminetosdentales');
+const articles = entries.filter(({ data }) => data.kind === 'article').sort((a, b) => (b.data.published ?? '').localeCompare(a.data.published ?? ''));
+const legal = page.kind === 'legal';
+const isBlog = page.route === 'blog';
+const isServices = page.route === 'trataminetosdentales';
+const isContact = page.kind === 'contact' || page.route === 'contacto';
+const date = page.published ? new Date(page.published) : undefined;
+const published = date && !Number.isNaN(date.getTime()) ? new Intl.DateTimeFormat('es', { dateStyle: 'long', timeZone: 'Europe/Madrid' }).format(date) : undefined;
+// The native page owns its h1; discard only a repeated initial body title.
+const first = page.blocks[0];
+const blocks = first?.type === 'heading' && first.content.map((run) => run.text).join('').trim() === page.title.trim() ? page.blocks.slice(1) : page.blocks;
+const map = `https://www.google.com/maps?q=${encodeURIComponent(site.address)}`;
+---
+<BaseLayout title={page.seoTitle} description={page.description} image={page.cover}>
+  <header class="page-heading"><div class="container">
+    <nav class="breadcrumb" aria-label="Ubicación"><a href="/">Inicio</a> <span aria-hidden="true"> / </span>{page.kind === 'article' && <><a href="/blog/">Salud dental</a> <span aria-hidden="true"> / </span></>}<span>{page.title}</span></nav>
+    <h1>{page.title}</h1>
+    {published && <p class="meta"><time datetime={page.published}>{published}</time></p>}
+  </div></header>
+  {isBlog ? (
+    <section class="section"><div class="container"><PageCards entries={articles} /></div></section>
+  ) : isServices ? (
+    <section class="section"><div class="container"><div class="page-intro"><ContentBlocks blocks={blocks} /></div><PageCards entries={services} /></div></section>
+  ) : isContact ? (
+    <>
+      <section class="section"><div class="container contact-grid">
+        <div class="contact-details"><h2>Contacto y ubicación</h2><p>{site.address}</p><p>{site.hours}</p><div class="actions"><a class="button" href={site.phone}>Llamar a la clínica</a><a class="button button-secondary" href={`mailto:${site.email}`}>{site.email}</a></div><p style="margin-top:1.5rem">Para solicitar una cita, contacta con la clínica por teléfono o correo electrónico.</p></div>
+        <div class="map-panel"><div><h2>Cómo llegar</h2><p>Nos encontrarás en la Plaça de la Mercè, en el centro de Valencia.</p><a class="button" href={map} target="_blank" rel="noopener noreferrer">Abrir ubicación en Google Maps</a><p style="margin-top:1rem;font-size:.85rem">El mapa se abre en un servicio externo; no se carga automáticamente en esta página.</p></div></div>
+      </div></section>
+      <section class="section section-soft"><div class="container"><ContentBlocks blocks={blocks} /></div></section>
+    </>
+  ) : (
+    <section class="section"><div class:list={['container', !legal && 'content-layout']}>
+      <article><ContentBlocks blocks={blocks} /></article>
+      {!legal && <div class="content-sidebar"><ContactCard /><nav class="service-links" aria-label="Otros tratamientos">{services.filter(({ data }) => data.route !== page.route).slice(0, 7).map(({ data }) => <a href={`/${data.route}/`}>{data.title}</a>)}</nav></div>}
+    </div></section>
+  )}
+</BaseLayout>

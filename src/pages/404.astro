@@ -1,0 +1,32 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+<BaseLayout title="Página no encontrada — La Merced Clínica Dental" description="La dirección solicitada no existe o ha cambiado." noindex>
+  <section class="lost section"><div class="container lost-grid">
+    <div class="copy">
+      <p class="eyebrow">Error 404 · Página no encontrada</p>
+      <h1>Por aquí ha pasado el Ratoncito Pérez.</h1>
+      <p class="intro">Hemos encontrado una muela, pero ni rastro de la página que buscas. ¿Volvemos al inicio?</p>
+      <div class="actions"><a class="button" href="/">Volver al inicio</a><a class="button button-secondary" href="/contacto/">Contactar con la clínica</a></div>
+    </div>
+    <svg class="drawing" viewBox="0 0 320 260" aria-hidden="true" focusable="false">
+      <ellipse cx="166" cy="133" rx="125" ry="111" fill="#efe7ef"/>
+      <ellipse cx="157" cy="216" rx="62" ry="7" fill="#dbcedb"/>
+      <g stroke="var(--brand)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+        <path fill="white" d="M152 72c-24-14-51-10-60 12-10 23 0 43 9 63 8 18 7 59 23 64 16 5 18-51 32-52 15-1 16 51 31 51 17 0 18-39 24-58 8-24 23-45 11-68-10-21-35-27-55-15l-15 3Z"/>
+        <path d="M143 68q13 10 27 9M128 120q5-7 11 0m31 0q5-7 11 0m-37 12q10 12 21-1" fill="none"/>
+        <path d="m61 84 3 8 8 3-8 3-3 8-3-8-8-3 8-3Zm177-32 3 8 8 3-8 3-3 8-3-8-8-3 8-3Z" fill="#f6d487" stroke-width="2"/>
+      </g>
+      <g fill="#e9babb"><ellipse cx="126" cy="130" rx="7" ry="4"/><ellipse cx="185" cy="130" rx="7" ry="4"/></g>
+      <path d="M218 210q55 7 46-19t28-20" fill="none" stroke="var(--brand)" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 9"/>
+    </svg>
+  </div></section>
+</BaseLayout>
+<style>
+  .lost { background: #faf7fa; }
+  .lost-grid { display:grid; grid-template-columns:minmax(0, 3fr) minmax(0, 2fr); align-items:center; gap:clamp(1rem,5vw,5rem); }
+  .copy h1 { max-width:18ch; text-wrap:balance; }
+  .intro { max-width:48ch; color:var(--muted); }
+  .drawing { width:100%; max-width:23rem; justify-self:center; }
+  @media(max-width:700px){ .lost-grid{grid-template-columns:1fr;} .drawing{grid-row:1;width:min(55vw,14rem);} }
+</style>

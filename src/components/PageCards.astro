@@ -1,0 +1,13 @@
+---
+import type { CollectionEntry } from 'astro:content';
+interface Props { entries: CollectionEntry<'pages'>[]; }
+const { entries } = Astro.props;
+---
+<div class="card-grid">
+  {entries.map(({ data: page }) => (
+    <a class="card" href={`/${page.route}/`}>
+      {page.cover ? <img src={page.cover} alt="" width="640" height="400" loading="lazy" decoding="async" /> : <div class="empty-cover" aria-hidden="true">La Merced</div>}
+      <div class="card-body"><h2>{page.title}</h2>{page.description && <p>{page.description.length > 200 ? `${page.description.slice(0, 197)}…` : page.description}</p>}<span class="more">Leer más →</span></div>
+    </a>
+  ))}
+</div>
