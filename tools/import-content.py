@@ -46,10 +46,12 @@ class DOM(HTMLParser):
 def clean(text):
     return re.sub(r'\s+', ' ', text).strip()
 
-def link(url, routes, audit):
+from urllib.parse import urljoin
+
+def link(url, routes, audit, route=''):
     if not url or url == '#': return None
     if url.startswith(('#','mailto:','tel:')): return url
-    u = urlsplit(url)
+    u = urlsplit(urljoin('/' + route.strip('/') + '/' if route else '/', url))
     if u.scheme in ('javascript','data'): return None
     if u.netloc == 'contacto': return '/contacto/' if 'contacto' in routes else None
     internal = not u.netloc or u.netloc.lower().removeprefix('www.') in {'lamercedclinica.com','lamercedclinicadental.com'}
@@ -139,7 +141,7 @@ def extract(html, route, routes, assets):
         if n.tag in ('b','strong'): attrs['bold']=True
         if n.tag in ('i','em'): attrs['italic']=True
         if n.tag=='a':
-            href=link(n.attrs.get('href',''),routes,audit)
+            href=link(n.attrs.get('href',''),routes,audit,route)
             if href: attrs['href']=href
         if n.tag=='br': return [{'text':'','break':True}]
         if n.tag=='img' and ('emoji' in n.attrs.get('class','') or 'fbcdn.net/images/emoji' in n.attrs.get('src','')):
@@ -204,7 +206,7 @@ def extract(html, route, routes, assets):
             if b: entry['blocks'].append(b)
         elif n.tag=='hr': entry['blocks'].append({'type':'divider'})
         elif n.tag=='table':
-            rows=[[clean(c.text()) for c in tr.children if isinstance(c,Node) and c.tag in ('td','th')] for tr in n.walk() if tr.tag=='tr']
+            rows=[[clean(''.join(' ' if part.get('break') else part['text'] for part in inline(c))) for c in tr.children if isinstance(c,Node) and c.tag in ('td','th')] for tr in n.walk() if tr.tag=='tr']
             if rows: entry['blocks'].append(dict(type='table',rows=rows))
         else:
             pending=[]

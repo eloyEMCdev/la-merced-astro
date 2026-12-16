@@ -13,6 +13,15 @@ def importer():
     return module
 
 class ImportTests(unittest.TestCase):
+    def test_nested_relative_link_uses_page_directory(self):
+        entry, _ = importer().extract('<main><p><a href="child/">Next</a></p></main>', 'section/page', {'child', 'section/page/child'}, {})
+        self.assertEqual(entry['blocks'][0]['content'][0]['href'], '/section/page/child/')
+
+    def test_table_excludes_toggle_but_keeps_price(self):
+        html = '<main><table><tr><td>50 €<label class="seo-btn">Toggle</label></td></tr></table></main>'
+        entry, _ = importer().extract(html, '', {''}, {})
+        self.assertEqual(entry['blocks'][0]['rows'], [['50 €']])
+
     def test_native_blocks_exclude_chrome_preserve_inline(self):
         self.assertTrue(MODULE.exists(), 'native content importer is missing')
         m = importer()
